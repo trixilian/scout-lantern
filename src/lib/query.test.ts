@@ -154,6 +154,20 @@ describe('parseQuery', () => {
 		});
 	});
 
+	describe('arrow clauses', () => {
+		it('parses a comma list of directions', () => {
+			expect(parseQuery('arrow:left,Right').clauses).toEqual([
+				{ key: 'arrow', op: '=', values: ['left', 'right'], negated: false }
+			]);
+		});
+
+		it('parses a negated arrow clause', () => {
+			expect(parseQuery('-arrow:down').clauses).toEqual([
+				{ key: 'arrow', op: '=', values: ['down'], negated: true }
+			]);
+		});
+	});
+
 	describe('hit location clauses (loc)', () => {
 		it('parses a location', () => {
 			expect(parseQuery('loc:head').clauses).toEqual([
@@ -257,6 +271,10 @@ describe('parseQuery', () => {
 
 		it('warns about a comparison on a location', () => {
 			dropped('loc>head', 'loc>head');
+		});
+
+		it('warns about an unknown arrow direction and drops the whole term', () => {
+			dropped('arrow:top', 'arrow:top');
 		});
 
 		it('warns about a comparison on a source', () => {

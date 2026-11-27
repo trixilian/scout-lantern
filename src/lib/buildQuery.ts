@@ -1,6 +1,6 @@
 import type { NumberKey } from './filter';
 import { AFFINITY_KEYS, type AffinityKey, type ClauseOp } from './query';
-import type { AffinityColor, HitLocation } from './types';
+import type { AffinityColor, Direction, HitLocation } from './types';
 
 export type AdvancedSearchForm = {
 	text: string;
@@ -10,6 +10,8 @@ export type AdvancedSearchForm = {
 	hitLocations: HitLocation[];
 	/** The color picked for each edge and the center of the mini card; null when blank. */
 	affinities: Record<AffinityKey, AffinityColor | null>;
+	/** Edges with an arrow triangle; a card matches if it has an arrow on any of them. */
+	arrows: Direction[];
 	/** `value` is null for an empty number field (Svelte's bind:value sets null when cleared). */
 	stats: Record<NumberKey, { op: ClauseOp; value: number | null }>;
 };
@@ -30,6 +32,7 @@ export const buildQuery = (form: AdvancedSearchForm, expansionIds: string[] = []
 		if (value !== null) parts.push(`${key}${op}${value}`);
 	}
 	if (form.hitLocations.length) parts.push(`loc:${form.hitLocations.join(',')}`);
+	if (form.arrows.length) parts.push(`arrow:${form.arrows.join(',')}`);
 	if (form.affinities != null) {
 		for (const key of AFFINITY_KEYS) {
 			const color = form.affinities[key];

@@ -1,4 +1,11 @@
-import { HIT_LOCATIONS, AFFINITY_COLORS, type AffinityColor, type HitLocation } from '$lib/types';
+import {
+	HIT_LOCATIONS,
+	AFFINITY_COLORS,
+	DIRECTIONS,
+	type AffinityColor,
+	type Direction,
+	type HitLocation
+} from '$lib/types';
 import { isNumberKey, type NumberKey } from './filter';
 
 /** The comparison operators, in the order the advanced search form lists them. */
@@ -51,8 +58,16 @@ export interface AffinityClause {
 	op: '=';
 }
 
+/** An arrow filter, e.g. `arrow:left,right`: the card has an arrow on one of these edges. */
+export interface ArrowClause {
+	key: 'arrow';
+	values: Direction[];
+	negated: boolean;
+	op: '=';
+}
+
 export type Clause =
-	NumberClause | ExpansionClause | LocationClause | SourceClause | AffinityClause;
+	NumberClause | ExpansionClause | LocationClause | SourceClause | AffinityClause | ArrowClause;
 
 /**
  * One search word as a clause: optional "-", a key of letters, an operator, the rest.
@@ -72,8 +87,8 @@ const OP_FROM_SYMBOL: Record<string, ClauseOp> = {
 };
 
 /** Keys that match a list of names and so only take ":" or "=". */
-const isListKey = (key: string): key is 'e' | 'loc' | 'src' | AffinityKey =>
-	key === 'e' || key === 'loc' || key === 'src' || isAffinityKey(key);
+const isListKey = (key: string): key is 'e' | 'loc' | 'src' | 'arrow' | AffinityKey =>
+	key === 'e' || key === 'loc' || key === 'src' || key === 'arrow' || isAffinityKey(key);
 
 // Widened to readonly string[]: on the `as const` tuple, includes() only accepts the five names.
 const isHitLocation = (value: string): value is HitLocation =>
@@ -84,6 +99,9 @@ export const isAffinityKey = (key: string): key is AffinityKey =>
 
 const isAffinityColor = (value: string): value is AffinityColor =>
 	(AFFINITY_COLORS as readonly string[]).includes(value);
+
+const isDirection = (value: string): value is Direction =>
+	(DIRECTIONS as readonly string[]).includes(value);
 
 export interface ParsedQuery {
 	clauses: Clause[];
@@ -155,6 +173,12 @@ export const parseQuery = (query: string): ParsedQuery => {
 			// every() with a type guard narrows `values` to HitLocation[] when it passes.
 			if (!values.every(isHitLocation)) {
 				warn(`Unknown hit location in "${part}"`);
+				continue;
+			}
+			clauses.push({ key, op: '=', values, negated });
+		} else if (key === 'arrow') {
+			if (!values.every(isDirection)) {
+				warn(`Unknown arrow direction in "${part}" (up, right, down or left)`);
 				continue;
 			}
 			clauses.push({ key, op: '=', values, negated });

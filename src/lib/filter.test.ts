@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import type { AffinityColor, Card, HitLocation } from '$lib/types';
+import type { AffinityColor, Card, Direction, HitLocation } from '$lib/types';
 import type { AffinityKey, Clause, ClauseOp } from './query';
 import { affinityColors, matchesClause } from './filter';
 
@@ -35,7 +35,8 @@ const blade: Card = {
 	// Two ways to obtain it, like the Scrap Sword (Weapon Crafter or Showdown Terrain).
 	source: ['bm', 'ter'],
 	weapon_stats: { speed: 2, accuracy: 6, strength: 2 },
-	affinities: { left: 'red' }
+	affinities: { left: 'red' },
+	arrows: ['right', 'left']
 };
 /** A weapon with a variable speed ("*"), no strength on the card and no source. */
 const oddWeapon: Card = {
@@ -43,6 +44,13 @@ const oddWeapon: Card = {
 	name: 'Odd Weapon',
 	expansion: 'gce',
 	weapon_stats: { speed: '*', accuracy: 5 }
+};
+/** A weapon with letter stats explained by its rules text, like the Blood Plasma Gun. */
+const letterWeapon: Card = {
+	id: 'letter',
+	name: 'Letter Gun',
+	expansion: 'sfws',
+	weapon_stats: { speed: 'X', accuracy: 4, strength: 'Z' }
 };
 
 // One builder per kind of clause, so each gets the value type the parser produces.
@@ -55,6 +63,12 @@ const num = (key: 'arm' | 'spd' | 'acc' | 'str', op: ClauseOp, ...values: number
 });
 const loc = (...values: HitLocation[]): Clause => ({ key: 'loc', op: '=', values, negated: false });
 const src = (...values: string[]): Clause => ({ key: 'src', op: '=', values, negated: false });
+const arrow = (...values: Direction[]): Clause => ({
+	key: 'arrow',
+	op: '=',
+	values,
+	negated: false
+});
 const aff = (key: AffinityKey, ...values: AffinityColor[]): Clause => ({
 	key,
 	op: '=',
@@ -125,6 +139,12 @@ describe('matchesClause', () => {
 			expect(matching(num('spd', '<', 10), [oddWeapon])).toEqual([]);
 		});
 
+		it('never matches a letter stat, but still reads the number stats of the card', () => {
+			expect(matching(num('spd', '<', 10), [letterWeapon])).toEqual([]);
+			expect(matching(not(num('str', '=', 2)), [letterWeapon])).toEqual([]);
+			expect(matching(num('acc', '=', 4), [letterWeapon])).toEqual(['letter']);
+		});
+
 		it('never matches a card without weapon stats', () => {
 			expect(matching(num('acc', '>', 0), [cloth, helm])).toEqual([]);
 		});
@@ -142,6 +162,19 @@ describe('matchesClause', () => {
 
 		it('flips only among cards with a location when negated', () => {
 			expect(matching(not(loc('head')))).toEqual(['cloth']);
+		});
+	});
+
+	describe('arrows (arrow)', () => {
+		it('matches a card with an arrow on any of the edges', () => {
+			expect(matching(arrow('left'))).toEqual(['blade']);
+			expect(matching(arrow('up', 'right'))).toEqual(['blade']);
+			expect(matching(arrow('down'))).toEqual([]);
+		});
+
+		it('flips only among cards with arrows when negated', () => {
+			expect(matching(not(arrow('down')))).toEqual(['blade']);
+			expect(matching(not(arrow('left')))).toEqual([]);
 		});
 	});
 

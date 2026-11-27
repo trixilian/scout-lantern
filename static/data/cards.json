@@ -1,6 +1,6 @@
 {
-	"version": 9,
-	"generated": "2026-11-27T15:50:57+00:00",
+	"version": 12,
+	"generated": "2026-11-27T22:44:04+00:00",
 	"expansions": {
 		"core": {
 			"name": "Core Game",
@@ -14,6 +14,10 @@
 			"name": "Lion God Expansion",
 			"category": "large-expansion"
 		},
+		"bk": {
+			"name": "Black Knight Expansion",
+			"category": "monster-expansion"
+		},
 		"dk": {
 			"name": "Dragon King Expansion",
 			"category": "monster-expansion"
@@ -26,12 +30,12 @@
 			"name": "Flower Knight Expansion",
 			"category": "monster-expansion"
 		},
-		"gorm": {
-			"name": "Gorm Expansion",
+		"frog": {
+			"name": "Frogdog Expansion",
 			"category": "monster-expansion"
 		},
-		"gk": {
-			"name": "Green Knight Expansion",
+		"gorm": {
+			"name": "Gorm Expansion",
 			"category": "monster-expansion"
 		},
 		"lk": {
@@ -40,6 +44,14 @@
 		},
 		"mh": {
 			"name": "Manhunter Expansion",
+			"category": "monster-expansion"
+		},
+		"par": {
+			"name": "Pariah Expansion",
+			"category": "monster-expansion"
+		},
+		"rw": {
+			"name": "Red Witches Expansion",
 			"category": "monster-expansion"
 		},
 		"slen": {
@@ -53,6 +65,298 @@
 		"sun": {
 			"name": "Sunstalker Expansion",
 			"category": "monster-expansion"
+		},
+		"an10": {
+			"name": "10th Anniversary Survivors",
+			"category": "gameplay-expansion"
+		},
+		"an15": {
+			"name": "15th Anniversary Survivors",
+			"category": "gameplay-expansion"
+		},
+		"attk": {
+			"name": "Allison the Twilight Knight",
+			"category": "gameplay-expansion"
+		},
+		"aod": {
+			"name": "Ashbloom of Dedheim",
+			"category": "gameplay-expansion"
+		},
+		"basa": {
+			"name": "Basara",
+			"category": "gameplay-expansion"
+		},
+		"btw": {
+			"name": "Before the Wall",
+			"category": "gameplay-expansion"
+		},
+		"bytw": {
+			"name": "Beyond the Wall",
+			"category": "gameplay-expansion"
+		},
+		"blfn": {
+			"name": "Black Friday Ninja",
+			"category": "gameplay-expansion"
+		},
+		"bh": {
+			"name": "Brave + Hollow",
+			"category": "gameplay-expansion"
+		},
+		"dcia": {
+			"name": "Death Crown Inheritor Aya",
+			"category": "gameplay-expansion"
+		},
+		"dmcq": {
+			"name": "Deathmas - Cockroach Queen",
+			"category": "gameplay-expansion"
+		},
+		"dmpe": {
+			"name": "Deathmas - Percival",
+			"category": "gameplay-expansion"
+		},
+		"hwds": {
+			"name": "Devil Satan",
+			"category": "gameplay-expansion"
+		},
+		"esz": {
+			"name": "Early Survivor - Zelda",
+			"category": "gameplay-expansion"
+		},
+		"eaya": {
+			"name": "Easter Aya",
+			"category": "gameplay-expansion"
+		},
+		"hwed": {
+			"name": "Erza of Dedheim",
+			"category": "gameplay-expansion"
+		},
+		"gk": {
+			"name": "Green Knight Armor Expansion",
+			"category": "gameplay-expansion"
+		},
+		"hwrv": {
+			"name": "Halloween Ringtail Vixen",
+			"category": "gameplay-expansion"
+		},
+		"hwtk": {
+			"name": "Halloween Special Pinup Twilight Knight",
+			"category": "gameplay-expansion"
+		},
+		"hwkc": {
+			"name": "Halloween Survivors - King's Costume",
+			"category": "gameplay-expansion"
+		},
+		"hwws": {
+			"name": "Halloween White Speaker",
+			"category": "gameplay-expansion"
+		},
+		"lolo": {
+			"name": "Lolowen",
+			"category": "gameplay-expansion"
+		},
+		"laya": {
+			"name": "Lunar Aya",
+			"category": "gameplay-expansion"
+		},
+		"oaya": {
+			"name": "Oktoberfest Aya",
+			"category": "gameplay-expansion"
+		},
+		"pspp": {
+			"name": "People of the Sun - Priestess Percival",
+			"category": "gameplay-expansion"
+		},
+		"psls": {
+			"name": "People of the Sun - Screaming Sun Armor Lucy",
+			"category": "gameplay-expansion"
+		},
+		"psaa": {
+			"name": "People of the Sun - Sunlantern Armor Aya",
+			"category": "gameplay-expansion"
+		},
+		"pswe": {
+			"name": "People of the Sun - White Sunlion Armor Erza",
+			"category": "gameplay-expansion"
+		},
+		"sgo": {
+			"name": "Summer Goth",
+			"category": "gameplay-expansion"
+		},
+		"sod1": {
+			"name": "Survivors of Death I",
+			"category": "gameplay-expansion"
+		},
+		"sod2": {
+			"name": "Survivors of Death II",
+			"category": "gameplay-expansion"
+		},
+		"vptk": {
+			"name": "Valentine's Day Pinup Twilight Knight",
+			"category": "gameplay-expansion"
+		},
+		"ws": {
+			"name": "White Speaker",
+			"category": "gameplay-expansion"
+		},
+		"wssh": {
+			"name": "White Speaker - Sword Hunter",
+			"category": "gameplay-expansion"
+		},
+		"dmwl": {
+			"name": "Winter Solstice Lucy",
+			"category": "gameplay-expansion"
+		},
+		"dmtk": {
+			"name": "X-mas Special Pinup Twilight Knight",
+			"category": "gameplay-expansion"
+		},
+		"vkb": {
+			"name": "Vignette of Death: Killennium Butcher",
+			"category": "vignette-expansion"
+		},
+		"vsn": {
+			"name": "Vignette of Death: Screaming Nukealope",
+			"category": "vignette-expansion"
+		},
+		"vwg": {
+			"name": "Vignette of Death: White Gigalion",
+			"category": "vignette-expansion"
+		},
+		"wacc": {
+			"name": "Wanderer - Candy & Cola",
+			"category": "wanderer-expansion"
+		},
+		"wade": {
+			"name": "Wanderer - Death Drifter",
+			"category": "wanderer-expansion"
+		},
+		"wago": {
+			"name": "Wanderer - Goth",
+			"category": "wanderer-expansion"
+		},
+		"wapr": {
+			"name": "Wanderer - Preacher",
+			"category": "wanderer-expansion"
+		},
+		"pdga": {
+			"name": "Philosophy of Death - Gatherism",
+			"category": "philosophy-expansion"
+		},
+		"pifm": {
+			"name": "False Messengers",
+			"category": "pillar-expansion"
+		},
+		"pifp": {
+			"name": "Pillar - Forge Priest",
+			"category": "pillar-expansion"
+		},
+		"spsi": {
+			"name": "Seed Pattern Survivor - Ingama",
+			"category": "seed-pattern-survivor"
+		},
+		"spsj": {
+			"name": "Seed Pattern Survivor - Jackel",
+			"category": "seed-pattern-survivor"
+		},
+		"spsw": {
+			"name": "Seed Pattern Survivor - Willow",
+			"category": "seed-pattern-survivor"
+		},
+		"lggl": {
+			"name": "Legendary Character - Glow",
+			"category": "legendary-survivor"
+		},
+		"lgla": {
+			"name": "Legendary Character - Lantern Armor Aya",
+			"category": "legendary-survivor"
+		},
+		"lgsn": {
+			"name": "Legendary Character - Snow the Savior",
+			"category": "legendary-survivor"
+		},
+		"idrp": {
+			"name": "Indomitable Survivor - Dashing Reaper Paleun",
+			"category": "indomitable-survivor"
+		},
+		"ifdd": {
+			"name": "Indomitable Survivor - Fated Dagger Domino",
+			"category": "indomitable-survivor"
+		},
+		"iggm": {
+			"name": "Indomitable Survivor - Greatest Gaxe Morg",
+			"category": "indomitable-survivor"
+		},
+		"igkg": {
+			"name": "Indomitable Survivor - Gusk Knives Grimmory",
+			"category": "indomitable-survivor"
+		},
+		"ihbr": {
+			"name": "Indomitable Survivor - Heartleech Baselard Rene",
+			"category": "indomitable-survivor"
+		},
+		"ill": {
+			"name": "Indomitable Survivor - Longclaw Lenore",
+			"category": "indomitable-survivor"
+		},
+		"ilt": {
+			"name": "Indomitable Survivor - Lordsruin Titus",
+			"category": "indomitable-survivor"
+		},
+		"iosa": {
+			"name": "Indomitable Survivor - Oblouk Shield Arco",
+			"category": "indomitable-survivor"
+		},
+		"ippr": {
+			"name": "Indomitable Survivor - Poison Partisan Ritika",
+			"category": "indomitable-survivor"
+		},
+		"irhk": {
+			"name": "Indomitable Survivor - Roaring Harmonica Kale",
+			"category": "indomitable-survivor"
+		},
+		"isgx": {
+			"name": "Indomitable Survivor - Stampede Glaive Xell",
+			"category": "indomitable-survivor"
+		},
+		"itnr": {
+			"name": "Indomitable Survivor - Tachyon Nodachi Rubi",
+			"category": "indomitable-survivor"
+		},
+		"itb": {
+			"name": "Indomitable Survivor - Toxicimitar Badar",
+			"category": "indomitable-survivor"
+		},
+		"itss": {
+			"name": "Indomitable Survivor - Tyrant Slayer Scarlet",
+			"category": "indomitable-survivor"
+		},
+		"dtk": {
+			"name": "Detective Twilight Knight",
+			"category": "promotion"
+		},
+		"pok": {
+			"name": "Pinup Order Knight",
+			"category": "promotion"
+		},
+		"sftk": {
+			"name": "Pinup Sci-fi Twilight Knight",
+			"category": "promotion"
+		},
+		"sfws": {
+			"name": "Pinup Sci-fi White Speaker",
+			"category": "promotion"
+		},
+		"pwos": {
+			"name": "Pinup Warrior of the Sun",
+			"category": "promotion"
+		},
+		"pwn": {
+			"name": "Pinup Wet Nurse",
+			"category": "promotion"
+		},
+		"pin1": {
+			"name": "Pinups of Death 1",
+			"category": "promotion"
 		}
 	},
 	"sources": {
@@ -66,6 +370,10 @@
 		},
 		"bs": {
 			"name": "Barber Surgeon",
+			"type": "location"
+		},
+		"brc": {
+			"name": "Black Resin Crafting",
 			"type": "location"
 		},
 		"b": {
@@ -96,8 +404,16 @@
 			"name": "Exhausted Lantern Hoard",
 			"type": "location"
 		},
+		"fr": {
+			"name": "Froskrafter",
+			"type": "location"
+		},
 		"gg": {
 			"name": "Gaming Gazebo",
+			"type": "location"
+		},
+		"gc": {
+			"name": "Giga-Catarium",
 			"type": "location"
 		},
 		"gr": {
@@ -106,6 +422,10 @@
 		},
 		"g": {
 			"name": "Gormery",
+			"type": "location"
+		},
+		"kd": {
+			"name": "Keeper of Dreams",
 			"type": "location"
 		},
 		"k": {
@@ -148,6 +468,14 @@
 			"name": "Stone Circle",
 			"type": "location"
 		},
+		"schz": {
+			"name": "Stone Circle Hot Zone",
+			"type": "location"
+		},
+		"ts": {
+			"name": "Tuskworks",
+			"type": "location"
+		},
 		"wc": {
 			"name": "Weapon Crafter",
 			"type": "location"
@@ -156,9 +484,21 @@
 			"name": "Wet Resin Crafter",
 			"type": "location"
 		},
+		"wi": {
+			"name": "Wrought Ironworks",
+			"type": "location"
+		},
+		"cr": {
+			"name": "Craftable",
+			"type": "craftable"
+		},
 		"m": {
 			"name": "Meal",
 			"type": "meal"
+		},
+		"ir": {
+			"name": "Indomitable Resource",
+			"type": "pattern"
 		},
 		"pt": {
 			"name": "Pattern",
@@ -167,6 +507,106 @@
 		"spt": {
 			"name": "Seed Pattern",
 			"type": "seed-pattern"
+		},
+		"bhe": {
+			"name": "Basic Hunt Event Table",
+			"type": "hunt-event"
+		},
+		"mhe": {
+			"name": "Monster Hunt Events",
+			"type": "hunt-event"
+		},
+		"sd": {
+			"name": "Scout Discovery",
+			"type": "hunt-event"
+		},
+		"ter": {
+			"name": "Showdown Terrain",
+			"type": "terrain"
+		},
+		"srbe": {
+			"name": "Showdown Reward - Bone Eaters",
+			"type": "showdown"
+		},
+		"srb": {
+			"name": "Showdown Reward - Butcher",
+			"type": "showdown"
+		},
+		"srdk": {
+			"name": "Showdown Reward - Dragon King",
+			"type": "showdown"
+		},
+		"srdbk": {
+			"name": "Showdown Reward - Dung Beetle Knight",
+			"type": "showdown"
+		},
+		"srfk": {
+			"name": "Showdown Reward - Flower Knight",
+			"type": "showdown"
+		},
+		"srf": {
+			"name": "Showdown Reward - Frogdog",
+			"type": "showdown"
+		},
+		"srg": {
+			"name": "Showdown Reward - Gorm",
+			"type": "showdown"
+		},
+		"srkb": {
+			"name": "Showdown Reward - Killennium Butcher",
+			"type": "showdown"
+		},
+		"srk": {
+			"name": "Showdown Reward - King",
+			"type": "showdown"
+		},
+		"srkm": {
+			"name": "Showdown Reward - King's Man",
+			"type": "showdown"
+		},
+		"srlg": {
+			"name": "Showdown Reward - Lion God",
+			"type": "showdown"
+		},
+		"srlk": {
+			"name": "Showdown Reward - Lion Knight",
+			"type": "showdown"
+		},
+		"srm": {
+			"name": "Showdown Reward - Manhunter",
+			"type": "showdown"
+		},
+		"srp": {
+			"name": "Showdown Reward - Phoenix",
+			"type": "showdown"
+		},
+		"srsa": {
+			"name": "Showdown Reward - Screaming Antelope",
+			"type": "showdown"
+		},
+		"srsg": {
+			"name": "Showdown Reward - Smog Singers",
+			"type": "showdown"
+		},
+		"srs": {
+			"name": "Showdown Reward - Spidicules",
+			"type": "showdown"
+		},
+		"srwl": {
+			"name": "Showdown Reward - White Lion",
+			"type": "showdown"
+		},
+		"ph": {
+			"name": "Philosophy",
+			"type": "other"
+		},
+		"se": {
+			"name": "Story Event",
+			"type": "other"
+		},
+		"w": {
+			"name": "Wanderer",
+			"type": "other"
 		},
 		"rg": {
 			"name": "Rare Gear",
@@ -194,10 +634,20 @@
 				"text": "A type of gear special rule. Having the indicated number of colored affinities will trigger the effect. Each affinity bonus only applies once, regardless of how many extra affinities a survivor has.",
 				"updated": "2020-05-20"
 			},
+			"aim": {
+				"title": "Aim",
+				"text": "A gear special rule. When you attack, before rolling to hit, you may reduce the speed of this weapon by 1 to gain +2 accuracy for that attack.",
+				"updated": "2026-11-27"
+			},
 			"ammo - bow": {
 				"title": "Ammo - Bow",
 				"text": "A gear special rule. You must have a bow in your gear grid to activate this card. Ammo has the range of a bow in your gear grid.",
 				"updated": "2020-06-29"
+			},
+			"ballad": {
+				"title": "Ballad [X]",
+				"text": "A gear special rule. Spend (a) and archive X cards from the monster's wound stack to perform a Ballad. Ballads have different names and costs (denoted by [X]). Effects of Ballads last until the end of the Showdown Phase unless the gear that features it is archived or the survivor performing it dies. Only one Ballad may be performed at a time among all survivors unless an effect instructs otherwise.",
+				"updated": "2025-10-01"
 			},
 			"barbed": {
 				"title": "Barbed X",
@@ -213,6 +663,26 @@
 				"title": "Block X",
 				"text": "A gear special rule. Spend (a) to ignore X hits the next time you are attacked. Lasts until your next act. A survivor may not use block more than once per attack. When you Block X, lose all deflect tokens.",
 				"updated": "2025-06-06"
+			},
+			"bloodeater": {
+				"title": "Bloodeater",
+				"text": "A gear special rule. If you are adjacent to another survivor, you may spend (a) to kill them. You gain their bleeding tokens and it takes an additional 5 bleeding tokens to kill you this showdown.",
+				"updated": "2023-07-27"
+			},
+			"bloodthirst": {
+				"title": "Bloodthirst",
+				"text": "A gear special rule. When you activate this gear, gain a bleeding token.",
+				"updated": "2025-10-14"
+			},
+			"campaign limit": {
+				"title": "Campaign Limit X",
+				"text": "A gear special rule. This gear may only be activated X times per campaign. Record this on your settlement record sheet to keep track.",
+				"updated": "2023-01-26"
+			},
+			"center": {
+				"title": "Center",
+				"text": "A gear special rule. This gear must be placed in the center of your gear grid. If you gain this and already have a gear in the center of your grid, archive it and place this in the center of your grid.",
+				"updated": "2023-01-23"
 			},
 			"charge": {
 				"title": "Charge",
@@ -233,6 +703,11 @@
 				"title": "Clobber X",
 				"text": "A gear special rule. Gain +X strength while attempting to wound a Super-Dense hit location.",
 				"updated": "2023-11-02"
+			},
+			"combo finish": {
+				"title": "Combo Finish X",
+				"text": "A gear special rule. At the end of your attack with this, if you inflicted X+ wounds, inflict an additional wound.",
+				"updated": "2026-10-30"
 			},
 			"consume": {
 				"title": "Consume",
@@ -259,15 +734,40 @@
 				"text": "A gear special rule. Gain +X luck while attacking with this weapon. This increases the odds of inflicting critical wounds. (If no numerical value is specified, aka Deadly, it is just +1 luck.)",
 				"updated": "2021-09-11"
 			},
+			"death geometry": {
+				"title": "Death Geometry",
+				"text": "A gear special rule. Spend (m)(m) to place yourself in an unoccupied space adjacent to a monster or survivor. If it is a survivor, you both suffer {l} brain damage.",
+				"updated": "2023-11-02"
+			},
 			"deflect": {
 				"title": "Deflect X",
 				"text": "A gear special rule. Spend (a) to gain (or lose) deflect tokens until you have X of them. When you are hit, if you have any deflect tokens, you ignore that hit and lose a deflect token. When you Deflect X, you lose the benefits of Block.",
 				"updated": "2025-06-06"
 			},
+			"delusion": {
+				"title": "Delusion - WEAPON",
+				"text": "A gear special rule. This weapon does not truly exist and cannot be voluntarily placed in a gear grid. When a survivor gains a gear with Delusion - WEAPON TYPE, record it on their survivor record sheet. Only they may use this gear. While that survivor is insane, if they have a weapon of the specified type in their gear grid, place this gear on top of it without archiving the weapon card underneath. While that survivor is sane, remove this gear from atop the one it is covering. If this gear would be archived, archive any gear underneath it as well.",
+				"updated": "2026-10-30"
+			},
+			"demolish": {
+				"title": "Demolish",
+				"text": "A gear special rule. Spend (a) to archive an adjacent impassable terrain tile. If a monster is standing on that terrain when it is archived, the monster is knocked down.",
+				"updated": "2023-03-21"
+			},
 			"devastating": {
 				"title": "Devastating X",
 				"text": "A gear special rule. When a devastating weapon wounds a monster, it will inflict X additional wounds.",
 				"updated": "2020-06-30"
+			},
+			"diverting ward": {
+				"title": "Diverting Ward",
+				"text": "A gear special rule. If the monster would collide with you during its move action, spend 2 survival to roll 1d10. On a 10+, it ends it movement adjacent to you and is knocked down.",
+				"updated": "2025-11-24"
+			},
+			"doombound": {
+				"title": "Doombound",
+				"text": "A gear special rule. This gear is unresponsive outside the most terrible of circumstances. When you become doomed, place a doom token on this gear. You must spend both (a) and a doom token on this gear to activate it.",
+				"updated": "2025-03-24"
 			},
 			"early iron": {
 				"title": "Early Iron",
@@ -278,6 +778,21 @@
 				"title": "Ethereal",
 				"text": "A gear special ability. This gear is inextricably linked to saviors. When the settlement has no savior, archive this gear.",
 				"updated": "2025-03-17"
+			},
+			"expertise": {
+				"title": "Expertise",
+				"text": "A gear special rule. On a Perfect hit, the monster suffers an automatic wound. Limit once per attack.",
+				"updated": "2023-11-02"
+			},
+			"flinch": {
+				"title": "Flinch",
+				"text": "A gear special rule. When you wound with this, the monster gains a flinch token if it does not already have one. Limit once per round.",
+				"updated": "2026-09-29"
+			},
+			"focus charge": {
+				"title": "Focus Charge",
+				"text": "A gear special rule. Spend (m)(a), full move in a straight line, then activate a weapon and attack. This attack gains +1 accuracy for each space you moved.",
+				"updated": "2026-06-08"
 			},
 			"frail": {
 				"title": "Frail",
@@ -309,6 +824,11 @@
 				"text": "A gear special rule. When you are attacking and Block a hit, you may move up to 6 consecutive spaces. If you do, your next wound attempt this attack gains strength equal to the number of spaces moved.",
 				"updated": "2022-03-24"
 			},
+			"hamper": {
+				"title": "Hamper - ATTRIBUTE",
+				"text": "A gear special rule. When you hit with this, the monster gains a -1 attribute token of the specified type.",
+				"updated": "2025-08-11"
+			},
 			"heroic": {
 				"title": "Heroic",
 				"text": "A gear special rule. During your attack roll with this weapon, reroll any natural 1s. You must keep the new results.",
@@ -324,15 +844,30 @@
 				"text": "A gear special rule. During your wound attempt with this weapon, reroll any natural 1s. You must keep the new results.",
 				"updated": "2023-11-02"
 			},
+			"instrument force": {
+				"title": "Instrument Force",
+				"text": "A gear special rule. Spend (a) to attack with an instrument in your gear grid. All survivors within 5 spaces, including you, suffer 3 damage to 3 random hit locations. Then, all monsters within 5 spaces of you are automatically hit 3 times. Each wound attempt for this attack gains +4d10 strength.",
+				"updated": "2026-06-08"
+			},
 			"irreplaceable": {
 				"title": "Irreplaceable",
 				"text": "A gear special rule. If a survivor dies or ceases to exist, archive all irreplaceable gear in their gear grids.",
 				"updated": "2024-03-12"
 			},
+			"kinetic discharge": {
+				"title": "Kinetic Discharge",
+				"text": "A gear special rule. When you have any tokens and you attack, gain +4 strength for the attack. Discard all your tokens when the attack ends.",
+				"updated": "2023-11-02"
+			},
 			"leap": {
 				"title": "Leap",
 				"text": "A gear special rule. Spend (m)(a) to leap into the air! Place your survivor on an unoccupied space exactly 5 spaces away in a straight line, then activate a melee weapon with +2 accuracy and +5 strength.",
 				"updated": "2026-06-08"
+			},
+			"load": {
+				"title": "Load",
+				"text": "A gear special rule. This gear must be loaded before it can be used. Spend (a) to place a prep token on this gear if it does not already have one. Survivors must spend both an activation and a prep token on this gear to attack with it.",
+				"updated": "2025-03-24"
 			},
 			"locked": {
 				"title": "Locked",
@@ -343,6 +878,21 @@
 				"title": "Meal - [Monster]",
 				"text": "A gear special rule. When you depart, consume this (do not archive) to gain its benefits. You can depart with only one meal. If a meal has a monster name, it is a unique meal from that monster gained via Supreme Cuisine.",
 				"updated": "2023-11-02"
+			},
+			"melting": {
+				"title": "Melting X",
+				"text": "A gear special rule. On Arrival, place X +1 strength tokens on this gear. At the end of your act, remove a +1 strength token from this gear.",
+				"updated": "2023-01-23"
+			},
+			"mindlock": {
+				"title": "Mindlock X",
+				"text": "A gear special rule. When you Mindlock X, gain (or lose) mindlock tokens until you have X of them. When you suffer brain damage, if you have any mindlock tokens, you ignore it and lose a mindlock token.",
+				"updated": "2023-11-02"
+			},
+			"onslaught": {
+				"title": "Onslaught",
+				"text": "A gear special rule. If all your attack rolls hit, double your wound attempt totals for the attack.",
+				"updated": "2025-03-24"
 			},
 			"outfit": {
 				"title": "Outfit",
@@ -359,10 +909,20 @@
 				"text": "An attack dice roll result of a Lantern 10. This always results in a hit. When there are multiple Perfect hits in a single attack, trigger any rules applying to Perfect hits that many times.",
 				"updated": "2020-07-01"
 			},
+			"perfection": {
+				"title": "Perfection X",
+				"text": "A gear special rule. Increase the range of your Perfect hits by X while attacking with this gear.",
+				"updated": "2025-10-07"
+			},
 			"persistence": {
 				"title": "Persistence X",
 				"text": "A gear special rule. On a Perfect hit, gain +X survival.",
 				"updated": "2023-11-02"
+			},
+			"poise": {
+				"title": "Poise",
+				"text": "A gear special rule. While you are attacking, you cannot be knocked down.",
+				"updated": "2022-05-25"
 			},
 			"pounce": {
 				"title": "Pounce",
@@ -373,6 +933,11 @@
 				"title": "Precision X",
 				"text": "A gear special rule. On a Perfect hit, inflict an automatic critical wound to the first X hit locations you resolve.",
 				"updated": "2023-11-02"
+			},
+			"propel": {
+				"title": "Propel",
+				"text": "A gear special rule. Spend (m)(a). Spend all armor points at a hit location. Suffer knockback in any direction equal to spent armor points, then activate a weapon and attack. Your attack gains this amount of strength.",
+				"updated": "2026-06-08"
 			},
 			"provoke": {
 				"title": "Provoke",
@@ -404,10 +969,20 @@
 				"text": "A gear special rule. When this fails to wound, you may reroll the wound attempt. Limit once per attack.",
 				"updated": "2023-11-02"
 			},
+			"riposte": {
+				"title": "Riposte",
+				"text": "A gear special rule. When you block or deflect a hit, gain (a) at the start of your next act. Limit once per round.",
+				"updated": "2025-03-24"
+			},
 			"savage": {
 				"title": "Savage",
 				"text": "A gear special rule. After the first critical wound in an attack, savage weapons cause 1 additional wound. This rule does not trigger on Impervious hit locations.",
 				"updated": "2020-06-30"
+			},
+			"saw": {
+				"title": "Saw",
+				"text": "Gear with this keyword is a saw weapon. Survivors may not gain levels of saw weapon proficiency.",
+				"updated": "2024-01-09"
 			},
 			"sealed": {
 				"title": "Sealed",
@@ -434,6 +1009,11 @@
 				"text": "A gear special rule. Add 1d10 strength to each wound attempt using this gear. This d10 is not a wound roll, and cannot cause critical wounds nor automatically fail.",
 				"updated": "2020-06-30"
 			},
+			"shred": {
+				"title": "Shred",
+				"text": "A gear special rule. During your act, you may spend an attribute token to gain (a) which must be spent immediately to activate a melee weapon and attack. Limit once per round.",
+				"updated": "2025-09-02"
+			},
 			"skewer": {
 				"title": "Skewer",
 				"text": "After you Slam, spend (a) to move 1 space and activate a melee weapon with +2 strength. If you wound with a spear, apply that wound roll result to the next selected hit location this attack.",
@@ -449,15 +1029,30 @@
 				"text": "A gear special rule. Slow weapons always have an attack speed of 1. Do not add speed modifiers.",
 				"updated": "2020-06-30"
 			},
+			"sunder": {
+				"title": "Sunder - ATTRIBUTE",
+				"text": "A gear special rule. When you critically wound with this gear, the monster gains -1 attribute token of the specified type. Limit once per round.",
+				"updated": "2026-10-30"
+			},
 			"surpass": {
 				"title": "Surpass X",
 				"text": "A gear special rule. When your wound attempt total surpasses the monster's toughness by X or more, the monster suffers an additional wound.",
 				"updated": "2023-03-06"
 			},
+			"trinket": {
+				"title": "Trinket",
+				"text": "A gear special rule. This gear is portable enough to carry without being an encumbrance. A survivor may carry up to 1 Trinket gear outside of their gear grid.",
+				"updated": "2025-10-13"
+			},
 			"undeathable": {
 				"title": "Undeathable",
 				"text": "A special rule. If the survivor would die, roll 1d10. On a result of 6+, instead the survivor lives. If this roll occurs from the survivor having a lethal amount of bleeding tokens, the survivor will not die until they gain another bleeding token.",
 				"updated": "2025-10-14"
+			},
+			"unfurled": {
+				"title": "Unfurled",
+				"text": "A gear special rule. While you have any deflect tokens, this weapon has +2 speed and -4 strength.",
+				"updated": "2023-10-05"
 			},
 			"unique": {
 				"title": "Unique",
@@ -1070,7 +1665,7 @@
 				"club",
 				"bone"
 			],
-			"rules_text": "On a Perfect hit, reveal the next Al card. Place it on top or bottom of the Al deck.",
+			"rules_text": "On a Perfect hit, reveal the next [AI] card. Place it on top or bottom of the [AI] deck.",
 			"source": [
 				"wc"
 			],
@@ -1155,6 +1750,9 @@
 			"rules_text": "The weapon to the left loses frail and gains unwieldy. If you attempt to wound a Super-dense location with the weapon, archive this at the end of the attack.",
 			"source": [
 				"wc"
+			],
+			"arrows": [
+				"left"
 			]
 		},
 		{
@@ -1544,7 +2142,7 @@
 				"thrown",
 				"fragile"
 			],
-			"rules_text": "If adjacent to monster when it draws [AI] , you may spend 2 survial and archive Musk bomb to roll 1d10. On a 3+, discard [AI] without playing it.",
+			"rules_text": "If adjacent to monster when it draws [AI], you may spend 2 survial and archive Musk bomb to roll 1d10. On a 3+, discard [AI] without playing it.",
 			"source": [
 				"bs"
 			]
@@ -2879,6 +3477,10 @@
 			"rules_text": "(a): Activate weapon gear to the left and right of this card. These are two separate attacks. Cannot be used with two-handed weapons.",
 			"source": [
 				"sc"
+			],
+			"arrows": [
+				"right",
+				"left"
 			]
 		},
 		{
@@ -3206,14 +3808,6 @@
 				"accuracy": 5,
 				"strength": 6
 			},
-			"special_rules": [
-				{
-					"name": "Paired"
-				},
-				{
-					"name": "Savage"
-				}
-			],
 			"affinities": {
 				"left": "red"
 			},
@@ -3429,6 +4023,9 @@
 					"name": "Block",
 					"value": 1
 				}
+			],
+			"arrows": [
+				"left"
 			]
 		},
 		{
@@ -3471,7 +4068,7 @@
 		},
 		{
 			"id": "core-elh-116",
-			"name": "Survivors’ Lantern",
+			"name": "Survivors' Lantern",
 			"expansion": "core",
 			"keywords": [
 				"item",
@@ -3650,9 +4247,6 @@
 			},
 			"special_rules": [
 				{
-					"name": "Provoke"
-				},
-				{
 					"name": "Reach",
 					"value": 2
 				},
@@ -3711,7 +4305,7 @@
 		},
 		{
 			"id": "core-rg-123",
-			"name": "Butcher Cleaver",
+			"name": "Butcher's Cleaver",
 			"expansion": "core",
 			"keywords": [
 				"weapon",
@@ -3720,7 +4314,8 @@
 				"other"
 			],
 			"source": [
-				"rg"
+				"rg",
+				"srb"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -3751,7 +4346,8 @@
 			],
 			"rules_text": "During the Aftermath, you run off into the darkness never to be seen again. During the Settlement Phase, you may archive this item to build the Mask Maker location.",
 			"source": [
-				"rg"
+				"rg",
+				"srb"
 			],
 			"armor_value": 2,
 			"hit_location": [
@@ -3816,7 +4412,8 @@
 			],
 			"rules_text": "Gains Devastating 2 when fighting the Watcher. *Accuracy is 9 - Twilight Sword proficiency level.",
 			"source": [
-				"rg"
+				"rg",
+				"bhe"
 			],
 			"weapon_stats": {
 				"speed": 1,
@@ -3852,7 +4449,8 @@
 			],
 			"rules_text": "At the Aftermath, 📖 King's Curse.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 4,
 			"hit_location": [
@@ -3875,7 +4473,8 @@
 			],
 			"rules_text": "At the Aftermath, 📖 King's Curse.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 4,
 			"hit_location": [
@@ -3898,7 +4497,8 @@
 			],
 			"rules_text": "At the Aftermath, 📖 King's Curse.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 4,
 			"hit_location": [
@@ -3921,7 +4521,8 @@
 			],
 			"rules_text": "At the Aftermath, 📖 King's Curse.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 4,
 			"hit_location": [
@@ -3944,7 +4545,8 @@
 			],
 			"rules_text": "At the Aftermath, 📖 King's Curse.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 4,
 			"hit_location": [
@@ -3969,7 +4571,9 @@
 			],
 			"rules_text": "Your courage is added to this weapon's strength.",
 			"source": [
-				"rg"
+				"rg",
+				"bhe",
+				"se"
 			],
 			"weapon_stats": {
 				"speed": 3,
@@ -3999,7 +4603,8 @@
 			],
 			"rules_text": "When you critically wound with this weapon, gain 2 bleeding tokens.",
 			"source": [
-				"rg"
+				"rg",
+				"bhe"
 			],
 			"weapon_stats": {
 				"speed": 6,
@@ -4037,7 +4642,9 @@
 				"metal"
 			],
 			"source": [
-				"rg"
+				"rg",
+				"bhe",
+				"srkm"
 			],
 			"weapon_stats": {
 				"speed": 1,
@@ -4073,7 +4680,8 @@
 			],
 			"rules_text": "-3 movement.\nSpend (a) or 1 survival to ignore a hit.",
 			"source": [
-				"rg"
+				"rg",
+				"bhe"
 			],
 			"weapon_stats": {
 				"speed": 1,
@@ -4099,7 +4707,8 @@
 			],
 			"rules_text": "On a Perfect hit, the monster is knocked down. Suffer a severe arm injury. All non-deaf survivors suffer 1 brain damage.",
 			"source": [
-				"rg"
+				"rg",
+				"bhe"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -4127,7 +4736,7 @@
 				"lantern",
 				"other"
 			],
-			"rules_text": "On Arrival, all survivors gain the Horripilation survivor status card. (See the Watcher's Al deck). When not insane, flip this card.",
+			"rules_text": "On Arrival, all survivors gain the Horripilation survivor status card. (See the Watcher's [AI] deck). When not insane, flip this card.",
 			"source": [
 				"rg"
 			],
@@ -4164,13 +4773,18 @@
 				"set",
 				"bone"
 			],
-			"rules_text": "Mindlock 1: Spend (a) , you now have exactly 1 mindlock token. When you suffer brain damage, ignore it and lose 1 mindlock token.",
 			"source": [
 				"cc"
 			],
 			"armor_value": 2,
 			"hit_location": [
 				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Mindlock",
+					"value": 1
+				}
 			],
 			"affinities": {
 				"right": "red"
@@ -4491,7 +5105,6 @@
 				"two-handed",
 				"bone"
 			],
-			"rules_text": "Saw: Spend O. For the rest of the round, your attacks with this weapon gain +2 luck.",
 			"source": [
 				"cc"
 			],
@@ -4507,6 +5120,9 @@
 				},
 				{
 					"name": "Savage"
+				},
+				{
+					"name": "Saw"
 				}
 			],
 			"affinities": {
@@ -4911,6 +5527,9 @@
 					],
 					"effect": "You may archive this to smash it, creating a vexing wave of white noise. Discard all\nmoods in play. The monster is dazed."
 				}
+			],
+			"arrows": [
+				"left"
 			]
 		},
 		{
@@ -5100,13 +5719,17 @@
 				"deathmetal",
 				"heavy"
 			],
-			"rules_text": "Death Geometry: Spend (m) (m) to place yourself in an unoccupied space adjacent to a monster or survivor. If it is a survivor, you both suffer ⭐️ brain damage.",
 			"source": [
 				"k"
 			],
 			"armor_value": 10,
 			"hit_location": [
 				"legs"
+			],
+			"special_rules": [
+				{
+					"name": "Death Geometry"
+				}
 			]
 		},
 		{
@@ -5121,7 +5744,7 @@
 				"deathmetal",
 				"heavy"
 			],
-			"rules_text": "If you attack from the monster's facing, cancel ® on the first selected",
+			"rules_text": "If you attack from the monster's facing, cancel <R> on the first selected",
 			"source": [
 				"k"
 			],
@@ -5305,6 +5928,9 @@
 					],
 					"effect": "After you attack with the weapon to the left of this, Deflect 2 for free."
 				}
+			],
+			"arrows": [
+				"left"
 			]
 		},
 		{
@@ -5566,7 +6192,7 @@
 				"stone",
 				"tablet"
 			],
-			"rules_text": "The Screaming Antelope has many broken and chipped teeth. All survivors can use the Toothpicker survival action. \nToothpicker: Before you attack the Screaming Antelope, spend 1 survival to aim for the monster's broken teeth. If a <R> during that attack would archive a survivor's weapon, ignore it.",
+			"rules_text": "The Screaming Antelope has many broken and chipped teeth. All survivors can use the Toothpicker survival action.\nToothpicker: Before you attack the Screaming Antelope, spend 1 survival to aim for the monster's broken teeth. If a <R> during that attack would archive a survivor's weapon, ignore it.",
 			"source": [
 				"o"
 			]
@@ -5743,7 +6369,8 @@
 			],
 			"rules_text": "While all gear in your gear grid has the bone keyword, reduce damage suffered by ⭐️ , to a minimum of 1.",
 			"source": [
-				"rg"
+				"rg",
+				"srbe"
 			],
 			"special_rules": [
 				{
@@ -5766,7 +6393,8 @@
 			],
 			"rules_text": "Ballad of Pride [9]: The survivors laugh, feeling omnipotent. They all gain Undeathable.",
 			"source": [
-				"rg"
+				"rg",
+				"sd"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -5823,7 +6451,8 @@
 			],
 			"rules_text": "When you return to the settlement, archive this and gain +1 population with the Levinblood ability.",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"special_rules": [
 				{
@@ -5865,7 +6494,8 @@
 			],
 			"rules_text": "At the end of the round, if you have not wounded the monster with this, it drains your blood. Gain 5 bleeding tokens and suffer bash.",
 			"source": [
-				"rg"
+				"rg",
+				"sd"
 			],
 			"weapon_stats": {
 				"speed": 9,
@@ -5903,7 +6533,8 @@
 			],
 			"rules_text": "(a) Consume: Ignore the effects of your permanent injuries until the end of the showdown. Limit once per showdown.",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"affinities": {
 				"right": "blue",
@@ -5922,7 +6553,8 @@
 			],
 			"rules_text": "+1 strength, +1 evasion",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"armor_value": 1,
 			"hit_location": [
@@ -5959,7 +6591,8 @@
 			],
 			"rules_text": "While wearing the Lantern Festival Top, double the attribute bonuses from your gear cards.",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"armor_value": 1,
 			"hit_location": [
@@ -5986,7 +6619,8 @@
 			],
 			"rules_text": "The festival fills all with pride. At the start of your act, all survivors gain +1 survival.",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"armor_value": 1,
 			"hit_location": [
@@ -6011,7 +6645,8 @@
 				"other"
 			],
 			"source": [
-				"rg"
+				"rg",
+				"w"
 			],
 			"armor_value": 0,
 			"hit_location": [
@@ -6043,7 +6678,8 @@
 			],
 			"rules_text": "During the Aftermath, 📖 King's Curse. When you gain this, cure all permanent leg injuries.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 5,
 			"hit_location": [
@@ -6066,7 +6702,8 @@
 			],
 			"rules_text": "During the Aftermath, 📖 King's Curse. You are hushed.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 5,
 			"hit_location": [
@@ -6089,7 +6726,8 @@
 			],
 			"rules_text": "During the Aftermath, 📖 King's Curse. When you depart, add 1 to each hit location with metal armor.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 5,
 			"hit_location": [
@@ -6113,7 +6751,8 @@
 			],
 			"rules_text": "You emanate a majestic aura. Monsters suffer -1 speed while targeting you.",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"special_rules": [
 				{
@@ -6140,7 +6779,8 @@
 			],
 			"rules_text": "During the Aftermath, 📖 King's Curse. When you gain this, cure all permanent arm injuries.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 5,
 			"hit_location": [
@@ -6163,7 +6803,8 @@
 			],
 			"rules_text": "During the Aftermath, 📖 King's Curse. You are not knocked down from suffering heavy or severe injuries.",
 			"source": [
-				"rg"
+				"rg",
+				"srkm"
 			],
 			"armor_value": 5,
 			"hit_location": [
@@ -6187,7 +6828,8 @@
 			],
 			"rules_text": "During the showdown, this gains +1 strength anytime a survivor rolls a (l). but suffers -1 strength anytime a survivor rolls a natural 1. (Track this with strength tokens.)",
 			"source": [
-				"rg"
+				"rg",
+				"w"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -6223,7 +6865,8 @@
 			],
 			"rules_text": "Gains +1 strength for each of your sword proficiency levels.",
 			"source": [
-				"rg"
+				"rg",
+				"se"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -6250,12 +6893,8 @@
 				"jewelry"
 			],
 			"source": [
-				"rg"
-			],
-			"special_rules": [
-				{
-					"name": "Frail"
-				}
+				"rg",
+				"srbe"
 			],
 			"affinities": {
 				"up": "blue",
@@ -6269,6 +6908,9 @@
 					],
 					"effect": "The weapon below this gains the bone keyword, Precision 1, and loses Frail."
 				}
+			],
+			"arrows": [
+				"down"
 			]
 		},
 		{
@@ -6283,7 +6925,8 @@
 				"finesse"
 			],
 			"source": [
-				"rg"
+				"rg",
+				"srbe"
 			],
 			"weapon_stats": {
 				"speed": 3,
@@ -6327,7 +6970,8 @@
 			],
 			"rules_text": "While all gear in your gear grid has the bone keyword, gain + ⭐️ insanity at the start of your act.",
 			"source": [
-				"rg"
+				"rg",
+				"srbe"
 			],
 			"affinities": {
 				"right": "red",
@@ -6344,7 +6988,8 @@
 			],
 			"rules_text": "A cherished keepsake from your friends in the sky. You will never forget them.",
 			"source": [
-				"rg"
+				"rg",
+				"srsg"
 			],
 			"special_rules": [
 				{
@@ -6372,7 +7017,8 @@
 			],
 			"rules_text": "If you archive this due to a Super-Dense [HL], the stone shards dig into the monster! It suffers a wound.",
 			"source": [
-				"rg"
+				"rg",
+				"ter"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -6401,7 +7047,8 @@
 			],
 			"rules_text": "You may dodge by gaining +1 survival instead of spending 1. Start the hunt phase 3 spaces closer to the monster.",
 			"source": [
-				"rg"
+				"rg",
+				"ph"
 			],
 			"special_rules": [
 				{
@@ -6425,7 +7072,8 @@
 			],
 			"rules_text": "When a survivor within 4 spaces of you is hit, spend a deflect token and ignore it.",
 			"source": [
-				"rg"
+				"rg",
+				"ph"
 			],
 			"weapon_stats": {
 				"speed": 1,
@@ -6463,7 +7111,8 @@
 			],
 			"rules_text": "Once per round, if another survivor misses all of their attack rolls, they gain (a) (m).",
 			"source": [
-				"rg"
+				"rg",
+				"ph"
 			],
 			"weapon_stats": {
 				"speed": 2,
@@ -8095,7 +8744,7 @@
 				"metal",
 				"other"
 			],
-			"rules_text": "Full Ensemble, +1 evasion\nAdd 2 to all hit locations. You may Pounce. When you do, move 6 spaces instead and double the strength of cumbersome weapons for the attack.",
+			"rules_text": "+1 evasion\nAdd 2 to all hit locations. You may Pounce. When you do, move 6 spaces instead and double the strength of cumbersome weapons for the attack.",
 			"source": [
 				"spt"
 			],
@@ -8458,8 +9107,8 @@
 			}
 		},
 		{
-			"id": "lg-unknown-1",
-			"name": "Necromancer’s Eye",
+			"id": "lg-1",
+			"name": "Necromancer's Eye",
 			"expansion": "lg",
 			"keywords": [
 				"item",
@@ -8468,6 +9117,10 @@
 				"other"
 			],
 			"rules_text": "Ignore the effects of blind.",
+			"source": [
+				"rg",
+				"srlg"
+			],
 			"armor_value": 2,
 			"hit_location": [
 				"head"
@@ -8493,7 +9146,7 @@
 			]
 		},
 		{
-			"id": "lg-unknown-2",
+			"id": "lg-2",
 			"name": "Golden Plate",
 			"expansion": "lg",
 			"keywords": [
@@ -8502,6 +9155,10 @@
 				"heavy"
 			],
 			"rules_text": "-1 evasion.",
+			"source": [
+				"rg",
+				"srlg"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -8526,7 +9183,7 @@
 			]
 		},
 		{
-			"id": "lg-unknown-3",
+			"id": "lg-3",
 			"name": "Lion God Statue",
 			"expansion": "lg",
 			"keywords": [
@@ -8535,6 +9192,10 @@
 				"heavy"
 			],
 			"rules_text": "-1 evasion.",
+			"source": [
+				"rg",
+				"srlg"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -8554,7 +9215,7 @@
 			]
 		},
 		{
-			"id": "lg-unknown-4",
+			"id": "lg-4",
 			"name": "Ancient Lion Claws",
 			"expansion": "lg",
 			"keywords": [
@@ -8563,6 +9224,10 @@
 				"heavy"
 			],
 			"rules_text": "-1 evasion. +2 strength while attacking with daggers or katars. You may move up to 2 additional spaces when you pounce.",
+			"source": [
+				"rg",
+				"se"
+			],
 			"armor_value": 2,
 			"hit_location": [
 				"arms"
@@ -8581,7 +9246,7 @@
 			}
 		},
 		{
-			"id": "lg-unknown-5",
+			"id": "lg-5",
 			"name": "Lantern Mehndi",
 			"expansion": "lg",
 			"keywords": [
@@ -8589,6 +9254,10 @@
 				"soluble",
 				"symbol",
 				"other"
+			],
+			"source": [
+				"rg",
+				"se"
 			],
 			"affinities": {
 				"down": "blue"
@@ -8608,13 +9277,17 @@
 			]
 		},
 		{
-			"id": "lg-unknown-6",
-			"name": "Glyph",
+			"id": "lg-6",
+			"name": "Glyph of Solitude",
 			"expansion": "lg",
 			"keywords": [
 				"item",
 				"soluble",
 				"symbol"
+			],
+			"source": [
+				"rg",
+				"se"
 			],
 			"affinities": {
 				"right": "green",
@@ -8635,7 +9308,7 @@
 			]
 		},
 		{
-			"id": "lg-unknown-7",
+			"id": "lg-7",
 			"name": "Butcher's Blood",
 			"expansion": "lg",
 			"keywords": [
@@ -8643,6 +9316,10 @@
 				"soluble",
 				"symbol",
 				"other"
+			],
+			"source": [
+				"rg",
+				"se"
 			],
 			"affinities": {
 				"up": "red",
@@ -8663,7 +9340,7 @@
 			]
 		},
 		{
-			"id": "lg-unknown-8",
+			"id": "lg-8",
 			"name": "Death Mehndi",
 			"expansion": "lg",
 			"keywords": [
@@ -8673,6 +9350,10 @@
 				"other"
 			],
 			"rules_text": "On a Perfect hit, gain 1d10 insanity. -4 to all brain trauma rolls.",
+			"source": [
+				"rg",
+				"se"
+			],
 			"special_rules": [
 				{
 					"name": "Cursed"
@@ -8685,7 +9366,7 @@
 			]
 		},
 		{
-			"id": "lg-unknown-9",
+			"id": "lg-9",
 			"name": "Bone Witch Mehndi",
 			"expansion": "lg",
 			"keywords": [
@@ -8693,6 +9374,10 @@
 				"soluble",
 				"symbol",
 				"other"
+			],
+			"source": [
+				"rg",
+				"se"
 			],
 			"affinities": {
 				"up": "blue",
@@ -8709,6 +9394,748 @@
 					"effect": "At the start of your act, you may spend 3 insanity to gain 1 survival or 1 survival to gain 3 insanity."
 				}
 			]
+		},
+		{
+			"id": "bk-spt-1",
+			"name": "Clasping Shield",
+			"expansion": "bk",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"metal",
+				"finesse"
+			],
+			"rules_text": "If another survivor would collide with you due to knockback, instead end their knockback and place them standing in the nearest unoccupied space to you.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 35,
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 7,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Block",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-spt-2",
+			"name": "Piercing Claws",
+			"expansion": "bk",
+			"keywords": [
+				"melee",
+				"katar",
+				"weapon",
+				"metal",
+				"finesse"
+			],
+			"rules_text": "If 3 or more of your attack rolls hit, remove a token from the monster before drawing [HL].",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 34,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 2
+				},
+				{
+					"name": "Paired"
+				}
+			],
+			"affinities": {
+				"down": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-pt-3",
+			"name": "Count Sandals",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "green",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle"
+					],
+					"effect": "On Arrival, lose 1 survival and gain +1 movement token."
+				}
+			]
+		},
+		{
+			"id": "bk-pt-4",
+			"name": "Count Tabard",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "green",
+				"down": "green",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-puzzle",
+						"green-puzzle"
+					],
+					"effect": "On Arrival, lose 1 survival and gain +1 speed token."
+				}
+			]
+		},
+		{
+			"id": "bk-pt-5",
+			"name": "Count Treukh",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Shred"
+				}
+			],
+			"affinities": {
+				"right": "red"
+			}
+		},
+		{
+			"id": "bk-pt-6",
+			"name": "Count Vest",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red",
+				"down": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "bk-pt-7",
+			"name": "Count Wrappings",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"red-puzzle",
+						"red-square"
+					],
+					"effect": "On Arrival, lose 2 survival and gain +2 strength tokens."
+				}
+			]
+		},
+		{
+			"id": "bk-pt-8",
+			"name": "Earl Boots",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "blue",
+				"left": "green"
+			}
+		},
+		{
+			"id": "bk-pt-9",
+			"name": "Earl Jaw Guard",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle"
+					],
+					"effect": "Your encourage affects all knocked-down survivors."
+				}
+			]
+		},
+		{
+			"id": "bk-pt-10",
+			"name": "Earl Raiment",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"cloth"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "Whenever you encourage, roll 1d10. On a 6+, all affected survivors gain +1 survival."
+				}
+			]
+		},
+		{
+			"id": "bk-pt-11",
+			"name": "Earl Sleeves",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"cloth"
+			],
+			"rules_text": "When you encourage, all affected survivors gain a deflect token.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"right": "green",
+				"down": "blue"
+			}
+		},
+		{
+			"id": "bk-pt-12",
+			"name": "Earl Tassets",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"cloth"
+			],
+			"rules_text": "When you depart, gain +3 survival.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"down": "blue",
+				"left": "green"
+			}
+		},
+		{
+			"id": "bk-pt-13",
+			"name": "Marchioness Blouse",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"fur"
+			],
+			"rules_text": "Swords in your gear grid without Deflect gain Deflect 1. Swords in your gear grid that already have Deflect increase the effect by 1.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 6,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "red",
+				"right": "blue",
+				"down": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-pt-14",
+			"name": "Marchioness Gloves",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 6,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"up": "red",
+				"right": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"blue-puzzle",
+						"blue-square"
+					],
+					"effect": "Riposte"
+				}
+			]
+		},
+		{
+			"id": "bk-pt-15",
+			"name": "Marchioness Gorget",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal"
+			],
+			"rules_text": "On Arrival, all non-deaf survivors gain +2 survival.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 6,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"right": "red",
+				"down": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "bk-pt-16",
+			"name": "Marchioness Sollerets",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"fur"
+			],
+			"rules_text": "Gain +2 movement while you have a sword in your gear grid.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 6,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-pt-17",
+			"name": "Marchioness Trousers",
+			"expansion": "bk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"fur"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 6,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "bk-18",
+			"name": "Wrath",
+			"expansion": "bk",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"nuclear",
+				"resin",
+				"finesse"
+			],
+			"rules_text": "When you critically wound with this, archive all tokens the monster has and inflict an additional wound for each.",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 13
+			},
+			"special_rules": [
+				{
+					"name": "Deadly",
+					"value": 3
+				}
+			]
+		},
+		{
+			"id": "bk-19",
+			"name": "Shrieking Bow",
+			"expansion": "bk",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"noisy"
+			],
+			"rules_text": "At the end of your attack, if you wounded the monster, roll 1d10. On a 7+, gain the priority target token.",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Range",
+					"value": 5
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-20",
+			"name": "Portable Waterphone",
+			"expansion": "bk",
+			"keywords": [
+				"item",
+				"instrument",
+				"noisy"
+			],
+			"rules_text": "(a): Tune the waterphone and roll 1d10. On an 8+, the vibrations affect the monster. Remove one of its tokens."
+		},
+		{
+			"id": "bk-21",
+			"name": "Magnum Knives",
+			"expansion": "bk",
+			"keywords": [
+				"weapon",
+				"thrown",
+				"sword",
+				"dagger",
+				"other"
+			],
+			"rules_text": "When you attack, if you are within 3 spaces of the monster, you may hit once automatically instead of making any attack rolls.",
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Range",
+					"value": 5
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-22",
+			"name": "Fellbrandt",
+			"expansion": "bk",
+			"keywords": [
+				"weapon",
+				"melee",
+				"grand",
+				"sword",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "When you wound the monster, it gains a -1 evasion token. Limit once per round.",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Deflect",
+					"value": 1
+				},
+				{
+					"name": "Devastating",
+					"value": 1
+				},
+				{
+					"name": "Sharp"
+				}
+			]
+		},
+		{
+			"id": "bk-23",
+			"name": "Everburn",
+			"expansion": "bk",
+			"keywords": [
+				"item",
+				"tool",
+				"metal",
+				"other"
+			],
+			"rules_text": "(a): One of your or an adjacent survivor's weapons gains Sharp and Deadly 2 until the end of the round. Limit once per round.",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 9,
+				"strength": 9
+			},
+			"affinities": {
+				"up": "blue"
+			}
+		},
+		{
+			"id": "bk-24",
+			"name": "Camping Bag",
+			"expansion": "bk",
+			"keywords": [
+				"item",
+				"heavy"
+			],
+			"rules_text": "-1 evasion\nOn Arrival, all survivors gain +3 survival.",
+			"affinities": {
+				"right": "green"
+			}
+		},
+		{
+			"id": "bk-25",
+			"name": "Black Gauntlet",
+			"expansion": "bk",
+			"keywords": [
+				"item",
+				"metal",
+				"other"
+			],
+			"rules_text": "Ignore severe injuries to the arms location. You cannot activate two-handed weapons.",
+			"armor_value": 2,
+			"hit_location": [
+				"arms"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "bk-26",
+			"name": "Iron",
+			"expansion": "bk",
+			"keywords": [
+				"weapon",
+				"melee",
+				"two-handed",
+				"metal"
+			],
+			"rules_text": "You may Concentrate. If you do, spend + to start of your next act (if a monster is within This gear cannot be",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 30
+			},
+			"special_rules": [
+				{
+					"name": "Unique"
+				},
+				{
+					"name": "Sharp"
+				},
+				{
+					"name": "Reach",
+					"value": 3
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "green",
+				"left": "red"
+			}
+		},
+		{
+			"id": "bk-27",
+			"name": "Hand",
+			"expansion": "bk",
+			"keywords": [
+				"club",
+				"grand",
+				"sword",
+				"massive",
+				"heavy"
+			],
+			"rules_text": "perform an attack with this weapon at the reach) that ignores Impervious and Parry. activated any other way.",
+			"special_rules": [
+				{
+					"name": "Devastating",
+					"value": 3
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "red",
+				"down": "red"
+			}
+		},
+		{
+			"id": "bk-28",
+			"name": "Black Knight Badge",
+			"expansion": "bk",
+			"keywords": [
+				"item",
+				"jewelry",
+				"knight"
+			],
+			"rules_text": "On Arrival, gain +1 strength token and draw 1 tactics card.",
+			"special_rules": [
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
 		},
 		{
 			"id": "dk-da-1",
@@ -9126,7 +10553,7 @@
 				"item",
 				"other"
 			],
-			"rules_text": "Cursed.\nYour destiny is fulfilled. You are always insane.",
+			"rules_text": "Your destiny is fulfilled. You are always insane.",
 			"source": [
 				"da"
 			],
@@ -9502,7 +10929,7 @@
 			]
 		},
 		{
-			"id": "dbk-unknown-11",
+			"id": "dbk-11",
 			"name": "Regenerating Blade",
 			"expansion": "dbk",
 			"keywords": [
@@ -9511,13 +10938,17 @@
 				"other"
 			],
 			"rules_text": "During the Settlement Phase, you may archive this to remove the Dismembered Arm or Dismembered Leg permanent injury from one survivor.",
+			"source": [
+				"rg",
+				"srdbk"
+			],
 			"affinities": {
 				"right": "blue",
 				"left": "green"
 			}
 		},
 		{
-			"id": "dbk-unknown-12",
+			"id": "dbk-12",
 			"name": "Calcified Digging Claw",
 			"expansion": "dbk",
 			"keywords": [
@@ -9527,6 +10958,9 @@
 				"pickaxe"
 			],
 			"rules_text": "During the Mineral Gathering story event, you may reroll one of your d10.",
+			"source": [
+				"se"
+			],
 			"weapon_stats": {
 				"speed": 1,
 				"accuracy": 4,
@@ -9545,7 +10979,7 @@
 			}
 		},
 		{
-			"id": "dbk-unknown-13",
+			"id": "dbk-13",
 			"name": "Calcified Shoulder Pads",
 			"expansion": "dbk",
 			"keywords": [
@@ -9554,6 +10988,9 @@
 				"heavy"
 			],
 			"rules_text": "Add 3 to all hit locations.",
+			"source": [
+				"se"
+			],
 			"affinities": {
 				"right": "green"
 			},
@@ -9568,7 +11005,7 @@
 			]
 		},
 		{
-			"id": "dbk-unknown-14",
+			"id": "dbk-14",
 			"name": "Calcified Greaves",
 			"expansion": "dbk",
 			"keywords": [
@@ -9577,6 +11014,9 @@
 				"heavy"
 			],
 			"rules_text": "- 1 movement. Add 3 to all hit locations.",
+			"source": [
+				"se"
+			],
 			"affinities": {
 				"left": "green"
 			},
@@ -9591,7 +11031,7 @@
 			]
 		},
 		{
-			"id": "dbk-unknown-15",
+			"id": "dbk-15",
 			"name": "Calcified Zanbato",
 			"expansion": "dbk",
 			"keywords": [
@@ -9601,6 +11041,9 @@
 				"two-handed",
 				"bone",
 				"heavy"
+			],
+			"source": [
+				"se"
 			],
 			"weapon_stats": {
 				"speed": 1,
@@ -9630,7 +11073,7 @@
 			]
 		},
 		{
-			"id": "dbk-unknown-16",
+			"id": "dbk-16",
 			"name": "Calcified Juggernaut Blade",
 			"expansion": "dbk",
 			"keywords": [
@@ -9641,6 +11084,10 @@
 				"other"
 			],
 			"rules_text": "This weapon gains +1 strength for each token you have.",
+			"source": [
+				"rg",
+				"srdbk"
+			],
 			"weapon_stats": {
 				"speed": 1,
 				"accuracy": 5,
@@ -9661,7 +11108,7 @@
 			}
 		},
 		{
-			"id": "dbk-unknown-17",
+			"id": "dbk-17",
 			"name": "Trash Crown",
 			"expansion": "dbk",
 			"keywords": [
@@ -9671,6 +11118,10 @@
 				"other"
 			],
 			"rules_text": "(a): Reveal the next 4 hit location cards and discard 3 that are not traps. Place remaining cards on top of the deck in any order.",
+			"source": [
+				"rg",
+				"se"
+			],
 			"armor_value": 4,
 			"hit_location": [
 				"head"
@@ -9681,7 +11132,7 @@
 			}
 		},
 		{
-			"id": "dbk-unknown-18",
+			"id": "dbk-18",
 			"name": "Hidden Crimson Jewel",
 			"expansion": "dbk",
 			"keywords": [
@@ -9690,6 +11141,10 @@
 				"other"
 			],
 			"rules_text": "Once per game phase, you may reroll one d10.",
+			"source": [
+				"rg",
+				"se"
+			],
 			"special_rules": [
 				{
 					"name": "Irreplaceable"
@@ -9706,8 +11161,8 @@
 			}
 		},
 		{
-			"id": "fk-unknown-1",
-			"name": "Flower Knight",
+			"id": "fk-1",
+			"name": "Flower Knight Badge",
 			"expansion": "fk",
 			"keywords": [
 				"item",
@@ -9715,6 +11170,9 @@
 				"badge"
 			],
 			"rules_text": "At the start of the showdown, draw 1 tactics card and gain +1 evasion token.",
+			"source": [
+				"srfk"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -9725,7 +11183,7 @@
 			}
 		},
 		{
-			"id": "fk-unknown-2",
+			"id": "fk-2",
 			"name": "Satchel",
 			"expansion": "fk",
 			"keywords": [
@@ -9734,6 +11192,9 @@
 				"stinky"
 			],
 			"rules_text": "You may depart with one resource card. If that resource is Perishable, it is not destroyed.",
+			"source": [
+				"cr"
+			],
 			"affinities": {
 				"up": "green",
 				"down": "green",
@@ -9741,7 +11202,7 @@
 			}
 		},
 		{
-			"id": "fk-unknown-3",
+			"id": "fk-3",
 			"name": "Vespertine Foil",
 			"expansion": "fk",
 			"keywords": [
@@ -9751,6 +11212,9 @@
 				"fragile"
 			],
 			"rules_text": "At the beginning of each settlement phase, archive this unless you spend 1 Flower resource.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 4,
 				"accuracy": 5,
@@ -9771,7 +11235,7 @@
 			]
 		},
 		{
-			"id": "fk-unknown-4",
+			"id": "fk-4",
 			"name": "Vespertine Cello",
 			"expansion": "fk",
 			"keywords": [
@@ -9781,6 +11245,9 @@
 				"other"
 			],
 			"rules_text": "At start of showdown, all other survivors with an instrument in their gear grid gain +1 luck token.",
+			"source": [
+				"cr"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -9791,7 +11258,7 @@
 			}
 		},
 		{
-			"id": "fk-unknown-5",
+			"id": "fk-5",
 			"name": "Vespertine Arrow",
 			"expansion": "fk",
 			"keywords": [
@@ -9800,6 +11267,9 @@
 				"arrow"
 			],
 			"rules_text": "Archive after use. If your attack misses, place a Flower Patch terrain tile adjacent to the monster.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 6,
@@ -9816,7 +11286,7 @@
 			]
 		},
 		{
-			"id": "fk-unknown-6",
+			"id": "fk-6",
 			"name": "Vespertine Bow",
 			"expansion": "fk",
 			"keywords": [
@@ -9827,6 +11297,9 @@
 				"other"
 			],
 			"rules_text": "Before each attack, you may choose for Vespertine Bow to have slow, +4 accuracy, and Range: 9 for that attack.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 3,
 				"accuracy": 6,
@@ -9847,7 +11320,7 @@
 			}
 		},
 		{
-			"id": "fk-unknown-7",
+			"id": "fk-7",
 			"name": "Sleeping Virus Flower",
 			"expansion": "fk",
 			"keywords": [
@@ -9855,6 +11328,11 @@
 				"flammable"
 			],
 			"rules_text": "+1 Luck. When you die, a flower blooms from your corpse. Add 📖 A Warm Virus to the timeline next year. You are the guest.",
+			"source": [
+				"rg",
+				"se",
+				"srfk"
+			],
 			"special_rules": [
 				{
 					"name": "Cursed"
@@ -9868,7 +11346,7 @@
 			}
 		},
 		{
-			"id": "fk-unknown-8",
+			"id": "fk-8",
 			"name": "Flower Knight Helm",
 			"expansion": "fk",
 			"keywords": [
@@ -9876,6 +11354,9 @@
 				"heavy"
 			],
 			"rules_text": "+1 Accuracy.",
+			"source": [
+				"cr"
+			],
 			"armor_value": 3,
 			"hit_location": [
 				"head"
@@ -9896,7 +11377,7 @@
 			]
 		},
 		{
-			"id": "fk-unknown-9",
+			"id": "fk-9",
 			"name": "Replica Flower Sword",
 			"expansion": "fk",
 			"keywords": [
@@ -9906,6 +11387,9 @@
 				"sword"
 			],
 			"rules_text": "You cannot dodge.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 6,
@@ -9933,6 +11417,871 @@
 					"effect": "Gains Sharp. +1 Evasion."
 				}
 			]
+		},
+		{
+			"id": "frog-fr-1",
+			"name": "Frogdog Mask",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane"
+			],
+			"source": [
+				"fr"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-puzzle"
+					],
+					"effect": "When you suffer the effects of gas, roll 1d10. On a 6+, ignore it."
+				}
+			]
+		},
+		{
+			"id": "frog-fr-2",
+			"name": "Frogdog Sleeves",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane"
+			],
+			"source": [
+				"fr"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"right": "green",
+				"down": "blue",
+				"left": "green"
+			}
+		},
+		{
+			"id": "frog-fr-3",
+			"name": "Frogdog Vest",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane"
+			],
+			"rules_text": "(a): Inflate. Add 1 to a hit location that is wearing armor.",
+			"source": [
+				"fr"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "green"
+			}
+		},
+		{
+			"id": "frog-fr-4",
+			"name": "Frogdog Suit",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane"
+			],
+			"rules_text": "After resolving knockback, if you are knocked down, you may stand.",
+			"source": [
+				"fr"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"up": "green",
+				"down": "green"
+			}
+		},
+		{
+			"id": "frog-fr-5",
+			"name": "Frogdog Boots",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane"
+			],
+			"source": [
+				"fr"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"legs"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "Burst! During a survival opportunity, spend all leg armor points (minimum 1) to suffer knockback 5 in any direction."
+				}
+			]
+		},
+		{
+			"id": "frog-fr-6",
+			"name": "Vertebrayonet",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"bone"
+			],
+			"rules_text": "This gains +2 luck when attempting to wound hit locations with persistent injuries.",
+			"source": [
+				"fr"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 8,
+				"strength": 2
+			},
+			"affinities": {
+				"right": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "frog-fr-7",
+			"name": "Long Club",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"two-handed",
+				"stinky"
+			],
+			"source": [
+				"fr"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"down": "green"
+			}
+		},
+		{
+			"id": "frog-fr-8",
+			"name": "Crest Axe",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"axe",
+				"metal",
+				"stinky"
+			],
+			"rules_text": "While insane, this gains +4 strength.",
+			"source": [
+				"fr"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 0
+			},
+			"affinities": {
+				"up": "red",
+				"right": "blue"
+			}
+		},
+		{
+			"id": "frog-fr-9",
+			"name": "Grappleclaw",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"scythe",
+				"whip",
+				"finesse"
+			],
+			"rules_text": "When this causes a critical wound, place yourself in an unoccupied space adjacent to the monster.\n(a): This gains Reach 5 until the end of the round.",
+			"source": [
+				"fr"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Deadly",
+					"value": 1
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "blue",
+				"down": "red"
+			}
+		},
+		{
+			"id": "frog-fr-10",
+			"name": "Spiked Buckler",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"bone"
+			],
+			"rules_text": "When this blocks a hit, roll 1d10. On a 9+, the monster suffers a wound. Limit once per round.",
+			"source": [
+				"fr"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 1
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 2
+				},
+				{
+					"name": "Block",
+					"value": 1
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "frog-fr-11",
+			"name": "Acid Bombs",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"thrown",
+				"ranged",
+				"stinky",
+				"soluble"
+			],
+			"rules_text": "On a Perfect hit, discard a mood in play.",
+			"source": [
+				"fr"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Activation Limit",
+					"value": 7
+				},
+				{
+					"name": "Range",
+					"value": 4
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "frog-fr-12",
+			"name": "Frogdoggles",
+			"expansion": "frog",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "While insane, at the start of your act, reveal the top cards of the [AI] and [HL] decks.",
+			"source": [
+				"fr"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "While stinky, gain +1 accuracy."
+				}
+			]
+		},
+		{
+			"id": "frog-fr-13",
+			"name": "Turbo Tonic",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"consumable",
+				"soluble"
+			],
+			"rules_text": "While insane, gain +2 speed and suffer -1 accuracy.",
+			"source": [
+				"fr"
+			],
+			"affinities": {
+				"right": "blue"
+			}
+		},
+		{
+			"id": "frog-fr-14",
+			"name": "Vigor Capsule",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"consumable",
+				"soluble"
+			],
+			"source": [
+				"fr"
+			],
+			"affinities": {
+				"up": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle"
+					],
+					"effect": "While insane, gain +1 movement."
+				}
+			]
+		},
+		{
+			"id": "frog-fr-15",
+			"name": "Lure Lantern",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"lantern",
+				"tool"
+			],
+			"rules_text": "After Hunt Phase setup, place the Noodling of Death event on any hunt space.",
+			"source": [
+				"fr"
+			],
+			"affinities": {
+				"left": "blue"
+			}
+		},
+		{
+			"id": "frog-fr-16",
+			"name": "Frogwhistle",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"instrument",
+				"noisy"
+			],
+			"source": [
+				"fr"
+			],
+			"affinities": {
+				"right": "red",
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"green-puzzle"
+					],
+					"effect": "On Arrival, you play a colorful note. Stinky survivors gain +1 survival and a +1 strength token. Other survivors gain +1 insanity."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-17",
+			"name": "Bullfrog Helm",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"ts"
+			],
+			"armor_value": 7,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle"
+					],
+					"effect": "When you depart with a heavy weapon, gain +6 insanity."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-18",
+			"name": "Bullfrog Bracers",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"ts"
+			],
+			"armor_value": 7,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"down": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle"
+					],
+					"effect": "Your attacks with heavy weapons gain +1 accuracy."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-19",
+			"name": "Bullfrog Cuirass",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"ts"
+			],
+			"armor_value": 7,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "blue",
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle"
+					],
+					"effect": "When you depart, add I to all hit locations for each heavy weapon in your gear grid."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-20",
+			"name": "Bullfrog Dress",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"membrane",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"ts"
+			],
+			"armor_value": 7,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-puzzle",
+						"blue-square",
+						"red-square"
+					],
+					"effect": "While insane, your heavy weapons gain Surpass 10."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-21",
+			"name": "Bullfrog Boots",
+			"expansion": "frog",
+			"keywords": [
+				"armor",
+				"set",
+				"heavy",
+				"membrane"
+			],
+			"source": [
+				"ts"
+			],
+			"armor_value": 7,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"up": "red",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "When you depart with a heavy weapon, gain a +1 movement token."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-22",
+			"name": "Bullfrog Halberd",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "If all your attack rolls hit and you draw its Trap!, the monster is knocked down after the Trap! is resolved.",
+			"source": [
+				"ts"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 8,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Onslaught"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"left": "red"
+			}
+		},
+		{
+			"id": "frog-ts-23",
+			"name": "Bullfrog Mace",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"ts"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 9,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Onslaught"
+				}
+			],
+			"affinities": {
+				"left": "red"
+			}
+		},
+		{
+			"id": "frog-ts-24",
+			"name": "Bullfrog Scimitar",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"scimitar",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "When you spend (m)(a) simultaneously, this gains Sharp until the end of the round.",
+			"source": [
+				"ts"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 8,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Onslaught"
+				}
+			],
+			"affinities": {
+				"left": "red"
+			}
+		},
+		{
+			"id": "frog-ts-25",
+			"name": "Bullcharge Shield",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "Add 1 to all hit locations.",
+			"source": [
+				"ts"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 8
+			},
+			"affinities": {
+				"up": "green",
+				"right": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"red-square"
+					],
+					"effect": "When you spend (m)(a) simultaneously, perform Deflect 1 for free."
+				}
+			]
+		},
+		{
+			"id": "frog-ts-26",
+			"name": "Heavyfrog Lantern",
+			"expansion": "frog",
+			"keywords": [
+				"lantern",
+				"copper",
+				"metal",
+				"heavy",
+				"other",
+				"speed"
+			],
+			"rules_text": "-1 speed\nAll your melee weapons are heavy.",
+			"source": [
+				"ts"
+			],
+			"affinities": {
+				"down": "blue"
+			}
+		},
+		{
+			"id": "frog-ts-27",
+			"name": "Bullfrog Bauble",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "(a): If insane, spend x from one of your hit locations and select a knocked down survivor. They stand and add x to a hit location.",
+			"source": [
+				"ts"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "blue",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "frog-pt-28",
+			"name": "Grimacing Guillotine",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"two-handed",
+				"tool"
+			],
+			"rules_text": "Once per round, if adjacent to the monster when it suffers a critical wound, you may spend 1 survival to cut its flesh and inflict another wound.",
+			"source": [
+				"pt",
+				"ir",
+				"srf"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 8
+			},
+			"affinities": {
+				"right": "blue",
+				"down": "red"
+			}
+		},
+		{
+			"id": "frog-pt-29",
+			"name": "Jaw Saw",
+			"expansion": "frog",
+			"keywords": [
+				"weapon",
+				"melee",
+				"two-handed",
+				"grand",
+				"saw",
+				"bone",
+				"heavy"
+			],
+			"source": [
+				"pt",
+				"ir",
+				"srf"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "blue",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle",
+						"blue-square"
+					],
+					"effect": "Saw"
+				}
+			]
+		},
+		{
+			"id": "frog-30",
+			"name": "Dark Water Pearl",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"other"
+			],
+			"rules_text": "When you depart, set one of your attributes to your current insanity. If your insanity becomes 0 or less, you die.",
+			"special_rules": [
+				{
+					"name": "Cursed"
+				}
+			]
+		},
+		{
+			"id": "frog-31",
+			"name": "Preserved Dogpole",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"heavy",
+				"stinky",
+				"consumable"
+			],
+			"rules_text": "(a): Archive this to throw the dogpole. Place the Preserved Dogpole terrain tile up to five spaces away from you.",
+			"affinities": {
+				"up": "green",
+				"right": "green",
+				"down": "blue",
+				"left": "blue"
+			}
 		},
 		{
 			"id": "gorm-g-1",
@@ -10309,7 +12658,7 @@
 				"melee",
 				"club"
 			],
-			"rules_text": "When you critically wound, the next time the monster would draw Al, it performs Basic Action instead.",
+			"rules_text": "When you critically wound, the next time the monster would draw [AI], it performs Basic Action instead.",
 			"source": [
 				"g"
 			],
@@ -10414,7 +12763,7 @@
 				"item",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Once per showdown, gain +1 strength token for each  green affinity you have.",
+			"rules_text": "(a) Consume: Once per showdown, gain +1 strength token for each [g] you have.",
 			"source": [
 				"gr"
 			],
@@ -10437,209 +12786,7 @@
 			]
 		},
 		{
-			"id": "gk-unknown-1",
-			"name": "Green Gloves",
-			"expansion": "gk",
-			"keywords": [
-				"armor",
-				"set",
-				"metal"
-			],
-			"rules_text": "+2 Strength.",
-			"armor_value": 5,
-			"hit_location": [
-				"arms"
-			],
-			"affinities": {
-				"right": "red",
-				"down": "red"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"red-puzzle",
-						"red-puzzle"
-					],
-					"effect": "+6 Luck when attempting to wound Parry hit locations."
-				}
-			]
-		},
-		{
-			"id": "gk-unknown-2",
-			"name": "Green Helm",
-			"expansion": "gk",
-			"keywords": [
-				"armor",
-				"set",
-				"bone",
-				"metal"
-			],
-			"rules_text": "+1 Luck. \nWhen a monster attacks you, you may elect to take a hit on the head and roll 1d10. On a 6+, ignore the hit. If adjacent, it suffers 1 wound.",
-			"armor_value": 5,
-			"hit_location": [
-				"head"
-			],
-			"affinities": {
-				"down": "green",
-				"left": "red"
-			}
-		},
-		{
-			"id": "gk-unknown-3",
-			"name": "Griswaldo",
-			"expansion": "gk",
-			"keywords": [
-				"weapon",
-				"set",
-				"melee",
-				"sword",
-				"finesse",
-				"bone",
-				"metal"
-			],
-			"rules_text": "When you wound, Block 2 with Fetorsaurus for free.",
-			"weapon_stats": {
-				"speed": 3,
-				"accuracy": 4,
-				"strength": 15
-			},
-			"special_rules": [
-				{
-					"name": "Savage"
-				},
-				{
-					"name": "Sharp"
-				},
-				{
-					"name": "Deadly"
-				}
-			],
-			"affinities": {
-				"up": "red",
-				"right": "green"
-			}
-		},
-		{
-			"id": "gk-unknown-4",
-			"name": "Green Plate",
-			"expansion": "gk",
-			"keywords": [
-				"armor",
-				"set",
-				"metal",
-				"gormskin"
-			],
-			"rules_text": "At the start of the showdown, draw 3 tactics cards.",
-			"armor_value": 5,
-			"hit_location": [
-				"chest"
-			],
-			"affinities": {
-				"up": "green",
-				"right": "blue",
-				"left": "green"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"blue-puzzle",
-						"blue-puzzle",
-						"green-puzzle",
-						"green-puzzle"
-					],
-					"effect": "When you attack, the extra weight grants leverage. Your weapon gains the club keyword."
-				}
-			]
-		},
-		{
-			"id": "gk-unknown-5",
-			"name": "Fetorsaurus",
-			"expansion": "gk",
-			"keywords": [
-				"weapon",
-				"set",
-				"melee",
-				"shield",
-				"metal"
-			],
-			"rules_text": "Add 2 to all hit locations. While you carry this, reduce ⭐️ by 1.",
-			"weapon_stats": {
-				"speed": 2,
-				"accuracy": 5,
-				"strength": 9
-			},
-			"special_rules": [
-				{
-					"name": "Block",
-					"value": 2
-				}
-			],
-			"affinities": {
-				"down": "green",
-				"left": "blue"
-			}
-		},
-		{
-			"id": "gk-unknown-6",
-			"name": "Green Faulds",
-			"expansion": "gk",
-			"keywords": [
-				"armor",
-				"set",
-				"metal",
-				"other"
-			],
-			"rules_text": "+1 Evasion.",
-			"armor_value": 5,
-			"hit_location": [
-				"waist"
-			],
-			"affinities": {
-				"up": "blue",
-				"right": "green"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"blue-puzzle",
-						"green-puzzle"
-					],
-					"effect": "After drawing hit locations from an attack, you may discard 1 First Strike hit location card."
-				}
-			]
-		},
-		{
-			"id": "gk-unknown-7",
-			"name": "Green Boots",
-			"expansion": "gk",
-			"keywords": [
-				"armor",
-				"set",
-				"bone",
-				"heavy",
-				"metal"
-			],
-			"rules_text": "You may use the Tumble fighting art.",
-			"armor_value": 5,
-			"hit_location": [
-				"legs"
-			],
-			"affinities": {
-				"up": "green",
-				"left": "green"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"green-puzzle",
-						"green-puzzle"
-					],
-					"effect": "You successfully tumble on 2+ instead of 6+."
-				}
-			]
-		},
-		{
-			"id": "lk-unknown-1",
+			"id": "lk-1",
 			"name": "Lion Knight Badge",
 			"expansion": "lk",
 			"keywords": [
@@ -10648,6 +12795,10 @@
 				"knight"
 			],
 			"rules_text": "Gain +1 accuracy. At the start of the showdown, draw 1 Tactics card.",
+			"source": [
+				"rg",
+				"srlk"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -10655,7 +12806,7 @@
 			]
 		},
 		{
-			"id": "lk-unknown-2",
+			"id": "lk-2",
 			"name": "Hideous Disguise",
 			"expansion": "lk",
 			"keywords": [
@@ -10665,6 +12816,9 @@
 				"other"
 			],
 			"rules_text": "Gain +1 strength. At the start of the showdown, if you are fighting the Lion Knight, choose your Role card.",
+			"source": [
+				"srlk"
+			],
 			"armor_value": 2,
 			"hit_location": [
 				"head"
@@ -10679,7 +12833,7 @@
 			]
 		},
 		{
-			"id": "lk-unknown-3",
+			"id": "lk-3",
 			"name": "Lion Knight's Right Claw",
 			"expansion": "lk",
 			"keywords": [
@@ -10688,6 +12842,9 @@
 				"katar"
 			],
 			"rules_text": "with Lion Knight's Left Claw",
+			"source": [
+				"srlk"
+			],
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 8,
@@ -10718,7 +12875,7 @@
 			]
 		},
 		{
-			"id": "lk-unknown-4",
+			"id": "lk-4",
 			"name": "Lion Knight's Left Claw",
 			"expansion": "lk",
 			"keywords": [
@@ -10727,6 +12884,9 @@
 				"katar"
 			],
 			"rules_text": "Paired with Lion Knight's Right Claw",
+			"source": [
+				"srlk"
+			],
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 5,
@@ -10757,8 +12917,8 @@
 			]
 		},
 		{
-			"id": "mh-unknown-1",
-			"name": "Reveberating Lantern",
+			"id": "mh-1",
+			"name": "Reverberating Lantern",
 			"expansion": "mh",
 			"keywords": [
 				"item",
@@ -10777,7 +12937,7 @@
 			}
 		},
 		{
-			"id": "mh-unknown-2",
+			"id": "mh-2",
 			"name": "Hunter's Heart",
 			"expansion": "mh",
 			"keywords": [
@@ -10787,6 +12947,10 @@
 				"heavy"
 			],
 			"rules_text": "If you die, the heart crawls back to the settlement. Roll 1d10. On a 7+, it regrows you. During the settlement phase, you may archive this to Bleeding Heart.",
+			"source": [
+				"rg",
+				"srm"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -10794,7 +12958,7 @@
 			]
 		},
 		{
-			"id": "mh-unknown-3",
+			"id": "mh-3",
 			"name": "Deathpact",
 			"expansion": "mh",
 			"keywords": [
@@ -10803,6 +12967,10 @@
 				"fragile"
 			],
 			"rules_text": "At the start of your act, gain +1 survival. Once per campaign, you may fire the gun to automatically hit and inflict a critical wound.",
+			"source": [
+				"rg",
+				"srm"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -10814,7 +12982,7 @@
 			}
 		},
 		{
-			"id": "mh-unknown-4",
+			"id": "mh-4",
 			"name": "Tool Belt",
 			"expansion": "mh",
 			"keywords": [
@@ -10823,6 +12991,10 @@
 				"fragile"
 			],
 			"rules_text": "If you have no weapons in your gear grid, gain +3 evasion. Tools in your gear grid lose frail. Tools with attack profiles gain +1 speed, +3 accuracy, and sharp.",
+			"source": [
+				"rg",
+				"srm"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -10834,13 +13006,16 @@
 			}
 		},
 		{
-			"id": "mh-unknown-5",
-			"name": "Manhunter’ Hat",
+			"id": "mh-5",
+			"name": "Manhunter's Hat",
 			"expansion": "mh",
 			"keywords": [
 				"item",
 				"rawhide",
 				"leather"
+			],
+			"source": [
+				"srm"
 			],
 			"special_rules": [
 				{
@@ -10848,6 +13023,9 @@
 				},
 				{
 					"name": "Unique"
+				},
+				{
+					"name": "Outfit"
 				}
 			],
 			"affinities": {
@@ -10866,7 +13044,644 @@
 			]
 		},
 		{
-			"id": "slen-unknown-1",
+			"id": "par-pt-1",
+			"name": "Maul Scab",
+			"expansion": "par",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"two-handed",
+				"soluble"
+			],
+			"rules_text": "On a Perfect hit, place a token on this gear. If it is the third token, you gain 3 bleeding tokens, the monster is knocked down, and archive this.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 6
+			},
+			"affinities": {
+				"left": "red"
+			}
+		},
+		{
+			"id": "par-pt-2",
+			"name": "Sword Scab",
+			"expansion": "par",
+			"keywords": [
+				"weapon",
+				"melee",
+				"two-handed",
+				"finesse",
+				"soluble"
+			],
+			"rules_text": "When you wound with this, the force of the blow shatters the blade. Gain 3 bleeding tokens and archive this.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Devastating",
+					"value": 2
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "par-pt-3",
+			"name": "Bow Scab",
+			"expansion": "par",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"noisy",
+				"soluble"
+			],
+			"rules_text": "At the end of your attack, if you wounded the monster, roll 1d10. On a 1, gain 3 bleeding tokens and archive this.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Range",
+					"value": 5
+				}
+			],
+			"affinities": {
+				"right": "red"
+			}
+		},
+		{
+			"id": "par-pt-4",
+			"name": "Halberd Scab",
+			"expansion": "par",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"two-handed",
+				"soluble"
+			],
+			"rules_text": "-2 movement. After attacking, if standing, you may move up to 2 spaces.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 4,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Bloodthirst"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"up": "red"
+			}
+		},
+		{
+			"id": "par-pt-5",
+			"name": "Knife Scab",
+			"expansion": "par",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"fist & tooth",
+				"soluble"
+			],
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 8,
+				"strength": 2
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Bloodthirst"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			}
+		},
+		{
+			"id": "rw-1",
+			"name": "Red Cloak",
+			"expansion": "rw",
+			"keywords": [
+				"item",
+				"cult",
+				"other"
+			],
+			"rules_text": "At the start of your act, gain a bleeding token.",
+			"source": [
+				"brc"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Selfish"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-square",
+						"blue-square"
+					],
+					"effect": "After Hunt phase setup, place the Red Incursion event on any hunt space."
+				}
+			]
+		},
+		{
+			"id": "rw-2",
+			"name": "Black & Red Armet",
+			"expansion": "rw",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"resin"
+			],
+			"rules_text": "Focused ire. When you transpose with a survivor that is currently a monster's target, you may become the target instead.",
+			"source": [
+				"brc"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "blue"
+			}
+		},
+		{
+			"id": "rw-3",
+			"name": "Black & Red Gauntlets",
+			"expansion": "rw",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"resin"
+			],
+			"rules_text": "Ghostly ease. After you transpose, your attacks gain +2 speed and ignore Cumbersome until the end of the round.",
+			"source": [
+				"brc"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"up": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "rw-4",
+			"name": "Black & Red Cuirass",
+			"expansion": "rw",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"resin"
+			],
+			"rules_text": "At the end of your act, gain a -1 accuracy token if you do not have one.",
+			"source": [
+				"brc"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"blue-puzzle",
+						"green-square"
+					],
+					"effect": "When you are hit, archive a -1 accuracy token to ignore that hit."
+				}
+			]
+		},
+		{
+			"id": "rw-5",
+			"name": "Black & Red Tonlet",
+			"expansion": "rw",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"resin"
+			],
+			"source": [
+				"brc"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"right": "green",
+				"down": "green",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "rw-6",
+			"name": "Black & Red Greaves",
+			"expansion": "rw",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"resin"
+			],
+			"rules_text": "Increase all knockback you suffer by 4.",
+			"source": [
+				"brc"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-square",
+						"green-square"
+					],
+					"effect": "You have +2 evasion while you have 5 or more resin gear in your gear grid."
+				}
+			]
+		},
+		{
+			"id": "rw-7",
+			"name": "Hyperelastic Bow",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"resin"
+			],
+			"rules_text": "Increase the range of this by your permanent strength, up to a maximum of Range: 10.",
+			"source": [
+				"brc"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Aim"
+				},
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Range",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"left": "green"
+			}
+		},
+		{
+			"id": "rw-8",
+			"name": "Hyperelastic Sword",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"metal",
+				"resin"
+			],
+			"rules_text": "When you fail to wound a hit location with this, after performing any reactions, draw another [HL]. Limit once per attack.",
+			"source": [
+				"brc"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 5
+			},
+			"affinities": {
+				"right": "green"
+			}
+		},
+		{
+			"id": "rw-9",
+			"name": "Hyperelastic Shield",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"metal",
+				"resin"
+			],
+			"rules_text": "The first time you block a hit with this each showdown, suffer knockback 4 and ignore all remaining unresolved hits.",
+			"source": [
+				"brc"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Block",
+					"value": 1
+				}
+			],
+			"affinities": {
+				"up": "green"
+			}
+		},
+		{
+			"id": "rw-10",
+			"name": "Deprivation Skinsuit",
+			"expansion": "rw",
+			"keywords": [
+				"item",
+				"resin"
+			],
+			"rules_text": "-10 evasion Do not gain bleeding tokens from Red Cloak.",
+			"special_rules": [
+				{
+					"name": "Cursed"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-square"
+					],
+					"effect": "When you are knocked down, roll 1d10. On a 3+, you bounce back up and stand."
+				}
+			]
+		},
+		{
+			"id": "rw-11",
+			"name": "Speaker Cult Knife",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"fist & tooth",
+				"metal",
+				"cult"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "While insane and not wearing armor or accessories, gain +2 evasion and +2 strength while attacking with this."
+				}
+			]
+		},
+		{
+			"id": "rw-12",
+			"name": "Worn Brawling Bow",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"melee",
+				"ranged",
+				"bow",
+				"katar",
+				"two-handed",
+				"cult"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 11
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Range",
+					"value": 2
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "When you wound with this, if it is the first time the monster has been wounded this round, inflict 1 additional wound."
+				}
+			]
+		},
+		{
+			"id": "rw-13",
+			"name": "Worn Strafing Bow",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"melee",
+				"ranged",
+				"bow",
+				"dagger",
+				"two-handed",
+				"cult"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 8
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Range",
+					"value": 4
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-square",
+						"green-puzzle",
+						"red-square"
+					],
+					"effect": "When you hit with this, you may draw hit locations from the top of the hit location discard pile instead of the deck."
+				}
+			]
+		},
+		{
+			"id": "rw-14",
+			"name": "Worn Seeking Bow",
+			"expansion": "rw",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"cult"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Range",
+					"value": 8
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "blue",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "When another survivor wounds the monster, this weapon gains Savage and Deadly 3 until the end of the round."
+				}
+			]
+		},
+		{
+			"id": "slen-1",
 			"name": "Gloom Bracelets",
 			"expansion": "slen",
 			"keywords": [
@@ -10877,6 +13692,9 @@
 				"heavy"
 			],
 			"rules_text": "When you depart, gain +2 insanity. When you suffer a severe arm injury, archive this card.",
+			"source": [
+				"cr"
+			],
 			"armor_value": 6,
 			"hit_location": [
 				"arms"
@@ -10893,7 +13711,7 @@
 			}
 		},
 		{
-			"id": "slen-unknown-2",
+			"id": "slen-2",
 			"name": "Gloom-Coated Arrow",
 			"expansion": "slen",
 			"keywords": [
@@ -10903,6 +13721,9 @@
 				"gloomy"
 			],
 			"rules_text": "After attempting to wound each hit location, place it on top of the deck instead of in the discard pile. Use once per showdown.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 5,
 				"accuracy": 6,
@@ -10921,7 +13742,7 @@
 			]
 		},
 		{
-			"id": "slen-unknown-3",
+			"id": "slen-3",
 			"name": "Gloom Mehndi",
 			"expansion": "slen",
 			"keywords": [
@@ -10930,6 +13751,9 @@
 				"soluble"
 			],
 			"rules_text": "When you depart, gain 1 to all hit locations. When you gain the Crystal Skin ability, gain the Crystal Sword Mold strange resource.",
+			"source": [
+				"cr"
+			],
 			"affinities": {
 				"right": "red",
 				"down": "red",
@@ -10937,7 +13761,7 @@
 			}
 		},
 		{
-			"id": "slen-unknown-4",
+			"id": "slen-4",
 			"name": "Dark Water Vial",
 			"expansion": "slen",
 			"keywords": [
@@ -10947,12 +13771,15 @@
 				"fragile"
 			],
 			"rules_text": "(a) Consume: You are knocked down and cannot gain bleeding tokens until the end of the round. Use once per showdown.",
+			"source": [
+				"cr"
+			],
 			"affinities": {
 				"down": "green"
 			}
 		},
 		{
-			"id": "slen-unknown-5",
+			"id": "slen-5",
 			"name": "Raptor-Worm Collar",
 			"expansion": "slen",
 			"keywords": [
@@ -10961,13 +13788,16 @@
 				"gloomy"
 			],
 			"rules_text": "You may encourage without spending survival. When you encourage a survivor, they suffer 2 brain damage.",
+			"source": [
+				"cr"
+			],
 			"affinities": {
 				"down": "green",
 				"left": "red"
 			}
 		},
 		{
-			"id": "slen-unknown-6",
+			"id": "slen-6",
 			"name": "Gloom Cream",
 			"expansion": "slen",
 			"keywords": [
@@ -10977,6 +13807,9 @@
 				"gloomy",
 				"stinky",
 				"other"
+			],
+			"source": [
+				"cr"
 			],
 			"affinities": {
 				"up": "blue",
@@ -10997,7 +13830,7 @@
 			]
 		},
 		{
-			"id": "slen-unknown-7",
+			"id": "slen-7",
 			"name": "Gloom Hammer",
 			"expansion": "slen",
 			"keywords": [
@@ -11009,6 +13842,9 @@
 				"other"
 			],
 			"rules_text": "When you wound, end your attack (cancel reactions). Gain the monster controller tile and full move the monster directly away from you.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 7,
@@ -11035,7 +13871,7 @@
 			}
 		},
 		{
-			"id": "slen-unknown-8",
+			"id": "slen-8",
 			"name": "Slender Ovule",
 			"expansion": "slen",
 			"keywords": [
@@ -11045,6 +13881,9 @@
 				"other"
 			],
 			"rules_text": "When you depart, gain +3 insanity.",
+			"source": [
+				"cr"
+			],
 			"special_rules": [
 				{
 					"name": "Unique"
@@ -11066,7 +13905,7 @@
 			]
 		},
 		{
-			"id": "slen-unknown-9",
+			"id": "slen-9",
 			"name": "Gloom Katana",
 			"expansion": "slen",
 			"keywords": [
@@ -11079,6 +13918,9 @@
 				"other"
 			],
 			"rules_text": "Your insanity is added to this weapon's strength. When Gloom Sheath is right of this in your gear grid, Gloom Katana gains Savage.",
+			"source": [
+				"cr"
+			],
 			"weapon_stats": {
 				"speed": 4,
 				"accuracy": 5,
@@ -11086,16 +13928,22 @@
 			},
 			"affinities": {
 				"up": "blue"
-			}
+			},
+			"arrows": [
+				"right"
+			]
 		},
 		{
-			"id": "slen-unknown-10",
+			"id": "slen-10",
 			"name": "Gloom Sheath",
 			"expansion": "slen",
 			"keywords": [
 				"item",
 				"gloomy",
 				"other"
+			],
+			"source": [
+				"cr"
 			],
 			"special_rules": [
 				{
@@ -11117,7 +13965,7 @@
 			]
 		},
 		{
-			"id": "spid-unknown-1",
+			"id": "spid-sm-1",
 			"name": "Silk Turban",
 			"expansion": "spid",
 			"keywords": [
@@ -11148,7 +13996,7 @@
 			]
 		},
 		{
-			"id": "spid-unknown-2",
+			"id": "spid-sm-2",
 			"name": "Silk Wraps",
 			"expansion": "spid",
 			"keywords": [
@@ -11496,7 +14344,7 @@
 						"blue-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "If you are monster controller when the monster draws AI, draw 1 extra card. Select 1 to play and discard the other."
+					"effect": "If you are monster controller when the monster draws [AI], draw 1 extra card. Select 1 to play and discard the other."
 				}
 			]
 		},
@@ -11541,7 +14389,7 @@
 			]
 		},
 		{
-			"id": "spid-unknown-15",
+			"id": "spid-sm-15",
 			"name": "Amber Edge",
 			"expansion": "spid",
 			"keywords": [
@@ -11566,7 +14414,7 @@
 			]
 		},
 		{
-			"id": "spid-unknown-16",
+			"id": "spid-16",
 			"name": "The Weaver",
 			"expansion": "spid",
 			"keywords": [
@@ -11576,6 +14424,10 @@
 				"amber"
 			],
 			"rules_text": "When you wound a monster, add 1 to a random hit location.",
+			"source": [
+				"rg",
+				"mhe"
+			],
 			"weapon_stats": {
 				"speed": 3,
 				"accuracy": 6,
@@ -11592,7 +14444,7 @@
 			}
 		},
 		{
-			"id": "spid-unknown-17",
+			"id": "spid-17",
 			"name": "Grinning Visage",
 			"expansion": "spid",
 			"keywords": [
@@ -11601,6 +14453,10 @@
 				"shield"
 			],
 			"rules_text": "When you wound with this shield, you may spend 1 survival to add 1 to all hit locations. Limit, once per attack.",
+			"source": [
+				"rg",
+				"srs"
+			],
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 7,
@@ -11732,7 +14588,7 @@
 						"blue-square",
 						"blue-square"
 					],
-					"effect": "When you depart, gain survival equal to the number of [blue] you have."
+					"effect": "When you depart, gain survival equal to the number of [b] you have."
 				}
 			]
 		},
@@ -11903,7 +14759,6 @@
 				"arrow",
 				"soluble"
 			],
-			"rules_text": "Sharp, Ammo - Bow.\nActivation Limit 3: May activate this up to 3 times per showdown (use tokens to track).",
 			"source": [
 				"sky"
 			],
@@ -12302,6 +15157,9 @@
 				{
 					"name": "Unique"
 				}
+			],
+			"arrows": [
+				"down"
 			]
 		},
 		{
@@ -12319,6 +15177,4619 @@
 			"affinities": {
 				"up": "green",
 				"down": "red"
+			}
+		},
+		{
+			"id": "an10-spt-1",
+			"name": "Vault Key Earrings",
+			"expansion": "an10",
+			"keywords": [
+				"seed",
+				"item",
+				"jewelry",
+				"fragile"
+			],
+			"rules_text": "While you have this in your gear grid, choose one of your disorders and ignore its effects.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -1,
+			"affinities": {
+				"right": "green"
+			}
+		},
+		{
+			"id": "an10-spt-2",
+			"name": "Plated Shield",
+			"expansion": "an10",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"shield",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "Sharp while you have any deflect tokens.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -2,
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Deflect",
+					"value": 1
+				},
+				{
+					"name": "Frail"
+				}
+			]
+		},
+		{
+			"id": "an10-spt-3",
+			"name": "Tempered Spear",
+			"expansion": "an10",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"spear",
+				"finesse",
+				"metal"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -3,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "blue",
+				"down": "red",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle",
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "Add +1 to your Spear Specialization roll results with this weapon."
+				}
+			]
+		},
+		{
+			"id": "an10-spt-4",
+			"name": "Tempered Axe",
+			"expansion": "an10",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"axe",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "When you use Axe Specialization, your second attempt to wound the selected hit location gains Sharp.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -4,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Paired"
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "an10-spt-5",
+			"name": "Tempered Dagger",
+			"expansion": "an10",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"dagger",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "While using Dagger Specialization, you may discard all other drawn HL to gain that much luck for your second attempt to wound that HL",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -5,
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Paired"
+				}
+			],
+			"affinities": {
+				"down": "blue"
+			}
+		},
+		{
+			"id": "an10-spt-6",
+			"name": "Telric Eye Tac",
+			"expansion": "an10",
+			"keywords": [
+				"seed",
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "(a): Put 3 tokens on this. You may spend a token on this to reroll one of your hit location dice.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -6,
+			"affinities": {
+				"right": "blue"
+			}
+		},
+		{
+			"id": "an15-wi-1",
+			"name": "Wrought Lantern Mantle",
+			"expansion": "an15",
+			"keywords": [
+				"item",
+				"fur",
+				"metal"
+			],
+			"source": [
+				"wi"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-square",
+						"green-square",
+						"blue-square",
+						"blue-square"
+					],
+					"effect": "Before making an attack, you may spend 2 survival to increase the Perfect hit range of that attack by 1. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "an15-wi-2",
+			"name": "Wrought Longbow",
+			"expansion": "an15",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"finesse"
+			],
+			"source": [
+				"wi"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Perfection",
+					"value": 1
+				},
+				{
+					"name": "Range",
+					"value": 7
+				}
+			],
+			"affinities": {
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"red-square",
+						"red-square"
+					],
+					"effect": "On a Perfect hit with this, gain (m) at the start of your next act. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "an15-wi-3",
+			"name": "Wrought Greatshield",
+			"expansion": "an15",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"heavy",
+				"metal"
+			],
+			"rules_text": "Add 2 to all hit locations.\nOn a Perfect hit with any weapon in your gear grid, Deflect 1 for free. Limit once per round.",
+			"source": [
+				"wi"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 7
+			}
+		},
+		{
+			"id": "an15-wi-4",
+			"name": "Wrought Sledge",
+			"expansion": "an15",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"finesse",
+				"heavy",
+				"metal"
+			],
+			"source": [
+				"wi"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 4,
+				"strength": 10
+			},
+			"special_rules": [
+				{
+					"name": "Perfection",
+					"value": 2
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"blue-square"
+					],
+					"effect": "On a Perfect hit with this, your first wound attempt this attack gains Devastating 2."
+				}
+			]
+		},
+		{
+			"id": "an15-wi-5",
+			"name": "Wrought Tachi",
+			"expansion": "an15",
+			"keywords": [
+				"weapon",
+				"melee",
+				"katana",
+				"two-handed",
+				"finesse",
+				"metal"
+			],
+			"source": [
+				"wi"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Perfection",
+					"value": 1
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"blue-square"
+					],
+					"effect": "On a Perfect hit with this, the monster gains -2 accuracy tokens until the end of its turn. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "an15-wi-6",
+			"name": "Wrought Twinspear",
+			"expansion": "an15",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "Paired attacks with this weapon gain Perfection 1.",
+			"source": [
+				"wi"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Precision",
+					"value": 1
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"down": "red",
+				"left": "green"
+			}
+		},
+		{
+			"id": "attk-1",
+			"name": "Dormant Twilight Cloak",
+			"expansion": "attk",
+			"keywords": [
+				"item",
+				"heavy",
+				"order",
+				"other"
+			],
+			"rules_text": "You ignore sentient on gear. You cannot depart with this if you have 3+ understanding.",
+			"armor_value": 3,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "blue"
+			}
+		},
+		{
+			"id": "attk-2",
+			"name": "Blue Lantern",
+			"expansion": "attk",
+			"keywords": [
+				"item",
+				"lantern",
+				"order",
+				"other"
+			],
+			"rules_text": "(a): Suffer 2d10 brain damage and reveal HL cards until you reveal the trap. Put them back in the same order. Limit, once per showdown.",
+			"special_rules": [
+				{
+					"name": "Cursed"
+				},
+				{
+					"name": "Sentient"
+				}
+			]
+		},
+		{
+			"id": "aod-spt-1",
+			"name": "Bloomlink Pumpkin",
+			"expansion": "aod",
+			"keywords": [
+				"seed",
+				"item",
+				"consumable"
+			],
+			"rules_text": "(a) Consume: Become doomed until end of round. Gain 2 deflect tokens for each hit location you have with no armor points. Limit once per showdown.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 49,
+			"affinities": {
+				"up": "red",
+				"down": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "aod-spt-2",
+			"name": "Guidon Lance of Doom",
+			"expansion": "aod",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"spear",
+				"cloth",
+				"metal",
+				"lantern",
+				"other"
+			],
+			"rules_text": "When you wound with this, place a doom token on another survivor's gear with Doombound. Limit once per attack.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 50,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Doombound"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Refined"
+				}
+			],
+			"affinities": {
+				"down": "red",
+				"left": "green"
+			}
+		},
+		{
+			"id": "basa-pt-1",
+			"name": "Upstage Scarf",
+			"expansion": "basa",
+			"keywords": [
+				"item",
+				"cloth",
+				"finesse"
+			],
+			"rules_text": "The first time you perform a Ballad each showdown, roll a d10 for each card archived. For each 5+, gain +1 survival. If you gain 5 or more survival this way, the monster is knocked down.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 1,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "btw-1",
+			"name": "White Dragon Gauntlets",
+			"expansion": "btw",
+			"keywords": [
+				"armor",
+				"set",
+				"ivory",
+				"metal",
+				"heavy"
+			],
+			"armor_value": 12,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"red-square"
+					],
+					"effect": "When you Sideswipe, gain +1 accuracy and +5 strength for your next attack this turn."
+				}
+			]
+		},
+		{
+			"id": "btw-2",
+			"name": "Tabard",
+			"expansion": "btw",
+			"keywords": [
+				"item",
+				"cloth",
+				"set"
+			],
+			"rules_text": "When you are encouraged, gain +1 insanity if your settlement is Barbaric or gain +1 survival if your settlement is Romantic.",
+			"armor_value": 1,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"left": "blue"
+			}
+		},
+		{
+			"id": "bytw-1",
+			"name": "Cloth Leggings",
+			"expansion": "bytw",
+			"keywords": [
+				"item",
+				"cloth",
+				"set"
+			],
+			"rules_text": "When you suffer the bleeding or bloody thighs severe leg injuries, only gain 1 bleeding token.",
+			"armor_value": 1,
+			"hit_location": [
+				"legs"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"down": "green"
+			}
+		},
+		{
+			"id": "bytw-2",
+			"name": "Hard Breastplate",
+			"expansion": "bytw",
+			"keywords": [
+				"armor",
+				"leather",
+				"heavy",
+				"set"
+			],
+			"armor_value": 3,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"green-square"
+					],
+					"effect": "Ignore the first severe injury you suffer each showdown."
+				}
+			]
+		},
+		{
+			"id": "blfn-1",
+			"name": "Black Friday Lantern",
+			"expansion": "blfn",
+			"keywords": [
+				"item",
+				"lantern",
+				"other"
+			],
+			"rules_text": "+1 Evasion\nOn Arrival, you may archive this and ambush the monster. You may only use this ability once in a campaign.",
+			"affinities": {
+				"up": "blue"
+			}
+		},
+		{
+			"id": "bh-spt-1",
+			"name": "Bravelink Pumpkin",
+			"expansion": "bh",
+			"keywords": [
+				"seed",
+				"item",
+				"consumable"
+			],
+			"rules_text": "(a) Consume: Become doomed until end of round. Gain survival equal to your courage. Limit once per showdown.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 46,
+			"affinities": {
+				"right": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "bh-spt-2",
+			"name": "Hollowlink Pumpkin",
+			"expansion": "bh",
+			"keywords": [
+				"seed",
+				"item",
+				"consumable"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 47,
+			"affinities": {
+				"right": "green",
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-square",
+						"green-square"
+					],
+					"effect": "(a) Consume: Become doomed until end of round. Add 1 to all hit locations."
+				}
+			]
+		},
+		{
+			"id": "bh-spt-3",
+			"name": "Sword of Doom",
+			"expansion": "bh",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"sword",
+				"metal",
+				"other"
+			],
+			"rules_text": "When you spend a doom token to activate this weapon, roll 1d10. On a 6+, place a doom token on this gear.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 48,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Deadly",
+					"value": 2
+				},
+				{
+					"name": "Doombound"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"down": "red"
+			}
+		},
+		{
+			"id": "dcia-pt-1",
+			"name": "Heartbow",
+			"expansion": "dcia",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"other"
+			],
+			"source": [
+				"pt",
+				"srp"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Range",
+					"value": 4
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "If you have no non-red affinities, this loses Cumbersome and gains Sharp."
+				}
+			]
+		},
+		{
+			"id": "dcia-pt-2",
+			"name": "Heartstop Arrows",
+			"expansion": "dcia",
+			"keywords": [
+				"item",
+				"ammunition",
+				"arrow",
+				"fragile",
+				"other"
+			],
+			"rules_text": "When you wound with this, the monster is knocked down.",
+			"source": [
+				"pt",
+				"srp"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 4,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Ammo - Heartbow"
+				},
+				{
+					"name": "Campaign Limit",
+					"value": 5
+				}
+			]
+		},
+		{
+			"id": "dmcq-1",
+			"name": "Deathmas Lantern Dagger",
+			"expansion": "dmcq",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"metal",
+				"finesse",
+				"noisy"
+			],
+			"rules_text": "After making attack rolls, gain a +1 evasion token for each hit you make until the start of your next act. Limit once per round.",
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 1
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Provoke"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"right": "green",
+				"left": "red"
+			}
+		},
+		{
+			"id": "dmpe-1",
+			"name": "Deathmas Lantern Dagger",
+			"expansion": "dmpe",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"metal",
+				"finesse",
+				"noisy"
+			],
+			"rules_text": "After making attack rolls, gain a +1 evasion token for each hit you make until the start of your next act. Limit once per round.",
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 1
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Provoke"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"right": "green",
+				"left": "red"
+			}
+		},
+		{
+			"id": "hwds-1",
+			"name": "Hope Stealer",
+			"expansion": "hwds",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"two-handed",
+				"other"
+			],
+			"rules_text": "At the end of the showdown, you die. Your settlement's death count is added to this weapon's strength.",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 0
+			},
+			"special_rules": [
+				{
+					"name": "Sentient"
+				},
+				{
+					"name": "Unique"
+				}
+			]
+		},
+		{
+			"id": "esz-1",
+			"name": "Obsession",
+			"expansion": "esz",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"gold",
+				"metal",
+				"other"
+			],
+			"rules_text": "While you have 8 or more pieces of gear in your gear grid that share the same keyword, this gains Deadly 3.",
+			"source": [
+				"rg",
+				"se"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Selfish"
+				},
+				{
+					"name": "Sentient"
+				}
+			]
+		},
+		{
+			"id": "eaya-1",
+			"name": "Ancient Root",
+			"expansion": "eaya",
+			"keywords": [
+				"item",
+				"vegetable",
+				"heavy",
+				"consumable",
+				"other"
+			],
+			"rules_text": "When you are picked as a target while insane, the carrot shrieks fearfully. Roll 1d10. On a 1, the shrill sound stuns you. You are doomed for the rest of the monster's action. On a 6+, the harsh note alerts you. Ignore the first hit of the monster's attack.",
+			"affinities": {
+				"left": "blue"
+			}
+		},
+		{
+			"id": "hwed-spt-1",
+			"name": "Ghostlink Pumpkin",
+			"expansion": "hwed",
+			"keywords": [
+				"item",
+				"consumable"
+			],
+			"rules_text": "(a) Consume: Suffer frenzy and become doomed until end of round. Convert all your attribute tokens to +1 strength tokens. Limit, once per showdown.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 31,
+			"affinities": {
+				"right": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "hwed-spt-2",
+			"name": "Scythe of Doom",
+			"expansion": "hwed",
+			"keywords": [
+				"weapon",
+				"melee",
+				"scythe",
+				"grand",
+				"two-handed",
+				"other"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 32,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 13
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Devastating",
+					"value": 2
+				},
+				{
+					"name": "Doombound"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"left": "blue"
+			}
+		},
+		{
+			"id": "hwed-spt-3",
+			"name": "Robes of Dedheim",
+			"expansion": "hwed",
+			"keywords": [
+				"armor",
+				"rawhide",
+				"other"
+			],
+			"rules_text": "When you become doomed, before any actions are resolved, gain +1 evasion token.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 33,
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "+2 speed"
+				}
+			]
+		},
+		{
+			"id": "gk-1",
+			"name": "Green Gloves",
+			"expansion": "gk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal"
+			],
+			"rules_text": "+2 Strength.",
+			"source": [
+				"cr"
+			],
+			"armor_value": 5,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"right": "red",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "+6 Luck when attempting to wound Parry hit locations."
+				}
+			]
+		},
+		{
+			"id": "gk-2",
+			"name": "Green Helm",
+			"expansion": "gk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"metal"
+			],
+			"rules_text": "+1 Luck.\nWhen a monster attacks you, you may elect to take a hit on the head and roll 1d10. On a 6+, ignore the hit. If adjacent, it suffers 1 wound.",
+			"source": [
+				"cr"
+			],
+			"armor_value": 5,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"down": "green",
+				"left": "red"
+			}
+		},
+		{
+			"id": "gk-3",
+			"name": "Griswaldo",
+			"expansion": "gk",
+			"keywords": [
+				"weapon",
+				"set",
+				"melee",
+				"sword",
+				"finesse",
+				"bone",
+				"metal"
+			],
+			"rules_text": "When you wound, Block 2 with Fetorsaurus for free.",
+			"source": [
+				"cr"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 4,
+				"strength": 15
+			},
+			"special_rules": [
+				{
+					"name": "Savage"
+				},
+				{
+					"name": "Sharp"
+				},
+				{
+					"name": "Deadly"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "green"
+			}
+		},
+		{
+			"id": "gk-4",
+			"name": "Green Plate",
+			"expansion": "gk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"gormskin"
+			],
+			"rules_text": "At the start of the showdown, draw 3 tactics cards.",
+			"source": [
+				"cr"
+			],
+			"armor_value": 5,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-puzzle",
+						"green-puzzle",
+						"green-puzzle"
+					],
+					"effect": "When you attack, the extra weight grants leverage. Your weapon gains the club keyword."
+				}
+			]
+		},
+		{
+			"id": "gk-5",
+			"name": "Fetorsaurus",
+			"expansion": "gk",
+			"keywords": [
+				"weapon",
+				"set",
+				"melee",
+				"shield",
+				"metal"
+			],
+			"rules_text": "Add 2 to all hit locations. While you carry this, reduce ⭐️ by 1.",
+			"source": [
+				"cr"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Block",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"down": "green",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "gk-6",
+			"name": "Green Faulds",
+			"expansion": "gk",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"other"
+			],
+			"rules_text": "+1 Evasion.",
+			"source": [
+				"cr"
+			],
+			"armor_value": 5,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"green-puzzle"
+					],
+					"effect": "After drawing hit locations from an attack, you may discard 1 First Strike hit location card."
+				}
+			]
+		},
+		{
+			"id": "gk-7",
+			"name": "Green Boots",
+			"expansion": "gk",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"heavy",
+				"metal"
+			],
+			"rules_text": "You may use the Tumble fighting art.",
+			"source": [
+				"cr"
+			],
+			"armor_value": 5,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"up": "green",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-puzzle"
+					],
+					"effect": "You successfully tumble on 2+ instead of 6+."
+				}
+			]
+		},
+		{
+			"id": "hwrv-spt-1",
+			"name": "Brazen Bat",
+			"expansion": "hwrv",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club"
+			],
+			"rules_text": "Gains Sharp when attacking 🎃 monsters.\nIf you are not wearing any head armor, you feel a spirit of rebellion! You may ignore the first <R> during your first attack each round.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -11,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 6
+			},
+			"affinities": {
+				"right": "red"
+			}
+		},
+		{
+			"id": "hwrv-spt-2",
+			"name": "Vixen Tail",
+			"expansion": "hwrv",
+			"keywords": [
+				"item",
+				"fur",
+				"flammable",
+				"other"
+			],
+			"rules_text": "The bushy tail heightens your awareness. If you are insane, you cannot be ambushed.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -12,
+			"affinities": {
+				"down": "green"
+			}
+		},
+		{
+			"id": "hwtk-spt-1",
+			"name": "Jack O' Lantern",
+			"expansion": "hwtk",
+			"keywords": [
+				"item",
+				"consumable",
+				"lantern",
+				"other"
+			],
+			"rules_text": "When a survivor dies in a showdown, you reap their light and gain a death token. Spend to consume one to gain +1 understanding.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -24,
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			]
+		},
+		{
+			"id": "hwkc-spt-1",
+			"name": "Regal Costume",
+			"expansion": "hwkc",
+			"keywords": [
+				"seed",
+				"item"
+			],
+			"rules_text": "Add 1 to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -25,
+			"affinities": {
+				"up": "red",
+				"right": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square",
+						"green-square"
+					],
+					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, the survivors skip their first turn. 6+, the monster skips its first turn."
+				}
+			]
+		},
+		{
+			"id": "hwws-spt-1",
+			"name": "Black Ghost Dagger",
+			"expansion": "hwws",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"metal",
+				"other"
+			],
+			"rules_text": "Gains Sharp when attacking 🎃 monsters.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -10,
+			"weapon_stats": {
+				"speed": 7,
+				"accuracy": 2,
+				"strength": 1
+			},
+			"special_rules": [
+				{
+					"name": "Black",
+					"value": 1
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "Gains Deflect 1."
+				}
+			]
+		},
+		{
+			"id": "lolo-spt-1",
+			"name": "Lagomorph Kanabo",
+			"expansion": "lolo",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"heavy",
+				"bone",
+				"metal"
+			],
+			"rules_text": "When you Rush with this, double your wound attempt total on the first selected hit location.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 41,
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Surpass",
+					"value": 5
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"left": "red"
+			}
+		},
+		{
+			"id": "laya-spt-1",
+			"name": "Vivid Bian Pao",
+			"expansion": "laya",
+			"keywords": [
+				"seed",
+				"item",
+				"flammable",
+				"noisy"
+			],
+			"rules_text": "At the start of your act, put a token on this and adjacent monsters gain a flinch token. Then, if this has 5+ tokens, archive this and suffer the deaf and dismembered arm severe injuries.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -26
+		},
+		{
+			"id": "oaya-spt-1",
+			"name": "Durendal",
+			"expansion": "oaya",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"metal",
+				"other"
+			],
+			"rules_text": "When you depart with 1 or less at each hit location (after all other departing bonuses), add armor equal to your courage to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -7,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Ethereal"
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "oaya-spt-2",
+			"name": "Afterdeath Brew",
+			"expansion": "oaya",
+			"keywords": [
+				"item",
+				"consumable",
+				"soluble",
+				"other"
+			],
+			"rules_text": "(a): You consume this and gain 5 bleeding tokens.\nDuring the Aftermath, roll 1d10 for each survivor that died from bleeding tokens. On a 9+, the brew saves their life but makes them deaf.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -8,
+			"affinities": {
+				"right": "green"
+			}
+		},
+		{
+			"id": "oaya-spt-3",
+			"name": "Brave Dirndl",
+			"expansion": "oaya",
+			"keywords": [
+				"armor",
+				"cloth"
+			],
+			"rules_text": "Once per lifetime, when you are a returning survivor and this is the only armor you are wearing, gain +1 courage. If your settlement has Song of the Brave, gain +1 permanent strength too!",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -9,
+			"armor_value": 1,
+			"hit_location": [
+				"waist",
+				"chest"
+			],
+			"affinities": {
+				"right": "red"
+			}
+		},
+		{
+			"id": "pspp-1",
+			"name": "Sanctuary Longsword",
+			"expansion": "pspp",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "On a Perfect hit, set the result of the extra strength roll from Sharp to 10 for the first wound attempt of this attack.",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Sharp"
+				}
+			]
+		},
+		{
+			"id": "pspp-pt-2",
+			"name": "Syncretic Vestments",
+			"expansion": "pspp",
+			"keywords": [
+				"item",
+				"metal",
+				"silk",
+				"flammable"
+			],
+			"rules_text": "When you block or deflect a hit, gain +1 strength token. Limit once per round.",
+			"source": [
+				"pt"
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red",
+				"down": "blue",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square"
+					],
+					"effect": "While you have any +1 strength tokens, swords in your gear grid gain Provoke."
+				}
+			]
+		},
+		{
+			"id": "psls-pt-1",
+			"name": "Screaming Sun Mask",
+			"expansion": "psls",
+			"keywords": [
+				"armor",
+				"bone",
+				"mask"
+			],
+			"source": [
+				"pt"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle"
+					],
+					"effect": "(a): Scold. Non-deaf knocked down survivors suffer ⭐️ brain damage and stand."
+				}
+			]
+		},
+		{
+			"id": "psls-pt-2",
+			"name": "Screaming Tanto",
+			"expansion": "psls",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "On a Perfect hit, your +1 strength tokens are also treated as +1 luck tokens for this attack.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Persistence",
+					"value": 1
+				},
+				{
+					"name": "Savage"
+				}
+			]
+		},
+		{
+			"id": "psaa-pt-1",
+			"name": "Horokubiya Dagger",
+			"expansion": "psaa",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"metal",
+				"fragile"
+			],
+			"rules_text": "Explosive. When you wound the monster with this, all survivors adjacent to it are blasted with shrapnel and suffer a random severe injury.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Devastating"
+				}
+			],
+			"affinities": {
+				"up": "red"
+			}
+		},
+		{
+			"id": "psaa-pt-2",
+			"name": "Sunlantern Mask",
+			"expansion": "psaa",
+			"keywords": [
+				"armor",
+				"metal",
+				"mask",
+				"movement"
+			],
+			"rules_text": "+2 movement\nIf this gear points to a weapon with 4 or less strength, that weapon gains Range 4 and the thrown keyword.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"down": "blue"
+			},
+			"arrows": [
+				"left"
+			]
+		},
+		{
+			"id": "pswe-1",
+			"name": "White Sunlion Mask",
+			"expansion": "pswe",
+			"keywords": [
+				"armor",
+				"mask"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"down": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "When you Pounce and attack from the blind spot, add +4 strength for the attack."
+				}
+			]
+		},
+		{
+			"id": "pswe-2",
+			"name": "Beast Kunai",
+			"expansion": "pswe",
+			"keywords": [
+				"melee",
+				"dagger",
+				"tool",
+				"bone"
+			],
+			"rules_text": "At the end of your attack with any melee weapon, you may place yourself in any unoccupied space adjacent to the monster.",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "sgo-spt-1",
+			"name": "Ghost Garters - Legs",
+			"expansion": "sgo",
+			"keywords": [
+				"seed",
+				"void fabric",
+				"other"
+			],
+			"rules_text": "When you wound the monster you may remove a bleeding token. Limit, once per round unless you are not wearing leg armor.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 29,
+			"armor_value": 1,
+			"hit_location": [
+				"legs"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"down": "red"
+			}
+		},
+		{
+			"id": "sgo-spt-2",
+			"name": "Ghost Garters - Arms",
+			"expansion": "sgo",
+			"keywords": [
+				"seed",
+				"void fabric",
+				"other"
+			],
+			"rules_text": "When you wound the monster add 1 to all hit locations. Limit, once per round unless you are not wearing arm armor.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 30,
+			"armor_value": 1,
+			"hit_location": [
+				"arms"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "blue"
+			}
+		},
+		{
+			"id": "sod1-spt-1",
+			"name": "Sundering Crossbow",
+			"expansion": "sod1",
+			"keywords": [
+				"seed",
+				"weapon",
+				"ranged",
+				"crossbow",
+				"metal"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 40,
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Load"
+				},
+				{
+					"name": "Range",
+					"value": 5
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"down": "blue",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "This gains +3 luck while attempting to wound a Parry or Super-dense hit location."
+				}
+			]
+		},
+		{
+			"id": "sod1-pt-2",
+			"name": "Bully Hammer",
+			"expansion": "sod1",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"copper",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "When a successful wound attempt total with this is greater than or equal to twice the monster's toughness, add 1 to all hit locations.",
+			"source": [
+				"pt",
+				"ir",
+				"srf"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 10,
+				"strength": 8
+			},
+			"special_rules": [
+				{
+					"name": "Onslaught"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "green"
+			}
+		},
+		{
+			"id": "sod2-spt-1",
+			"name": "Sinistral Crabaxe",
+			"expansion": "sod2",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"axe",
+				"bone"
+			],
+			"rules_text": "Savage, Paired with Dextral Crabaxe.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 51,
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 5
+			},
+			"affinities": {
+				"up": "blue",
+				"right": "blue",
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-square",
+						"blue-square"
+					],
+					"effect": "When you hit with this, gain a crab token. When you attack with this, you may archive up to 4 crab tokens to give the attack +1 luck for each token archived."
+				}
+			]
+		},
+		{
+			"id": "sod2-spt-2",
+			"name": "Dextral Crabaxe",
+			"expansion": "sod2",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"axe",
+				"bone"
+			],
+			"rules_text": "Reach 2, Paired with Sinistral Crabaxe",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 52,
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 10
+			},
+			"affinities": {
+				"up": "green",
+				"down": "green",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-square",
+						"green-square"
+					],
+					"effect": "When you hit with this, gain a crab token. When you suffer a random severe injury, archive up to 4 crab tokens to add +1 to the roll result for each token archived."
+				}
+			]
+		},
+		{
+			"id": "sod2-pt-3",
+			"name": "Inquisitorial Saw",
+			"expansion": "sod2",
+			"keywords": [
+				"weapon",
+				"melee",
+				"saw",
+				"scythe",
+				"two-handed",
+				"metal",
+				"lantern"
+			],
+			"rules_text": "If you have a constellation, this has +3 speed.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 8
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 4
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"blue-square",
+						"red-square"
+					],
+					"effect": "Mutilate. When you attack with this, after drawing [HL], immediately put all drawn 💀 Persistent Injuries into play."
+				}
+			]
+		},
+		{
+			"id": "vptk-1",
+			"name": "Scoopy Club",
+			"expansion": "vptk",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"tool",
+				"metal"
+			],
+			"rules_text": "When you vomit, are vomited on, or are adjacent to vomit (or puke, bile, Retch, etc.), you fill the club. For the rest of the lantern year, it Dazes the monster when it wounds (see Skullcap Hammer).",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 4,
+				"strength": 5
+			},
+			"affinities": {
+				"right": "green",
+				"left": "red"
+			}
+		},
+		{
+			"id": "ws-1",
+			"name": "Bloodskin",
+			"expansion": "ws",
+			"keywords": [
+				"item",
+				"consumable",
+				"other"
+			],
+			"rules_text": "When you depart you fill the bloodskin and gain 2 bleeding tokens. At the start of each of your acts, remove 1 bleeding token.",
+			"affinities": {
+				"up": "green",
+				"down": "green"
+			}
+		},
+		{
+			"id": "ws-2",
+			"name": "Speaker Cult Knife",
+			"expansion": "ws",
+			"keywords": [
+				"weapon",
+				"melee",
+				"steel",
+				"dagger",
+				"fist & tooth"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "While insane and not wearing armor or accessories, gain +2 evasion, +2 strength."
+				}
+			]
+		},
+		{
+			"id": "wssh-1",
+			"name": "Excalibur",
+			"expansion": "wssh",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"heavy",
+				"metal"
+			],
+			"rules_text": "When you die, you cease to exist (ignore death principle) and this gains +2 permanent strength (note this on the settlement record sheet).",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 4,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Savage"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"left": "blue"
+			}
+		},
+		{
+			"id": "dmwl-spt-1",
+			"name": "Grim Muffler",
+			"expansion": "dmwl",
+			"keywords": [
+				"item",
+				"cloth",
+				"fur",
+				"heavy"
+			],
+			"rules_text": "One of your gear loses the noisy keyword, as you hide it in this cloak.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -14,
+			"armor_value": 1,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"right": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square"
+					],
+					"effect": "Ignore survival loss from cold hunt events."
+				}
+			]
+		},
+		{
+			"id": "dmtk-1",
+			"name": "Xmaxe",
+			"expansion": "dmtk",
+			"keywords": [
+				"weapon",
+				"melee",
+				"axe",
+				"other"
+			],
+			"rules_text": "This weapon's strength is equal to your current insanity.",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 0
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "green",
+				"down": "green",
+				"left": "red"
+			}
+		},
+		{
+			"id": "vkb-1",
+			"name": "Hollow's Light",
+			"expansion": "vkb",
+			"keywords": [
+				"item",
+				"lantern",
+				"trophy"
+			],
+			"rules_text": "-1 evasion",
+			"source": [
+				"rg",
+				"srkb"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "green",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-square",
+						"green-square",
+						"green-puzzle",
+						"green-square",
+						"green-square"
+					],
+					"effect": "Ignore the first severe injury you suffer each round."
+				}
+			]
+		},
+		{
+			"id": "vkb-2",
+			"name": "Forgot's Light",
+			"expansion": "vkb",
+			"keywords": [
+				"item",
+				"lantern",
+				"trophy"
+			],
+			"rules_text": "(a): Place the top card of the [HL] discard pile on top of the [HL] deck.",
+			"source": [
+				"rg",
+				"srkb"
+			],
+			"special_rules": [
+				{
+					"name": "Activation Limit",
+					"value": 3
+				},
+				{
+					"name": "Sentient"
+				}
+			]
+		},
+		{
+			"id": "vkb-3",
+			"name": "Brave's Light",
+			"expansion": "vkb",
+			"keywords": [
+				"item",
+				"lantern",
+				"trophy"
+			],
+			"rules_text": "When you are encouraged, gain +1 strength token. Limit once per round.",
+			"source": [
+				"rg",
+				"srkb"
+			],
+			"affinities": {
+				"up": "red",
+				"right": "blue"
+			}
+		},
+		{
+			"id": "vkb-4",
+			"name": "Red's Light",
+			"expansion": "vkb",
+			"keywords": [
+				"item",
+				"lantern",
+				"trophy"
+			],
+			"source": [
+				"rg",
+				"srkb"
+			],
+			"affinities": {
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"green-square",
+						"blue-square",
+						"red-square"
+					],
+					"effect": "During the Aftermath, gain +1 weapon proficiency if applicable."
+				}
+			]
+		},
+		{
+			"id": "vkb-5",
+			"name": "Killennium Cleaver",
+			"expansion": "vkb",
+			"keywords": [
+				"weapon",
+				"melee",
+				"axe",
+				"cleaver",
+				"other"
+			],
+			"rules_text": "Gain +4 strength when attacking with this if you are frenzied.",
+			"source": [
+				"rg",
+				"srkb"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 4,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Paired"
+				}
+			]
+		},
+		{
+			"id": "vsn-schz-1",
+			"name": "Atomic Lance",
+			"expansion": "vsn",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"two-handed",
+				"nuclear"
+			],
+			"rules_text": "If you are Irradiated, this has Devastating 1.",
+			"source": [
+				"schz"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 8
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "red",
+				"down": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"red-puzzle",
+						"blue-puzzle",
+						"green-puzzle"
+					],
+					"effect": "The first time you wound with this each round, the monster gains -3 toughness tokens until the end of the round."
+				}
+			]
+		},
+		{
+			"id": "vsn-schz-2",
+			"name": "Green Power Core",
+			"expansion": "vsn",
+			"keywords": [
+				"item",
+				"jewelry",
+				"lantern"
+			],
+			"rules_text": "All nuclear gear cards in your gear grid gain Deflect 2.",
+			"source": [
+				"schz"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "green",
+				"down": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "vsn-schz-3",
+			"name": "Nuclear Whip",
+			"expansion": "vsn",
+			"keywords": [
+				"weapon",
+				"melee",
+				"whip",
+				"nuclear"
+			],
+			"source": [
+				"schz"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 3
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle",
+						"green-puzzle"
+					],
+					"effect": "Blistering coils. If you wound an adjacent monster with this, it snares the monster. If the monster does not move until the end of the round, it suffers a wound."
+				}
+			]
+		},
+		{
+			"id": "vsn-schz-4",
+			"name": "Nuclear Knuckle",
+			"expansion": "vsn",
+			"keywords": [
+				"weapon",
+				"melee",
+				"fist & tooth",
+				"katar",
+				"nuclear"
+			],
+			"source": [
+				"schz"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 8,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Surpass",
+					"value": 10
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "blue",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle",
+						"red-square"
+					],
+					"effect": "(a): Shining finger. Suffer 3 brain damage. Your next attack with this has +1000 strength. Limit once per showdown. If this is paired, limit twice per showdown instead."
+				}
+			]
+		},
+		{
+			"id": "vwg-gc-1",
+			"name": "Hooked Claw Knife",
+			"expansion": "vwg",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"bone"
+			],
+			"source": [
+				"gc"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"affinities": {
+				"up": "red",
+				"right": "red",
+				"down": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square",
+						"red-square",
+						"red-square"
+					],
+					"effect": "When your wound causes a reaction where the monster moves, you tear a chunk of flesh out! It suffers a wound."
+				}
+			]
+		},
+		{
+			"id": "vwg-gc-2",
+			"name": "Lion Slayer Cape",
+			"expansion": "vwg",
+			"keywords": [
+				"item",
+				"fur",
+				"bone",
+				"flammable"
+			],
+			"rules_text": "On Arrival, all survivors gain +1 survival. If you are wearing fur armor, reduce all damage suffered by 1, to a minimum of 1.",
+			"source": [
+				"gc"
+			],
+			"armor_value": 1,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "green"
+			}
+		},
+		{
+			"id": "vwg-gc-3",
+			"name": "Dense Bone Arrows",
+			"expansion": "vwg",
+			"keywords": [
+				"item",
+				"bone",
+				"ammunition",
+				"arrow"
+			],
+			"rules_text": "(You depart with enough arrows to last. There is no activation limit.)",
+			"source": [
+				"gc"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Ammo - Bow"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red"
+			}
+		},
+		{
+			"id": "vwg-gc-4",
+			"name": "Oxidized Beast Katar",
+			"expansion": "vwg",
+			"keywords": [
+				"weapon",
+				"melee",
+				"katar",
+				"metal",
+				"bone"
+			],
+			"source": [
+				"gc"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square"
+					],
+					"effect": "On a Perfect hit, the edge sharpens. Gain +4 strength for this attack."
+				}
+			]
+		},
+		{
+			"id": "vwg-unknown-5",
+			"name": "Lovelorn Rock",
+			"expansion": "vwg",
+			"keywords": [
+				"item",
+				"heavy",
+				"bone",
+				"stone"
+			],
+			"rules_text": "You will never be apart.",
+			"source": [
+				"bhe"
+			]
+		},
+		{
+			"id": "wacc-2",
+			"name": "Amethyst Splash",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"blue-square"
+					],
+					"effect": "During your act, you may consume and archive this to remove 3 bleeding tokens and erase all permanent injuries you suffered this showdown."
+				}
+			]
+		},
+		{
+			"id": "wacc-3",
+			"name": "Citrine Brew",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"green-square"
+					],
+					"effect": "During your act, you may consume and archive this to gain -1 movement token and the priority target token."
+				}
+			]
+		},
+		{
+			"id": "wacc-4",
+			"name": "Emerald Dewdrop",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-square",
+						"green-square"
+					],
+					"effect": "During your act, you may consume and archive this to roll 10d10. For each lantern 10 rolled, gain +1 speed token."
+				}
+			]
+		},
+		{
+			"id": "wacc-5",
+			"name": "Monstrous Fizz",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"red-square",
+						"green-square"
+					],
+					"effect": "During your act, you may consume and archive this to gain an additional (a) and (m) this act."
+				}
+			]
+		},
+		{
+			"id": "wacc-6",
+			"name": "Ruby Cola",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square"
+					],
+					"effect": "During your act, you may consume and archive this to increase all your attack roll and wound attempt roll results by 2 until the end of the round."
+				}
+			]
+		},
+		{
+			"id": "wacc-7",
+			"name": "Sapphire Syrup",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"blue-square"
+					],
+					"effect": "During your act, you may consume and archive this to gain 3 reroll tokens that are archived at the end of your act."
+				}
+			]
+		},
+		{
+			"id": "wacc-8",
+			"name": "Teary Tonic",
+			"expansion": "wacc",
+			"keywords": [
+				"item",
+				"consumable",
+				"fragile",
+				"soluble",
+				"soda"
+			],
+			"rules_text": "During your act, you may consume and archive this to gain +3 insanity and a random if she was disorder. Then, Candy gains +1 ❤️ not the survivor who consumed this.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Trinket"
+				}
+			]
+		},
+		{
+			"id": "wacc-9",
+			"name": "Sharpened Heel",
+			"expansion": "wacc",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"metal"
+			],
+			"rules_text": "After making a wound attempt roll with this, you may gain a bleeding token to increase your roll result by 2. Limit once per round.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"up": "blue"
+			}
+		},
+		{
+			"id": "wacc-10",
+			"name": "Gladiator Garb",
+			"expansion": "wacc",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "You may gain a bleeding token to ignore a hit. Limit once per round.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"affinities": {
+				"right": "blue"
+			}
+		},
+		{
+			"id": "wade-1",
+			"name": "Severing Twilight",
+			"expansion": "wade",
+			"keywords": [
+				"weapon",
+				"melee",
+				"two-handed",
+				"finesse",
+				"lantern",
+				"order",
+				"other"
+			],
+			"rules_text": "When you wound with this, place a prep token on a weapon in your gear grid with Load.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Deadly"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "blue"
+			}
+		},
+		{
+			"id": "wade-2",
+			"name": "Twilight Knives",
+			"expansion": "wade",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"dagger",
+				"finesse",
+				"order"
+			],
+			"source": [
+				"w",
+				"rg"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Sentient"
+				},
+				{
+					"name": "Range",
+					"value": 6
+				},
+				{
+					"name": "Load"
+				}
+			],
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"blue-square"
+					],
+					"effect": "(a): Suffer 2d10 brain damage. Your next attack with this weapon gains Deadly 7. Limit once per showdown."
+				}
+			]
+		},
+		{
+			"id": "wade-3",
+			"name": "Death Drifter Cloak",
+			"expansion": "wade",
+			"keywords": [
+				"item",
+				"cloth",
+				"other"
+			],
+			"rules_text": "After you roll 1d10 as part of a death drifter knowledge or fighting art, you may change the roll result to a lantern 10. Limit once per round.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "wade-4",
+			"name": "Violet Drifter Cloak",
+			"expansion": "wade",
+			"keywords": [
+				"strain",
+				"item",
+				"cloth",
+				"feather",
+				"flammable",
+				"other"
+			],
+			"rules_text": "Increase your personal survival limit to double the settlement's survival limit.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "wago-1",
+			"name": "Common Katana",
+			"expansion": "wago",
+			"keywords": [
+				"weapon",
+				"melee",
+				"katana",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "Silent weapon. When you attack with this, cancel all <R> FAILURE during your attack if you have no noisy gear in your grid.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 4
+			}
+		},
+		{
+			"id": "wago-2",
+			"name": "Rapture Bracelet",
+			"expansion": "wago",
+			"keywords": [
+				"item",
+				"jewelry",
+				"bone",
+				"other"
+			],
+			"rules_text": "At the end of your attack with a melee weapon, if you are standing, make another attack with the same weapon. It gains Slow for this attack. Limit once per round.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"armor_value": 1,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Selfish"
+				}
+			],
+			"affinities": {
+				"down": "blue"
+			}
+		},
+		{
+			"id": "wapr-1",
+			"name": "Hammer of Judgment",
+			"expansion": "wapr",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"metal",
+				"holy"
+			],
+			"rules_text": "While there are 3+ other Devout survivors on the showdown board, this weapon has Deadly 3.",
+			"source": [
+				"w",
+				"rg"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"down": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "wapr-2",
+			"name": "Holy Lantern",
+			"expansion": "wapr",
+			"keywords": [
+				"item",
+				"lantern",
+				"holy"
+			],
+			"rules_text": "When you depart with this, you become Devout (record this).",
+			"source": [
+				"w",
+				"rg"
+			],
+			"affinities": {
+				"right": "blue",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "While you are insane, you have +1 luck."
+				}
+			]
+		},
+		{
+			"id": "wapr-3",
+			"name": "Sanctified Rosary",
+			"expansion": "wapr",
+			"keywords": [
+				"item",
+				"jewelry",
+				"holy"
+			],
+			"rules_text": "When you depart with this, you become Devout (record this).",
+			"source": [
+				"w",
+				"rg"
+			],
+			"affinities": {
+				"up": "green",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "Faith is your shield. On Arrival, if you are insane, add 2 to all hit locations."
+				}
+			]
+		},
+		{
+			"id": "pdga-pt-1",
+			"name": "Dissecting Celurit",
+			"expansion": "pdga",
+			"keywords": [
+				"weapon",
+				"tool",
+				"melee",
+				"sickle",
+				"scythe",
+				"bone",
+				"finesse"
+			],
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-square",
+						"green-square",
+						"green-square",
+						"red-puzzle"
+					],
+					"effect": "If the monster has a persistent injury in play, this gains Devastating 1."
+				}
+			]
+		},
+		{
+			"id": "pdga-2",
+			"name": "Illuminated Bow",
+			"expansion": "pdga",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"abyssal",
+				"other"
+			],
+			"rules_text": "Dims with repeated use. At the end of your attack with this weapon, it suffers -1 strength until the end of the showdown (use tokens to track this).",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 7,
+				"strength": 13
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Range",
+					"value": 7
+				},
+				{
+					"name": "Unique"
+				}
+			]
+		},
+		{
+			"id": "pifm-pt-1",
+			"name": "First Tree Cudgel",
+			"expansion": "pifm",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club"
+			],
+			"rules_text": "If your personal survival limit is 1, this weapon gains Devastating 1 and strength equal to the current lantern year.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 0
+			},
+			"special_rules": [
+				{
+					"name": "Surpass",
+					"value": 5
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			}
+		},
+		{
+			"id": "pifm-pt-2",
+			"name": "Binding Chain",
+			"expansion": "pifm",
+			"keywords": [
+				"item",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "Sentient gear that this points to can be activated without being insane. On Arrival, gain +1 accuracy token for each Sentient gear in your gear grid.",
+			"source": [
+				"pt"
+			],
+			"arrows": [
+				"right"
+			]
+		},
+		{
+			"id": "pifm-pt-3",
+			"name": "Shield",
+			"expansion": "pifm",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"metal"
+			],
+			"rules_text": "When you Deflect with this gear, erase any number of filled courage boxes to increase that deflect by 1 for each box erased.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Deflect",
+					"value": 0
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "pifm-pt-4",
+			"name": "Spiral Mask",
+			"expansion": "pifm",
+			"keywords": [
+				"item",
+				"mask"
+			],
+			"rules_text": "When you die during the showdown, place two tokens on this gear and give it to another survivor. While you are guardless, you have +1 luck for each token on this card.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 1,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			]
+		},
+		{
+			"id": "pifp-1",
+			"name": "Forge Priest Hammer",
+			"expansion": "pifp",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"two-handed",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "When you wound with this, the monster suffers knockback 3 and gains a flinch token.",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Devastating",
+					"value": 1
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			]
+		},
+		{
+			"id": "pifp-2",
+			"name": "Forge Priest Hammer",
+			"expansion": "pifp",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"two-handed",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "When you wound with this, the monster suffers knockback 3 and gains a flinch token.",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Devastating",
+					"value": 1
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			]
+		},
+		{
+			"id": "spsi-spt-1",
+			"name": "Feral Zanbato",
+			"expansion": "spsi",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"grand",
+				"two-handed",
+				"bone",
+				"metal"
+			],
+			"rules_text": "This has Devastating 1 while you are frenzied.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 39,
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 4
+				},
+				{
+					"name": "Deadly",
+					"value": 2
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square"
+					],
+					"effect": "When you critically wound with this, suffer the frenzy brain trauma. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "spsj-spt-1",
+			"name": "Spinal Sickle",
+			"expansion": "spsj",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"whip",
+				"sickle",
+				"bone"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 45,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 4
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Unwieldy"
+				}
+			],
+			"affinities": {
+				"down": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"green-square"
+					],
+					"effect": "When you Perfect hit with this, transfer a luck, speed, or accuracy token from the monster to yourself. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "spsw-spt-1",
+			"name": "Refined Lantern Sword",
+			"expansion": "spsw",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"sword",
+				"finesse",
+				"metal"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 42,
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 5,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Razor Sharp"
+				},
+				{
+					"name": "Refined"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "lggl-pt-1",
+			"name": "Voluptuous Bodysuit",
+			"expansion": "lggl",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "Add 1 to all hit locations.\nWhen you are attacked, you treat each attack roll that is a 2 as if it were a 1 instead.",
+			"source": [
+				"pt"
+			],
+			"affinities": {
+				"right": "green"
+			}
+		},
+		{
+			"id": "lggl-pt-2",
+			"name": "Mage's Hood",
+			"expansion": "lggl",
+			"keywords": [
+				"item",
+				"cloth"
+			],
+			"rules_text": "The first time you are attacked each round, you glow with confidence. Add to all hit locations for each attack roll that is a 1.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 1,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"left": "green"
+			}
+		},
+		{
+			"id": "lggl-pt-3",
+			"name": "Holy Sword Whip",
+			"expansion": "lggl",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"whip",
+				"metal",
+				"holy"
+			],
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"red-puzzle",
+						"green-square",
+						"green-square"
+					],
+					"effect": "When you are attacked, choose a roll result and roll 1d10. If your roll is higher than the chosen result, set the chosen result to 1."
+				}
+			]
+		},
+		{
+			"id": "lgla-spt-1",
+			"name": "Refined Lantern Axe",
+			"expansion": "lgla",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"axe",
+				"metal",
+				"lantern"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 37,
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 11
+			},
+			"special_rules": [
+				{
+					"name": "Refined"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "(m): Cleave. This weapon gains +4 strength, Slow, and the two-handed keyword until the end of the round. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "lgla-spt-2",
+			"name": "Soldier Lantern Cuirass",
+			"expansion": "lgla",
+			"keywords": [
+				"seed",
+				"armor",
+				"metal",
+				"heavy",
+				"movement"
+			],
+			"rules_text": "-1 movement Add 4 to all hit locations wearing metal armor. location, gain * Veteran Lantern Cuirass.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 38,
+			"armor_value": 5,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"green-square",
+						"blue-square",
+						"green-square"
+					],
+					"effect": "During the Aftermath, if you have no armor points remaining at your body hit Veteran Lantern Cuirass. location, gain"
+				}
+			]
+		},
+		{
+			"id": "lgla-pt-3",
+			"name": "Veteran Lantern Cuirass",
+			"expansion": "lgla",
+			"keywords": [
+				"armor",
+				"metal",
+				"heavy",
+				"other"
+			],
+			"rules_text": "Add 5 to all hit locations wearing metal armor.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 5,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"green-square",
+						"blue-square",
+						"green-square"
+					],
+					"effect": "Increase the range of your Perfect hits with club weapons by 1."
+				}
+			]
+		},
+		{
+			"id": "lgsn-1",
+			"name": "Staff of Nascent Hope",
+			"expansion": "lgsn",
+			"keywords": [
+				"item",
+				"tool",
+				"dream"
+			],
+			"rules_text": "When you gain Hunt XP during the showdown, another survivor gains (a) at the start of their next act. Limit thrice per lantern year.",
+			"source": [
+				"kd"
+			],
+			"special_rules": [
+				{
+					"name": "Ethereal"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "blue",
+				"down": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "lgsn-2",
+			"name": "Staff of Honed Ideals",
+			"expansion": "lgsn",
+			"keywords": [
+				"item",
+				"tool",
+				"dream"
+			],
+			"rules_text": "When you gain Hunt XP during the hunt or showdown, gain +1 movement, +1 accuracy, and +1 strength tokens. Limit thrice per lantern year.",
+			"source": [
+				"kd"
+			],
+			"special_rules": [
+				{
+					"name": "Ethereal"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "green",
+				"down": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "lgsn-3",
+			"name": "Staff of Resolute Vision",
+			"expansion": "lgsn",
+			"keywords": [
+				"item",
+				"tool",
+				"dream"
+			],
+			"rules_text": "When you gain Hunt XP during the hunt or showdown, another survivor gains +4 survival. Limit thrice per lantern year.",
+			"source": [
+				"kd"
+			],
+			"special_rules": [
+				{
+					"name": "Ethereal"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"down": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "lgsn-4",
+			"name": "Staff of Sage Reverie",
+			"expansion": "lgsn",
+			"keywords": [
+				"item",
+				"tool",
+				"dream"
+			],
+			"rules_text": "When you gain Hunt XP during the hunt or showdown, gain a reroll token. Limit thrice per lantern year.",
+			"source": [
+				"kd"
+			],
+			"special_rules": [
+				{
+					"name": "Ethereal"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "blue",
+				"down": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "idrp-pt-1",
+			"name": "Dashing Reaper",
+			"expansion": "idrp",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"sickle",
+				"stone",
+				"lantern"
+			],
+			"source": [
+				"pt",
+				"ir",
+				"srsa"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 8,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"right": "green",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"green-puzzle"
+					],
+					"effect": "During your act, archive a Fresh Acanthus to gain (m). If this weapon is paired, gain (m) (a) instead. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "ifdd-pt-1",
+			"name": "Fated Dagger",
+			"expansion": "ifdd",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"bone",
+				"other"
+			],
+			"rules_text": "When you wound with this, gain an age token.",
+			"source": [
+				"pt",
+				"ir",
+				"srp"
+			],
+			"weapon_stats": {
+				"speed": 4,
+				"accuracy": 7,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Deadly",
+					"value": 2
+				},
+				{
+					"name": "Sentient"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "(m) (a): Remove all age tokens and lose 1 Hunt XP for each token. Then, if you have no Hunt XP, you cease to exist. Limit once per lifetime."
+				}
+			]
+		},
+		{
+			"id": "iggm-ir-1",
+			"name": "Greatest Gaxe",
+			"expansion": "iggm",
+			"keywords": [
+				"weapon",
+				"melee",
+				"axe",
+				"two-handed",
+				"heavy"
+			],
+			"source": [
+				"ir",
+				"pt",
+				"srg"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 5
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 10
+				},
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"up": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle"
+					],
+					"effect": "Increase the range of your Perfect hits with this weapon by 1."
+				}
+			]
+		},
+		{
+			"id": "igkg-pt-1",
+			"name": "Gusk Knife",
+			"expansion": "igkg",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"bone"
+			],
+			"rules_text": "After each wound attempt with this, move 3 unrepeated spaces and gain +3 strength for this attack.",
+			"source": [
+				"pt",
+				"ir",
+				"srg"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Blindside"
+				},
+				{
+					"name": "Paired"
+				}
+			],
+			"affinities": {
+				"down": "green"
+			}
+		},
+		{
+			"id": "ihbr-pt-1",
+			"name": "Heartleech Baselard",
+			"expansion": "ihbr",
+			"keywords": [
+				"weapon",
+				"melee",
+				"grand",
+				"dagger",
+				"deathmetal",
+				"heavy",
+				"finesse"
+			],
+			"rules_text": "Siphon vitality. When you wound with this, before performing reactions, you may archive a bleeding token to cancel the reaction of the wounded [HL]. Inflict an additional wound as well if this is paired.",
+			"source": [
+				"pt",
+				"ir",
+				"srk"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 15
+			},
+			"special_rules": [
+				{
+					"name": "Bloodthirst"
+				},
+				{
+					"name": "Paired"
+				},
+				{
+					"name": "Refined"
+				}
+			]
+		},
+		{
+			"id": "ill-pt-1",
+			"name": "Longclaw",
+			"expansion": "ill",
+			"keywords": [
+				"weapon",
+				"melee",
+				"bone",
+				"katar"
+			],
+			"source": [
+				"pt",
+				"ir",
+				"srwl"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Deadly"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-square"
+					],
+					"effect": "When you Pounce with this, cancel reactions on one of your choice."
+				}
+			]
+		},
+		{
+			"id": "ilt-pt-1",
+			"name": "Lordsruin",
+			"expansion": "ilt",
+			"keywords": [
+				"weapon",
+				"melee",
+				"grand",
+				"scythe",
+				"heavy",
+				"deathmetal"
+			],
+			"rules_text": "If this wounds, the monster gains +1 luck token.",
+			"source": [
+				"pt",
+				"ir",
+				"srk"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 13
+			},
+			"special_rules": [
+				{
+					"name": "Deadly",
+					"value": 4
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-square",
+						"red-square",
+						"blue-square"
+					],
+					"effect": "(a): Archive all luck tokens of all adjacent monsters and survivors."
+				}
+			]
+		},
+		{
+			"id": "iosa-pt-1",
+			"name": "Oblouk Shield",
+			"expansion": "iosa",
+			"keywords": [
+				"weapon",
+				"melee",
+				"grand",
+				"shield",
+				"two-handed",
+				"deathmetal",
+				"heavy"
+			],
+			"rules_text": "On Arrival, place the Impossible Arch terrain on an unoccupied space on the showdown board.",
+			"source": [
+				"pt",
+				"ir",
+				"srk"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Block",
+					"value": 4
+				}
+			]
+		},
+		{
+			"id": "ippr-pt-1",
+			"name": "Poison Partisan",
+			"expansion": "ippr",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"amber",
+				"poisonous"
+			],
+			"rules_text": "On Arrival, add 3 Spiderlings to unoccupied spaces along the board edge.",
+			"source": [
+				"pt",
+				"ir",
+				"srs"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"green-square"
+					],
+					"effect": "Harvest poison. When you kill a Spiderling with this weapon, your next attack with this gains Hamper - Accuracy."
+				}
+			]
+		},
+		{
+			"id": "irhk-pt-1",
+			"name": "Roaring Harmonica",
+			"expansion": "irhk",
+			"keywords": [
+				"item",
+				"bone",
+				"instrument",
+				"noisy"
+			],
+			"rules_text": "When you encourage a survivor, they gain +2 strength tokens until the end of the round.",
+			"source": [
+				"pt",
+				"ir",
+				"srwl"
+			],
+			"affinities": {
+				"up": "blue",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "Max volume. When you encourage, roll 1d10. On a 10+, the monster is knocked down."
+				}
+			]
+		},
+		{
+			"id": "isgx-pt-1",
+			"name": "Stampede Glaive",
+			"expansion": "isgx",
+			"keywords": [
+				"weapon",
+				"melee",
+				"axe",
+				"spear",
+				"two-handed",
+				"bone"
+			],
+			"rules_text": "When you dash, this weapon gains +1 speed until the end of the showdown (use tokens to track this).",
+			"source": [
+				"pt",
+				"ir",
+				"srsa"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 7,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "itnr-pt-1",
+			"name": "Tachyon Nodachi",
+			"expansion": "itnr",
+			"keywords": [
+				"weapon",
+				"melee",
+				"katana",
+				"finesse",
+				"metal",
+				"other"
+			],
+			"rules_text": "Time stops. At the end of your act, you may gain an additional act. During this act, all monster reactions are canceled and all other survivors are doomed. Limit once per showdown.",
+			"source": [
+				"pt",
+				"ir",
+				"srp"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 5,
+				"strength": 11
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				}
+			]
+		},
+		{
+			"id": "itb-pt-1",
+			"name": "Toxicimitar",
+			"expansion": "itb",
+			"keywords": [
+				"weapon",
+				"melee",
+				"scimitar",
+				"poisonous",
+				"amber"
+			],
+			"rules_text": "When you wound the monster with this, it gains a venom token. While a monster has 3+ venom tokens, it has -1 movement and -1 evasion.",
+			"source": [
+				"pt",
+				"ir",
+				"srs"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Blindside"
+				},
+				{
+					"name": "Deadly",
+					"value": 1
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "green",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "itss-pt-1",
+			"name": "Tyrant Slayer",
+			"expansion": "itss",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"nuclear"
+			],
+			"source": [
+				"pt",
+				"ir",
+				"srdk"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Cumbersome"
+				},
+				{
+					"name": "Range",
+					"value": 4
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"down": "blue",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"red-puzzle",
+						"blue-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "This weapon has Range +2 for each power core gear in your gear grid. If this weapon's Range is 8+, it also has Devastating 1."
+				}
+			]
+		},
+		{
+			"id": "dtk-1",
+			"name": "Detective Cap",
+			"expansion": "dtk",
+			"keywords": [
+				"armor",
+				"accessory",
+				"other"
+			],
+			"rules_text": "You must investigate if a choice to investigate arises. When you would roll to investigate, pick any result. When you are a returning survivor, you leave your hardboiled life behind and retire.",
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"down": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "dtk-2",
+			"name": "Twilight Revolver",
+			"expansion": "dtk",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"metal",
+				"finesse",
+				"other"
+			],
+			"rules_text": "(m)(a) and 1 survival: Make an attack using this weapon. This attack has range: 3 and gains -2 WOUND for this accuracy, +5 speed. Ignore attack. Limit, once per showdown.",
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 10
+			},
+			"special_rules": [
+				{
+					"name": "Cursed"
+				},
+				{
+					"name": "Range",
+					"value": 8
+				},
+				{
+					"name": "Sentient"
+				}
+			],
+			"affinities": {
+				"right": "blue",
+				"left": "red"
+			}
+		},
+		{
+			"id": "pok-1",
+			"name": "Twilight Thong",
+			"expansion": "pok",
+			"keywords": [
+				"armor",
+				"set",
+				"rawhide",
+				"other"
+			],
+			"rules_text": "Its fabric responds to you; stress causes INTENSE constriction. Do not suffer brain traumas (ignore this if you have destroyed genitals).",
+			"armor_value": 0,
+			"hit_location": [
+				"waist"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			]
+		},
+		{
+			"id": "sftk-1",
+			"name": "Dying Lantern",
+			"expansion": "sftk",
+			"keywords": [
+				"item",
+				"lantern",
+				"other"
+			],
+			"rules_text": "+1 Evasion\nYou may archive this to gain 1 Skull basic resource and +3 insanity."
+		},
+		{
+			"id": "sftk-2",
+			"name": "Vibrant Lantern",
+			"expansion": "sftk",
+			"keywords": [
+				"item",
+				"lantern",
+				"other"
+			],
+			"rules_text": "+1 Accuracy\nYou may archive this to gain 1 Broken Lantern basic resource and 1 survival."
+		},
+		{
+			"id": "sfws-1",
+			"name": "Blood Plasma Katana",
+			"expansion": "sfws",
+			"keywords": [
+				"weapon",
+				"melee",
+				"katana",
+				"other"
+			],
+			"rules_text": "When you activate this, gain 1 bleeding token. X = your bleeding tokens minus 2.",
+			"weapon_stats": {
+				"speed": 9,
+				"accuracy": 6,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Devastating X"
+				},
+				{
+					"name": "Sharp"
+				},
+				{
+					"name": "Unique"
+				}
+			]
+		},
+		{
+			"id": "sfws-2",
+			"name": "Blood Plasma Gun",
+			"expansion": "sfws",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"gun",
+				"other"
+			],
+			"rules_text": "X = your bleeding tokens. Z= X+ X+ X+X+X",
+			"weapon_stats": {
+				"speed": "X",
+				"accuracy": 4,
+				"strength": "Z"
+			},
+			"special_rules": [
+				{
+					"name": "Range X^3"
+				},
+				{
+					"name": "Unique"
+				}
+			]
+		},
+		{
+			"id": "pwos-1",
+			"name": "Prismatic Lantern",
+			"expansion": "pwos",
+			"keywords": [
+				"item",
+				"lantern",
+				"other"
+			],
+			"rules_text": "+1 Movement\nDuring the showdown, you may archive this to gain 1 permanent affinity of any color.",
+			"special_rules": [
+				{
+					"name": "Unique"
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			]
+		},
+		{
+			"id": "pwn-1",
+			"name": "Nightmare Breast Pump",
+			"expansion": "pwn",
+			"keywords": [
+				"item",
+				"noisy",
+				"fragile",
+				"other"
+			],
+			"rules_text": "The pump's lips mimic a baby's cries, stimulating your milk glands. As a returning survivor, gain +1 to your 📖 Intimacy rolls this settlement phase.",
+			"special_rules": [
+				{
+					"name": "Female Only"
+				},
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Sentient"
+				}
+			],
+			"affinities": {
+				"up": "blue"
+			}
+		},
+		{
+			"id": "pin1-1",
+			"name": "Belt of Gender Swap",
+			"expansion": "pin1",
+			"keywords": [
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "While in your gear grid, change to the opposite sex.",
+			"special_rules": [
+				{
+					"name": "Cursed"
+				}
+			],
+			"affinities": {
+				"right": "green",
+				"down": "green"
 			}
 		}
 	]

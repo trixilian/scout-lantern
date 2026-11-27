@@ -31,6 +31,18 @@
 			<ArmorValue value={card.armor_value} hit_location={card.hit_location ?? []}></ArmorValue>
 		</div>
 	{/if}
+	{#each card.arrows ?? [] as edge (edge)}
+		<span
+			class="arrow-edge arrow-{edge}"
+			title="A card {edge === 'up'
+				? 'above'
+				: edge === 'down'
+					? 'below'
+					: `to the ${edge}`} triggers an extra effect"
+		>
+			<span class="arrow"></span>
+		</span>
+	{/each}
 	{#each EDGES as edge (edge)}
 		{#if card.affinities?.[edge]}
 			<span class="affinity-edge affinity-{edge}">
@@ -208,6 +220,62 @@
 	}
 	.affinity-right {
 		right: 0;
+	}
+	/* Arrow triangles pointing away from the card, like the affinity wrappers: each spans its
+	   edge and centers the triangle, set in a little so an affinity on the same edge stays clear. */
+	.arrow-edge {
+		position: absolute;
+		display: flex;
+		--arrow-long: 0.7rem;
+		--arrow-short: 0.4rem;
+		--arrow-inset: 0.3rem;
+	}
+	.arrow {
+		background: #222;
+	}
+	.arrow-up,
+	.arrow-down {
+		inset-inline: 0;
+		justify-content: center;
+	}
+	.arrow-left,
+	.arrow-right {
+		inset-block: 0;
+		align-items: center;
+	}
+	.arrow-up {
+		top: var(--arrow-inset);
+	}
+	.arrow-down {
+		bottom: var(--arrow-inset);
+	}
+	.arrow-left {
+		left: var(--arrow-inset);
+	}
+	.arrow-right {
+		right: var(--arrow-inset);
+	}
+	.arrow-up .arrow,
+	.arrow-down .arrow {
+		width: var(--arrow-long);
+		height: var(--arrow-short);
+	}
+	.arrow-left .arrow,
+	.arrow-right .arrow {
+		width: var(--arrow-short);
+		height: var(--arrow-long);
+	}
+	.arrow-up .arrow {
+		clip-path: polygon(50% 0, 100% 100%, 0 100%);
+	}
+	.arrow-down .arrow {
+		clip-path: polygon(0 0, 100% 0, 50% 100%);
+	}
+	.arrow-left .arrow {
+		clip-path: polygon(0 50%, 100% 0, 100% 100%);
+	}
+	.arrow-right .arrow {
+		clip-path: polygon(0 0, 100% 50%, 0 100%);
 	}
 	.armor-value {
 		width: 1.75rem;

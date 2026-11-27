@@ -1,13 +1,16 @@
 /**
  * Shape of static/data/cards.json.
- * Format `version` 9 (see DATA_VERSION below).
+ * Format `version` 12 (see DATA_VERSION below).
  *
  * Fields that don't apply to a card are left out of the JSON (never null), so they are
  * optional (`?`) here and read as `undefined`.
  */
 
-/** A gear-card combat stat: a number, or "*" for a special/variable value. */
-export type Stat = number | '*';
+/**
+ * A gear-card combat stat: a number, "*" for a special/variable value, or a capital letter
+ * the rules text defines (Blood Plasma Gun: speed X, strength Z)
+ */
+export type Stat = number | string;
 
 /** Affinity colors. The contract enumerates exactly these three. */
 export const AFFINITY_COLORS = ['red', 'green', 'blue'] as const;
@@ -32,6 +35,8 @@ export const CATEGORIES = [
 	'gameplay-expansion',
 	'vignette-expansion',
 	'wanderer-expansion',
+	'philosophy-expansion',
+	'pillar-expansion',
 	'seed-pattern-survivor',
 	'legendary-survivor',
 	'indomitable-survivor',
@@ -52,6 +57,7 @@ export const SOURCE_TYPES = [
 	'hunt-event',
 	'terrain',
 	'showdown',
+	'other',
 	'rare'
 ] as const;
 
@@ -78,6 +84,11 @@ export interface AffinityBox {
 	affinities: AffinitySymbol[];
 	effect: string;
 }
+
+/** The four card edges as directions (`up` is the top edge), in the order the data lists them. */
+export const DIRECTIONS = ['up', 'right', 'down', 'left'] as const;
+
+export type Direction = (typeof DIRECTIONS)[number];
 
 /** The four card edges, named as directions (`up` is the top edge). Only edges with a color are present. */
 export interface Affinities {
@@ -129,6 +140,11 @@ export interface Card {
 	affinity_boxes?: AffinityBox[];
 	/** Colors of the large bonus affinity squares in the middle of the card, left to right. */
 	center_affinity?: AffinityColor[];
+	/**
+	 * Edges with an arrow triangle pointing away from the card: a card placed on that side
+	 * triggers an extra effect, described in `rules_text`.
+	 */
+	arrows?: Direction[];
 }
 
 /** One Living Glossary entry. */
@@ -159,7 +175,7 @@ export interface Glossary {
 }
 
 /** Card data format version this frontend is written against. */
-export const DATA_VERSION = 9;
+export const DATA_VERSION = 12;
 
 export interface CardData {
 	/** Format version. Bumped on breaking shape changes. */

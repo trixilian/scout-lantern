@@ -63,6 +63,12 @@ export const matchesClause = (card: Card, clause: Clause): boolean => {
 			const match = clause.values.some((v) => cardValues.includes(v));
 			return clause.negated ? !match : match;
 		}
+		case 'arrow': {
+			const cardValues = card.arrows;
+			if (cardValues === undefined) return false; // No arrow on this card
+			const match = clause.values.some((v) => cardValues.includes(v));
+			return clause.negated ? !match : match;
+		}
 		case 'src': {
 			const cardSource = card.source;
 			if (cardSource === undefined) return false; // No source on this card
@@ -83,8 +89,8 @@ export const matchesClause = (card: Card, clause: Clause): boolean => {
 		default: {
 			// Every other clause is a number clause; TypeScript narrows `clause` to it here.
 			const cardValue = NUMBER_FILTERS[clause.key].get(card);
-			if (cardValue === undefined) return false;
-			if (cardValue === '*') return false; // A variable stat can't be compared
+			// A missing stat never matches. A "*" or letter stat is variable, so it can't be compared.
+			if (typeof cardValue !== 'number') return false;
 			const match = clause.values.some((v) => compare(cardValue, clause.op, v));
 			return clause.negated ? !match : match;
 		}

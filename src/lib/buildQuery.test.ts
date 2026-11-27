@@ -13,6 +13,7 @@ function form(fields: Partial<Form> = {}): Form {
 		sources: [],
 		hitLocations: [],
 		affinities: { up: null, right: null, down: null, left: null, center: null },
+		arrows: [],
 		stats: {
 			arm: { op: '=', value: null },
 			str: { op: '=', value: null },
@@ -52,6 +53,11 @@ describe('buildQuery', () => {
 	it('lists the source ids in one src: filter', () => {
 		expect(buildQuery(form({ sources: ['c'] }))).toBe('src:c');
 		expect(buildQuery(form({ sources: ['bm', 'rg'] }))).toBe('src:bm,rg');
+	});
+
+	it('lists the arrow edges in one arrow: filter', () => {
+		expect(buildQuery(form({ arrows: ['left', 'down'] }))).toBe('arrow:left,down');
+		expect(parseQuery('arrow:left,down').warnings).toEqual([]);
 	});
 
 	it('lists the hit locations in one loc: filter', () => {

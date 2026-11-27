@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { PageData } from './$types';
-	import { HIT_LOCATIONS } from '$lib/types';
+	import { DIRECTIONS, HIT_LOCATIONS } from '$lib/types';
 	import { NUMBER_FILTERS, type NumberKey } from '$lib/filter';
 	import { CLAUSE_OPS } from '$lib/query';
 	import { untrack } from 'svelte';
@@ -26,6 +26,7 @@
 		sources: [],
 		hitLocations: [],
 		affinities: { up: null, right: null, down: null, left: null, center: null },
+		arrows: [],
 		stats: {
 			spd: { op: '=', value: null },
 			acc: { op: '=', value: null },
@@ -145,6 +146,26 @@
 			<legend class="col-sm-3 col-form-label pt-0">Edges and center</legend>
 			<div class="col-sm-9">
 				<AffinityPicker bind:value={form.affinities} />
+			</div>
+		</fieldset>
+		<fieldset class="row mb-3">
+			<legend class="col-sm-3 col-form-label pt-0">Arrows</legend>
+			<div class="col-sm-9">
+				{#each DIRECTIONS as direction (direction)}
+					<div class="form-check form-check-inline">
+						<input
+							class="form-check-input"
+							type="checkbox"
+							id="arrow-{direction}"
+							value={direction}
+							bind:group={form.arrows}
+						/>
+						<label class="form-check-label text-capitalize" for="arrow-{direction}">
+							{direction}
+						</label>
+					</div>
+				{/each}
+				<div class="form-text">A card on that side of it triggers an extra effect.</div>
 			</div>
 		</fieldset>
 		<h2 class="h5 border-bottom pb-1 mt-4 mb-3">Weapon</h2>
