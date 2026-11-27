@@ -27,7 +27,9 @@ export function createSearch(cards: Card[], sources: Record<string, Source>): Se
 			if (field === 'special_rules') {
 				return (card.special_rules ?? []).map(formatSpecialRule).join(' ');
 			}
-			if (field === 'source') return card.source ? (sources[card.source]?.name ?? '') : '';
+			const source = card.source;
+			if (field === 'source')
+				return source ? source.map((src) => sources[src]?.name ?? '').join(' ') : '';
 			return Array.isArray(value) ? value.join(' ') : ((value as string | undefined) ?? '');
 		},
 		searchOptions: {

@@ -1,6 +1,6 @@
 /**
  * Shape of static/data/cards.json.
- * Format `version` 8 (see DATA_VERSION below).
+ * Format `version` 9 (see DATA_VERSION below).
  *
  * Fields that don't apply to a card are left out of the JSON (never null), so they are
  * optional (`?`) here and read as `undefined`.
@@ -24,16 +24,39 @@ export const HIT_LOCATIONS = ['head', 'arms', 'chest', 'waist', 'legs'] as const
 /** Body location an armor card protects. */
 export type HitLocation = (typeof HIT_LOCATIONS)[number];
 
-/** Product categories of the expansions. */
+/** Product categories of the expansions, in display order. */
 export const CATEGORIES = [
 	'core-game',
 	'large-expansion',
 	'monster-expansion',
-	'white-box',
+	'gameplay-expansion',
+	'vignette-expansion',
+	'wanderer-expansion',
+	'seed-pattern-survivor',
+	'legendary-survivor',
+	'indomitable-survivor',
+	'character-expansion',
 	'promotion'
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];
+
+/** How a card can be obtained, in display order. */
+export const SOURCE_TYPES = [
+	'starting',
+	'location',
+	'craftable',
+	'meal',
+	'pattern',
+	'seed-pattern',
+	'hunt-event',
+	'terrain',
+	'showdown',
+	'rare'
+] as const;
+
+/** One source type, e.g. "location" for Bone Smith. */
+export type SourceType = (typeof SOURCE_TYPES)[number];
 
 /** An expansion's display name and product category. */
 export interface Expansion {
@@ -46,6 +69,8 @@ export interface Expansion {
 export interface Source {
 	/** E.g. "Bone Smith". */
 	name: string;
+	/** groups the sources, e.g. all settlement locations. */
+	type: SourceType;
 }
 
 /** An affinity bonus box: the affinities it needs and the bonus it gives. */
@@ -86,8 +111,10 @@ export interface Card {
 	// Left out when they don't apply to a card.
 	keywords?: string[];
 	rules_text?: string;
-	/** Id of the location or crafter that provides the card, e.g. "bm": a key of `CardData.sources`. */
-	source?: string;
+	/** Ids of the ways to obtain the card, e.g. `["bm"]`: keys of `CardData.sources`. Usually one. */
+	source?: string[];
+	/** Number printed on a seed pattern card. Not every seed pattern card prints one. */
+	seed_pattern_number?: number;
 	/** Armor points on armor cards. */
 	armor_value?: number;
 	/** Locations this card's armor protects. Usually one, occasionally more. */
@@ -132,7 +159,7 @@ export interface Glossary {
 }
 
 /** Card data format version this frontend is written against. */
-export const DATA_VERSION = 8;
+export const DATA_VERSION = 9;
 
 export interface CardData {
 	/** Format version. Bumped on breaking shape changes. */
@@ -142,8 +169,8 @@ export interface CardData {
 	/** Every expansion id the cards use, in display order (Core Game first). */
 	expansions: Record<string, Expansion>;
 	/**
-	 * Every source id the cards use, in display order: Starting Gear, the locations by name,
-	 * then Meal, Pattern, Seed Pattern and Rare Gear.
+	 * Every source id the cards use, in display order: by type (the order of SOURCE_TYPES),
+	 * then by name.
 	 */
 	sources: Record<string, Source>;
 	cards: Card[];

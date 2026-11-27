@@ -41,7 +41,7 @@
 	<div class="row g-4">
 		<div class="col-md-6">
 			<div class="detail-card mx-auto">
-				<GearCard {card} glossary={data.glossary} />
+				<GearCard {card} glossary={data.glossary} sources={data.sources} />
 			</div>
 		</div>
 
@@ -58,14 +58,20 @@
 					</a>
 				</dd>
 				{#if card.source}
-					<dt class="col-sm-4">Source</dt>
+					<dt class="col-sm-4">
+						{#if card.source.length > 1}Sources{:else}Source{/if}
+					</dt>
 					<dd class="col-sm-8">
-						<a
-							class="d-inline-block link-underline link-underline-opacity-0 link-underline-opacity-75-hover"
-							href={resolve(`/?q=src:${card.source}`)}
-						>
-							{data.sources[card.source]?.name ?? card.source}
-						</a>
+						{#each card.source as id (id)}
+							<span class="source">
+								<a
+									class="d-inline-block link-underline link-underline-opacity-0 link-underline-opacity-75-hover"
+									href={resolve(`/?q=src:${id}`)}
+								>
+									{data.sources[id]?.name ?? id}
+								</a>
+							</span>
+						{/each}
 					</dd>
 				{/if}
 				{#if card.keywords}
@@ -134,5 +140,9 @@
 	}
 	.card-title {
 		font-family: var(--font-display);
+	}
+	/* Comma after every source but the last, outside the link. */
+	.source:not(:last-child)::after {
+		content: ', ';
 	}
 </style>

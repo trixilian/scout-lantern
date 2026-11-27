@@ -64,9 +64,10 @@ export const matchesClause = (card: Card, clause: Clause): boolean => {
 			return clause.negated ? !match : match;
 		}
 		case 'src': {
-			if (card.source === undefined) return false; // No source on this card
+			const cardSource = card.source;
+			if (cardSource === undefined) return false; // No source on this card
 			// Source ids are lowercase, and so are the values from the parser.
-			const match = clause.values.includes(card.source);
+			const match = clause.values.some((v) => cardSource.includes(v));
 			return clause.negated ? !match : match;
 		}
 		case 'up':

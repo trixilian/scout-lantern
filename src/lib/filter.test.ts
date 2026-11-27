@@ -7,7 +7,7 @@ const cloth: Card = {
 	id: 'cloth',
 	name: 'Cloth',
 	expansion: 'core',
-	source: 'sg',
+	source: ['sg'],
 	armor_value: 1,
 	hit_location: ['waist'],
 	center_affinity: ['blue']
@@ -23,7 +23,7 @@ const helm: Card = {
 	id: 'helm',
 	name: 'Crimson Helm',
 	expansion: 'gce',
-	source: 'rg',
+	source: ['rg'],
 	armor_value: 2,
 	hit_location: ['head', 'chest'],
 	affinities: { up: 'green', left: 'green', down: 'blue' }
@@ -32,7 +32,8 @@ const blade: Card = {
 	id: 'blade',
 	name: 'Bone Blade',
 	expansion: 'core',
-	source: 'bm',
+	// Two ways to obtain it, like the Scrap Sword (Weapon Crafter or Showdown Terrain).
+	source: ['bm', 'ter'],
 	weapon_stats: { speed: 2, accuracy: 6, strength: 2 },
 	affinities: { left: 'red' }
 };
@@ -158,8 +159,16 @@ describe('matchesClause', () => {
 			expect(matching(src('bm', 'rg'))).toEqual(['helm', 'blade']);
 		});
 
+		it('matches any of the sources of a card with several', () => {
+			expect(matching(src('ter'))).toEqual(['blade']);
+		});
+
 		it('flips only among cards with a source when negated', () => {
 			expect(matching(not(src('bm')))).toEqual(['cloth', 'helm']);
+		});
+
+		it('leaves out a card when negated if any of its sources matches', () => {
+			expect(matching(not(src('ter')))).toEqual(['cloth', 'helm']);
 		});
 	});
 

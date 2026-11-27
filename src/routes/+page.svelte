@@ -116,7 +116,12 @@
 			{data.expansions[section.expansion]?.name ?? section.expansion}
 		</h2>
 		{#each section.cards as card (card.id)}
-			<GearCard {card} glossary={data.glossary} href={resolve(`/card?id=${card.id}`)} />
+			<GearCard
+				{card}
+				glossary={data.glossary}
+				href={resolve(`/card?id=${card.id}`)}
+				sources={data.sources}
+			/>
 		{/each}
 	{/each}
 </div>

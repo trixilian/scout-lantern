@@ -8,10 +8,18 @@
 	import { formatSpecialRule } from '$lib/specialRules';
 	import { findTerm } from '$lib/glossary';
 	import { tooltip } from '$lib/tooltip';
+	import type { Source } from '$lib/types';
+	import { formatSeedPatternNumber, patternType } from '$lib/sources';
 
 	/** `href`: when set, the whole card is a link to it (the term buttons stay clickable). */
-	let { card, glossary, href }: { card: Card; glossary: Glossary; href?: string } = $props();
+	let {
+		card,
+		glossary,
+		href,
+		sources
+	}: { card: Card; glossary: Glossary; href?: string; sources: Record<string, Source> } = $props();
 	const EDGES = ['up', 'right', 'down', 'left'] as const;
+	const pattern = $derived(patternType(card, sources));
 </script>
 
 <div
@@ -35,6 +43,19 @@
 			<WeaponStats weapon_stats={card.weapon_stats} />
 		</div>
 	{/if}
+	{#if pattern !== undefined}
+		<div
+			class="data-pattern d-flex flex-column align-items-center position-absolute top-0 end-0 m-1"
+			title="Pattern"
+			data-pattern={pattern}
+		>
+			<i class="bi bi-hammer" aria-hidden="true"></i>
+			{#if card.seed_pattern_number !== undefined}
+				<span class="pattern-number">{formatSeedPatternNumber(card.seed_pattern_number)}</span>
+			{/if}
+		</div>
+	{/if}
+
 	<h2 class="gear-card-name text-center mt-3">
 		{#if href}
 			<!-- stretched-link covers the whole card with the link's click area. -->
@@ -196,5 +217,19 @@
 	.affinity-center {
 		display: inline-block;
 		margin-inline: 0.05rem;
+	}
+	.data-pattern[data-pattern='pattern'] {
+		color: #8a8a8a;
+	}
+	.data-pattern[data-pattern='seed-pattern'] {
+		color: #b8902f;
+	}
+	.data-pattern {
+		font-size: calc(0.6rem * var(--gear-card-scale));
+		line-height: 1;
+	}
+	.pattern-number {
+		font-size: calc(0.4rem * var(--gear-card-scale));
+		font-weight: 600;
 	}
 </style>

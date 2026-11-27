@@ -39,6 +39,10 @@ describe('search', () => {
 		expect(names('wc')).toEqual([]);
 	});
 
+	it('matches every source of a card with several', () => {
+		expect(names('showdown terrain')).toEqual(['Scrap Dagger']);
+	});
+
 	it('matches special rules', () => {
 		// Special rules are not repeated in the rules text, so they need their own field.
 		expect(names('frail').sort()).toEqual(['Bone Axe', 'Bone Blade']);
