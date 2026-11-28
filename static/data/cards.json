@@ -1,6 +1,6 @@
 {
 	"version": 13,
-	"generated": "2026-11-28T11:29:16+00:00",
+	"generated": "2026-11-28T14:22:56+00:00",
 	"expansions": {
 		"core": {
 			"name": "Core Game",
@@ -52,6 +52,10 @@
 		},
 		"rw": {
 			"name": "Red Witches Expansion",
+			"category": "monster-expansion"
+		},
+		"sgod": {
+			"name": "Screaming God Expansion",
 			"category": "monster-expansion"
 		},
 		"slen": {
@@ -190,6 +194,10 @@
 			"name": "Survivors of Death II",
 			"category": "gameplay-expansion"
 		},
+		"sod3": {
+			"name": "Survivors of Death III",
+			"category": "gameplay-expansion"
+		},
 		"vptk": {
 			"name": "Valentine's Day Pinup Twilight Knight",
 			"category": "gameplay-expansion"
@@ -262,8 +270,16 @@
 			"name": "Seed Pattern Survivor - Willow",
 			"category": "seed-pattern-survivor"
 		},
+		"spsz": {
+			"name": "Seed Pattern Survivor - Zaniyah",
+			"category": "seed-pattern-survivor"
+		},
 		"lggl": {
 			"name": "Legendary Character - Glow",
+			"category": "legendary-survivor"
+		},
+		"lgho": {
+			"name": "Legendary Character - Hollow",
 			"category": "legendary-survivor"
 		},
 		"lgla": {
@@ -273,6 +289,10 @@
 		"lgsn": {
 			"name": "Legendary Character - Snow the Savior",
 			"category": "legendary-survivor"
+		},
+		"ibbb": {
+			"name": "Indomitable Survivor - Ballistic Brayonet Belvedere",
+			"category": "indomitable-survivor"
 		},
 		"idrp": {
 			"name": "Indomitable Survivor - Dashing Reaper Paleun",
@@ -308,6 +328,10 @@
 		},
 		"ippr": {
 			"name": "Indomitable Survivor - Poison Partisan Ritika",
+			"category": "indomitable-survivor"
+		},
+		"ipsv": {
+			"name": "Indomitable Survivor - Pulverizing Star Venus",
 			"category": "indomitable-survivor"
 		},
 		"irhk": {
@@ -356,6 +380,10 @@
 		},
 		"pin1": {
 			"name": "Pinups of Death 1",
+			"category": "promotion"
+		},
+		"pin2": {
+			"name": "Pinups of Death 2",
 			"category": "promotion"
 		}
 	},
@@ -422,6 +450,10 @@
 		},
 		"g": {
 			"name": "Gormery",
+			"type": "location"
+		},
+		"gh": {
+			"name": "Great Hall",
 			"type": "location"
 		},
 		"kd": {
@@ -13671,6 +13703,685 @@
 			]
 		},
 		{
+			"id": "sgod-gh-1",
+			"name": "Vandal Broadaxe",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"axe",
+				"metal"
+			],
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 8
+			},
+			"special_rules": [
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"down": "blue",
+				"left": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"blue-square"
+					],
+					"effect": "If you moved 6+ spaces during your act, this gains [Deadly 3] until the end of your act."
+				}
+			]
+		},
+		{
+			"id": "sgod-gh-2",
+			"name": "Vandal Sledge",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"two-handed",
+				"heavy",
+				"metal"
+			],
+			"rules_text": "If you moved 6+ spaces during your act, this gains +5 strength until the end of your act.",
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 5,
+				"strength": 9
+			},
+			"special_rules": [
+				{
+					"name": "Heroic"
+				},
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Surpass",
+					"value": 5
+				}
+			],
+			"affinities": {
+				"down": "red"
+			}
+		},
+		{
+			"id": "sgod-gh-3",
+			"name": "Vandal Spatha",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"finesse",
+				"metal"
+			],
+			"rules_text": "If you moved 6+ spaces during your act, increase your [Perfect hit] range with this by 2 until the end of your act.",
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 8
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 4
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "sgod-gh-4",
+			"name": "Vandal Pike",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"spear",
+				"two-handed",
+				"metal"
+			],
+			"rules_text": "If you moved 6+ spaces during your act, increase the [Reach] of this by 1 until the end of the act.",
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Reach",
+					"value": 2
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"up": "green"
+			}
+		},
+		{
+			"id": "sgod-gh-5",
+			"name": "Vandal Claymore",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"grand",
+				"two-handed",
+				"heavy",
+				"metal"
+			],
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 6,
+				"strength": 12
+			},
+			"special_rules": [
+				{
+					"name": "Deadly",
+					"value": 1
+				},
+				{
+					"name": "Devastating",
+					"value": 1
+				},
+				{
+					"name": "Sharp"
+				},
+				{
+					"name": "Slow"
+				}
+			],
+			"affinities": {
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"red-square",
+						"red-square"
+					],
+					"effect": "If you moved 12+ spaces during your act, this weapon loses [Slow] and gains +1 speed until the end of your act."
+				}
+			]
+		},
+		{
+			"id": "sgod-gh-6",
+			"name": "Vein Needle",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"thrown",
+				"bone",
+				"fragile"
+			],
+			"rules_text": "If you draw a Trap while attacking with this, archive this gear and roll 1d10. On a 3+, ignore and discard the Trap, reshuffle the hit location deck, and cancel your attack.",
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Frail"
+				},
+				{
+					"name": "Range",
+					"value": 5
+				},
+				{
+					"name": "Sharp"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"down": "red"
+			}
+		},
+		{
+			"id": "sgod-gh-7",
+			"name": "Meteor Unguis",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"metal"
+			],
+			"rules_text": "Impulse buildup. When you attack with this, after each wound attempt, add the wound attempt total to the strength of this weapon. At the end of your attack this weapon's strength returns to 0.",
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 4,
+				"accuracy": 8,
+				"strength": 0
+			},
+			"special_rules": [
+				{
+					"name": "Surpass",
+					"value": 10
+				},
+				{
+					"name": "Unwieldy"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "sgod-gh-8",
+			"name": "Alpha Gambeson",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"set",
+				"leather",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"gh"
+			],
+			"armor_value": 9,
+			"hit_location": [
+				"waist"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-square",
+						"blue-square"
+					],
+					"effect": "When you spend (m), roll 1d10. On a result of 8+, gain +1 survival."
+				}
+			]
+		},
+		{
+			"id": "sgod-gh-9",
+			"name": "Alpha Gauntlets",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"gh"
+			],
+			"armor_value": 9,
+			"hit_location": [
+				"arms"
+			],
+			"affinities": {
+				"left": "green"
+			},
+			"center_affinity": [
+				"red"
+			]
+		},
+		{
+			"id": "sgod-gh-10",
+			"name": "Alpha Greatchest",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"set",
+				"fur",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "Alpha eminence. When you encourage, all hearing survivors gain +2 insanity.",
+			"source": [
+				"gh"
+			],
+			"armor_value": 9,
+			"hit_location": [
+				"chest"
+			],
+			"affinities": {
+				"right": "green",
+				"down": "green",
+				"left": "green"
+			}
+		},
+		{
+			"id": "sgod-gh-11",
+			"name": "Alpha Greaves",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"heavy"
+			],
+			"source": [
+				"gh"
+			],
+			"armor_value": 9,
+			"hit_location": [
+				"legs"
+			],
+			"affinities": {
+				"up": "green",
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-square",
+						"red-square",
+						"blue-square",
+						"green-puzzle",
+						"green-square",
+						"green-square",
+						"blue-square"
+					],
+					"effect": "At the start of your act, if insane, gain (m)."
+				}
+			]
+		},
+		{
+			"id": "sgod-gh-12",
+			"name": "Godspeed Lantern",
+			"expansion": "sgod",
+			"keywords": [
+				"item",
+				"lantern"
+			],
+			"rules_text": "You cannot gain -1 movement tokens.",
+			"source": [
+				"gh"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle",
+						"green-puzzle"
+					],
+					"effect": "You may dash without spending survival while you have no survival."
+				}
+			]
+		},
+		{
+			"id": "sgod-gh-13",
+			"name": "Musk Diadema",
+			"expansion": "sgod",
+			"keywords": [
+				"item",
+				"stinky",
+				"flammable"
+			],
+			"rules_text": "At the start of each round, roll 2d10. If the result is lower than your Hunt XP, you may dash 1 additional time without spending survival this round. Otherwise, you are knocked down.",
+			"source": [
+				"gh"
+			],
+			"special_rules": [
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"left": "green"
+			}
+		},
+		{
+			"id": "sgod-gh-14",
+			"name": "Alpha Galea",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"set",
+				"bone",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "Boss is swift. While you are the most insane survivor, all survivors have +1 movement.",
+			"source": [
+				"gh"
+			],
+			"armor_value": 9,
+			"hit_location": [
+				"head"
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle"
+					],
+					"effect": "On Arrival, gain +5 insanity."
+				}
+			]
+		},
+		{
+			"id": "sgod-gh-15",
+			"name": "Trophy Taker",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"melee",
+				"shield",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "If you deal the killing blow with this, gain an indomitable resource of your choice from the defeated monster. Limit once per campaign, per monster.",
+			"source": [
+				"gh"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 9,
+				"strength": 17
+			},
+			"special_rules": [
+				{
+					"name": "Deflect",
+					"value": 2
+				},
+				{
+					"name": "Unique"
+				}
+			]
+		},
+		{
+			"id": "sgod-rg-16",
+			"name": "Lemniscate Mitre",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"bone",
+				"stone"
+			],
+			"rules_text": "If there is an endless token on this at the start of your act, move it to a gear this points to.",
+			"source": [
+				"rg"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"green-puzzle"
+					],
+					"effect": "While there is an endless token on this gear, you have +8 evasion."
+				}
+			],
+			"arrows": [
+				"right"
+			]
+		},
+		{
+			"id": "sgod-rg-17",
+			"name": "Lemniscate Vestments",
+			"expansion": "sgod",
+			"keywords": [
+				"armor",
+				"bone",
+				"cloth",
+				"stone"
+			],
+			"rules_text": "If there is an endless token on this at the start of your act, move it to a gear this points to.",
+			"source": [
+				"rg"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle"
+					],
+					"effect": "While there is an endless token on this gear, you have +8 strength."
+				}
+			],
+			"arrows": [
+				"left"
+			]
+		},
+		{
+			"id": "sgod-rg-18",
+			"name": "Lemniscate Crozier",
+			"expansion": "sgod",
+			"keywords": [
+				"item",
+				"tool",
+				"bone",
+				"stone",
+				"lantern",
+				"fragile"
+			],
+			"rules_text": "On Arrival, place an endless token on a gear in your gear grid. Limit once per lantern year.",
+			"source": [
+				"rg"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 8,
+				"strength": 0
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"green-square"
+					],
+					"effect": "On Arrival, gain +8 survival."
+				}
+			]
+		},
+		{
+			"id": "sgod-pt-19",
+			"name": "Vandal Recurve Bow",
+			"expansion": "sgod",
+			"keywords": [
+				"weapon",
+				"ranged",
+				"bow",
+				"two-handed",
+				"bone"
+			],
+			"rules_text": "Titanic draw weight. You must spend 2 survival to activate this weapon. Ignore Obstacles when drawing line of sight with this.",
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 7,
+				"strength": 16
+			},
+			"special_rules": [
+				{
+					"name": "Devastating",
+					"value": 1
+				},
+				{
+					"name": "Range",
+					"value": 9
+				}
+			]
+		},
+		{
+			"id": "sgod-20",
+			"name": "Screaming God Tablet",
+			"expansion": "sgod",
+			"keywords": [
+				"item",
+				"scout",
+				"heavy",
+				"stone",
+				"tablet"
+			],
+			"rules_text": "A telltale tremble precedes the blast. All survivors can use the Drop and Roll survival action.\nDrop and Roll: If you are standing in the Explosion Zone when the Screaming God performs Withering Blast, spend 2 survival to dive for cover. You are knocked down and do not suffer damage from this Withering Blast."
+		},
+		{
+			"id": "sgod-21",
+			"name": "Ceaseless God Grog",
+			"expansion": "sgod",
+			"keywords": [
+				"item",
+				"meal",
+				"consumable",
+				"soluble",
+				"flammable"
+			],
+			"rules_text": "Flavors are just out of reach. If insane at the start of your act, gain (m).",
+			"special_rules": [
+				{
+					"name": "Meal",
+					"value": "Screaming God"
+				},
+				{
+					"name": "Unique"
+				}
+			]
+		},
+		{
 			"id": "slen-1",
 			"name": "Gloom Bracelets",
 			"expansion": "slen",
@@ -17182,6 +17893,35 @@
 			]
 		},
 		{
+			"id": "sod3-pt-1",
+			"name": "Resonance Headset",
+			"expansion": "sod3",
+			"keywords": [
+				"item",
+				"fragile",
+				"other"
+			],
+			"rules_text": "You are deaf. When an [AI] is drawn, gain a tempo token for each flow on the card. When you are knocked down, archive all your tempo tokens.",
+			"source": [
+				"pt"
+			],
+			"affinities": {
+				"right": "blue",
+				"down": "green",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle",
+						"green-puzzle"
+					],
+					"effect": "If you have 4+ tempo tokens at the start of your act, gain (m) and (a)."
+				}
+			]
+		},
+		{
 			"id": "vptk-1",
 			"name": "Scoopy Club",
 			"expansion": "vptk",
@@ -18702,6 +19442,43 @@
 			}
 		},
 		{
+			"id": "spsz-spt-1",
+			"name": "Stone Macuahuitl",
+			"expansion": "spsz",
+			"keywords": [
+				"seed",
+				"weapon",
+				"melee",
+				"club",
+				"sword",
+				"stone"
+			],
+			"rules_text": "When you depart with this, you may replenish its blades. Archive a Founding Stone from settlement storage to give this [Deadly 3] until the end of the lantern year.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 43,
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 4
+			},
+			"special_rules": [
+				{
+					"name": "Heroic"
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"down": "red",
+				"left": "blue"
+			}
+		},
+		{
 			"id": "lggl-pt-1",
 			"name": "Voluptuous Bodysuit",
 			"expansion": "lggl",
@@ -18785,6 +19562,185 @@
 					"effect": "When you are attacked, choose a roll result and roll 1d10. If your roll is higher than the chosen result, set the chosen result to 1."
 				}
 			]
+		},
+		{
+			"id": "lgho-pt-1",
+			"name": "Aspirant Headband",
+			"expansion": "lgho",
+			"keywords": [
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "+1 luck \nWhen you gain this, gain [P] Serpent Fang. When you deal a killing blow, replace this gear with the Anointed Headband rare gear.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 1,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "lgho-pt-2",
+			"name": "Serpent Cuirass",
+			"expansion": "lgho",
+			"keywords": [
+				"ar",
+				"mor",
+				"metal",
+				"heavy",
+				"lantern"
+			],
+			"rules_text": "-2 evasion\nOn your first hit each attack from the monster's blind spot, do not draw a hit location, the monster suffers a wound. When you fill in an injury level, ignore this effect until the end of the lantern year.",
+			"source": [
+				"pt"
+			],
+			"armor_value": 4,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"down": "red"
+			}
+		},
+		{
+			"id": "lgho-pt-3",
+			"name": "Serpent Fang",
+			"expansion": "lgho",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"finesse",
+				"bone"
+			],
+			"source": [
+				"pt"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 7,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Blindside"
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"red-square"
+					],
+					"effect": "When you wound with this from the monster's blind spot, add 1 to each hit location. Limit once per round."
+				}
+			]
+		},
+		{
+			"id": "lgho-4",
+			"name": "Stoic Mask",
+			"expansion": "lgho",
+			"keywords": [
+				"item",
+				"mask",
+				"other"
+			],
+			"rules_text": "On Arrival, gain the Empty Vessel survivor status card.",
+			"armor_value": 1,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Cursed"
+				}
+			],
+			"affinities": {
+				"up": "blue"
+			}
+		},
+		{
+			"id": "lgho-5",
+			"name": "Sacrificial Headband",
+			"expansion": "lgho",
+			"keywords": [
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "+1 accuracy, +2 luck\nYou are marked for death. When the settlement loses population, it must be you.",
+			"armor_value": 3,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Cursed"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "lgho-6",
+			"name": "Anointed Headband",
+			"expansion": "lgho",
+			"keywords": [
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "+1 accuracy, +1 luck\nWhen you gain this, gain [P] Serpent Cuirass. When you deal a killing blow, replace this gear with the Sacrificial Headband rare gear.",
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Cursed"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "blue"
+			}
 		},
 		{
 			"id": "lgla-spt-1",
@@ -18998,6 +19954,45 @@
 				"right": "blue",
 				"down": "red",
 				"left": "blue"
+			}
+		},
+		{
+			"id": "ibbb-pt-1",
+			"name": "Ballistic Brayonet",
+			"expansion": "ibbb",
+			"keywords": [
+				"weapon",
+				"melee",
+				"dagger",
+				"copper",
+				"metal"
+			],
+			"rules_text": "(a): Eject. Spend all [A] at a hit location to attack with this. The attack gains reach and luck equal to [A] . Afterwards, place a disarm tile on this and a matching tile adjacent to the monster.",
+			"source": [
+				"pt",
+				"ir",
+				"srf"
+			],
+			"weapon_stats": {
+				"speed": 1,
+				"accuracy": 4,
+				"strength": 3
+			},
+			"special_rules": [
+				{
+					"name": "Onslaught"
+				},
+				{
+					"name": "Reach",
+					"value": 1
+				},
+				{
+					"name": "Savage"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"down": "blue"
 			}
 		},
 		{
@@ -19380,6 +20375,44 @@
 					"effect": "Harvest poison. When you kill a Spiderling with this weapon, your next attack with this gains [Hamper - Accuracy]."
 				}
 			]
+		},
+		{
+			"id": "ipsv-pt-1",
+			"name": "Pulverizing Star",
+			"expansion": "ipsv",
+			"keywords": [
+				"weapon",
+				"melee",
+				"club",
+				"whip",
+				"bone",
+				"metal"
+			],
+			"rules_text": "(m) (a): Attack with this weapon. It has +10 strength, [Reach 5], and ignores Parry for the attack. If you hurt yourself with [Unwieldy] during the attack, you are knocked down.",
+			"source": [
+				"pt",
+				"ir",
+				"srdk"
+			],
+			"weapon_stats": {
+				"speed": 3,
+				"accuracy": 6,
+				"strength": 7
+			},
+			"special_rules": [
+				{
+					"name": "Barbed",
+					"value": 5
+				},
+				{
+					"name": "Unwieldy"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red",
+				"left": "red"
+			}
 		},
 		{
 			"id": "irhk-pt-1",
@@ -19781,6 +20814,134 @@
 				"right": "green",
 				"down": "green"
 			}
+		},
+		{
+			"id": "pin2-1",
+			"name": "Teeth Bikini",
+			"expansion": "pin2",
+			"keywords": [
+				"armor",
+				"set",
+				"scale"
+			],
+			"rules_text": "When you spend (m), you [Shadow Walk] and may move through spaces survivors occupy without causing collision.",
+			"armor_value": 0,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"red-square",
+						"red-square"
+					],
+					"effect": "+1 accuracy"
+				}
+			]
+		},
+		{
+			"id": "pin2-2",
+			"name": "Rawhide Corset",
+			"expansion": "pin2",
+			"keywords": [
+				"armor",
+				"set",
+				"rawhide"
+			],
+			"armor_value": 0,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "+1 evasion"
+				}
+			]
+		},
+		{
+			"id": "pin2-3",
+			"name": "Leather Bodysuit",
+			"expansion": "pin2",
+			"keywords": [
+				"armor",
+				"set",
+				"leather"
+			],
+			"armor_value": 0,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"down": "blue"
+			}
+		},
+		{
+			"id": "pin2-4",
+			"name": "Lantern Brassiere",
+			"expansion": "pin2",
+			"keywords": [
+				"armor",
+				"set",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "-2 movement",
+			"armor_value": 0,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Outfit"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"down": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle",
+						"green-puzzle",
+						"blue-puzzle",
+						"green-puzzle"
+					],
+					"effect": "When you depart, add 2 to all hit locations with metal armor."
+				}
+			]
 		}
 	]
 }

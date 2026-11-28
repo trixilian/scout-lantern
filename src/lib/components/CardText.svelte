@@ -6,6 +6,7 @@
 	import Movement from './icons/Movement.svelte';
 	import Reflex from './icons/Reflex.svelte';
 	import CardIcon from './icons/CardIcon.svelte';
+	import ArmorPoint from './icons/ArmorPoint.svelte';
 	import AffinitySquare from './icons/AffinitySquare.svelte';
 	import HitLocationIcon from './icons/HitLocationIcon.svelte';
 
@@ -29,7 +30,9 @@
 		ai: 'AI card',
 		'hit-location': 'hit location card',
 		disorder: 'disorder card',
+		pattern: 'pattern card',
 		'monster-resource': 'monster resource',
+		armor: 'armor point',
 		blue: 'blue affinity',
 		red: 'red affinity',
 		green: 'green affinity',
@@ -63,8 +66,12 @@
 				<CardIcon label="HL" />
 			{:else if part.icon === 'disorder'}
 				<CardIcon label="D" />
+			{:else if part.icon === 'pattern'}
+				<CardIcon label="P" />
 			{:else if part.icon === 'monster-resource'}
 				<CardIcon label="MR" />
+			{:else if part.icon === 'armor'}
+				<ArmorPoint />
 			{:else if part.icon === 'blue' || part.icon === 'red' || part.icon === 'green'}
 				<AffinitySquare color={part.icon} />
 			{:else if part.icon === 'head'}

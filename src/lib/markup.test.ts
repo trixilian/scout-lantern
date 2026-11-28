@@ -25,11 +25,13 @@ describe('parseMarkup', () => {
 	});
 
 	it('knows the icons in square brackets', () => {
-		expect(parseMarkup('[AI][HL][D][MR][b][r][g][head]')).toEqual([
+		expect(parseMarkup('[AI][HL][D][P][MR][A][b][r][g][head]')).toEqual([
 			icon('ai'),
 			icon('hit-location'),
 			icon('disorder'),
+			icon('pattern'),
 			icon('monster-resource'),
+			icon('armor'),
 			icon('blue'),
 			icon('red'),
 			icon('green'),
