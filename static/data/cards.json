@@ -1,6 +1,6 @@
 {
-	"version": 12,
-	"generated": "2026-11-27T22:44:04+00:00",
+	"version": 13,
+	"generated": "2026-11-28T11:29:16+00:00",
 	"expansions": {
 		"core": {
 			"name": "Core Game",
@@ -1131,7 +1131,7 @@
 				"dagger",
 				"bone"
 			],
-			"rules_text": "On a Perfect hit, gain +1 survival.",
+			"rules_text": "On a [Perfect hit], gain +1 survival.",
 			"source": [
 				"bm"
 			],
@@ -1628,7 +1628,7 @@
 					"affinities": [
 						"red-puzzle"
 					],
-					"effect": "On a Perfect hit, monster suffers 1 wound, do not draw a hit location. Limit once per attack."
+					"effect": "On a [Perfect hit], monster suffers 1 wound, do not draw a hit location. Limit once per attack."
 				}
 			]
 		},
@@ -1642,7 +1642,7 @@
 				"club",
 				"bone"
 			],
-			"rules_text": "On a Perfect hit, the monster is dazed, and gains -1 speed token until the end of its turn. A Monster can be dazed once per round.",
+			"rules_text": "On a [Perfect hit], the monster is dazed, and gains -1 speed token until the end of its turn. A Monster can be dazed once per round.",
 			"source": [
 				"wc"
 			],
@@ -1665,7 +1665,7 @@
 				"club",
 				"bone"
 			],
-			"rules_text": "On a Perfect hit, reveal the next [AI] card. Place it on top or bottom of the [AI] deck.",
+			"rules_text": "On a [Perfect hit], reveal the next [AI] card. Place it on top or bottom of the [AI] deck.",
 			"source": [
 				"wc"
 			],
@@ -1792,7 +1792,7 @@
 					"affinities": [
 						"red-puzzle"
 					],
-					"effect": "Barbed 4: On a Perfect hit, gain +4\nstrength for the rest of the attack."
+					"effect": "[Barbed 4]"
 				}
 			]
 		},
@@ -1836,7 +1836,7 @@
 						"red-puzzle",
 						"green-square"
 					],
-					"effect": "Gains Devastating 1: Whenever you wound, inflict 1 additional wound."
+					"effect": "Gains [Devastating 1]: Whenever you wound, inflict 1 additional wound."
 				}
 			]
 		},
@@ -1904,7 +1904,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "Gains Deadly"
+					"effect": "Gains [Deadly]"
 				}
 			]
 		},
@@ -2058,7 +2058,7 @@
 						"blue-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "On a Perfect hit, discard 1 mood in play."
+					"effect": "On a [Perfect hit], discard 1 mood in play."
 				}
 			]
 		},
@@ -2189,7 +2189,7 @@
 						"blue-square",
 						"blue-square"
 					],
-					"effect": "Unshakeable: When you draw a Trap, roll 1d10.\nOn a 6+, discard the Trap and reshuffle the deck."
+					"effect": "[Unshakeable]"
 				}
 			],
 			"center_affinity": [
@@ -2217,7 +2217,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "Unstoppable: When you attempt to wound,\ninstead roll 1d10. On 1 - 5, fail. On 6 - 10, wound."
+					"effect": "[Unstoppable]"
 				}
 			],
 			"center_affinity": [
@@ -2245,7 +2245,7 @@
 						"green-square",
 						"green-square"
 					],
-					"effect": "Undeathable: If you would die, roll 1d10.\nOn a 6+, you inexplicably survive."
+					"effect": "[Undeathable]"
 				}
 			],
 			"center_affinity": [
@@ -2874,7 +2874,7 @@
 				"metal",
 				"lantern"
 			],
-			"rules_text": "Ignore Early Iron. Spend (a) to polish the edge of your or an adjacent survivor's finesse weapon. It gains +4 strength for its next attack. Limit once per attack.",
+			"rules_text": "Ignore [Early Iron]. Spend (a) to polish the edge of your or an adjacent survivor's finesse weapon. It gains +4 strength for its next attack. Limit once per attack.",
 			"source": [
 				"b"
 			],
@@ -2964,7 +2964,7 @@
 				"fur",
 				"heavy"
 			],
-			"rules_text": "When you Pounce, gain +1 accuracy for your next attack this turn.",
+			"rules_text": "When you [Pounce], gain +1 accuracy for your next attack this turn.",
 			"source": [
 				"c"
 			],
@@ -3087,7 +3087,7 @@
 				"jewelry",
 				"other"
 			],
-			"rules_text": "(a) : Reveal the next 3 monster hit locations and put them back in any order.",
+			"rules_text": "(a): Reveal the next 3 monster hit locations and put them back in any order.",
 			"source": [
 				"c"
 			],
@@ -3202,7 +3202,7 @@
 				"bow",
 				"two-handed"
 			],
-			"rules_text": "Aim: When you attack, before rolling to hit, you may reduce the speed of this weapon by 1 to gain +2 accuracy for that attack.",
+			"rules_text": "[Aim]: When you attack, before rolling to hit, you may reduce the speed of this weapon by 1 to gain +2 accuracy for that attack.",
 			"source": [
 				"c"
 			],
@@ -3278,7 +3278,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "On a Perfect hit, gain + 1 strength token. When knocked down, remove all your +1 strength tokens."
+					"effect": "On a [Perfect hit], gain + 1 strength token. When knocked down, remove all your +1 strength tokens."
 				}
 			]
 		},
@@ -3291,7 +3291,7 @@
 				"consumable",
 				"fragile"
 			],
-			"rules_text": "(a) Consume: Suffer Frenzy brain trauma. Can be used once per showdown.",
+			"rules_text": "(a) [Consume]: Suffer Frenzy brain trauma. Can be used once per showdown.",
 			"source": [
 				"c"
 			]
@@ -3457,7 +3457,7 @@
 				"item",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Remove all your tokens and stand up. You may use this while knocked down. Use once per showdown.",
+			"rules_text": "(a) [Consume]: Remove all your tokens and stand up. You may use this while knocked down. Use once per showdown.",
 			"source": [
 				"sc"
 			],
@@ -3781,7 +3781,7 @@
 				"consumable",
 				"soluble"
 			],
-			"rules_text": "(a) Consume: Once per showdown, add 1 to all hit locations. Gain priority target token. Roll 1d10. On a 1, reduce your survival to 0.",
+			"rules_text": "(a) [Consume]: Once per showdown, add 1 to all hit locations. Gain priority target token. Roll 1d10. On a 1, reduce your survival to 0.",
 			"source": [
 				"p"
 			],
@@ -3799,7 +3799,7 @@
 				"axe",
 				"metal"
 			],
-			"rules_text": "On a Perfect hit, make 1 additional attack roll.",
+			"rules_text": "On a [Perfect hit], make 1 additional attack roll.",
 			"source": [
 				"p"
 			],
@@ -3818,7 +3818,7 @@
 						"red-puzzle",
 						"red-square"
 					],
-					"effect": "Gain Savage and Paired."
+					"effect": "Gain [Savage] and [Paired]."
 				}
 			]
 		},
@@ -3936,7 +3936,7 @@
 						"green-puzzle",
 						"blue-square"
 					],
-					"effect": "Range + 2"
+					"effect": "[Range] + 2"
 				}
 			]
 		},
@@ -4014,7 +4014,7 @@
 				"bone",
 				"other"
 			],
-			"rules_text": "When Rainbow Katana is left of Blood Sheath, it loses Frail and gains Sharp (add 1d10 strength to each wound attempt).",
+			"rules_text": "When Rainbow Katana is left of Blood Sheath, it loses [Frail] and gains [Sharp] (add 1d10 strength to each wound attempt).",
 			"source": [
 				"p"
 			],
@@ -4062,7 +4062,7 @@
 						"green-square",
 						"blue-square"
 					],
-					"effect": "Gains Deadly"
+					"effect": "Gains [Deadly]"
 				}
 			]
 		},
@@ -4179,7 +4179,7 @@
 						"red-puzzle",
 						"red-square"
 					],
-					"effect": "On a Perfect hit, gain +1 survival."
+					"effect": "On a [Perfect hit], gain +1 survival."
 				}
 			]
 		},
@@ -4222,7 +4222,7 @@
 						"green-puzzle",
 						"red-square"
 					],
-					"effect": "Barbed 4: On a Perfect hit, gain +4 strength for the rest of the attack."
+					"effect": "[Barbed 4]"
 				}
 			]
 		},
@@ -4265,7 +4265,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "Gains Provoke (see Rawhide Whip)."
+					"effect": "Gains [Provoke] (see Rawhide Whip)."
 				}
 			]
 		},
@@ -4410,7 +4410,7 @@
 				"finesse",
 				"other"
 			],
-			"rules_text": "Gains Devastating 2 when fighting the Watcher. *Accuracy is 9 - Twilight Sword proficiency level.",
+			"rules_text": "Gains [Devastating 2] when fighting the Watcher. *Accuracy is 9 - Twilight Sword proficiency level.",
 			"source": [
 				"rg",
 				"bhe"
@@ -4705,7 +4705,7 @@
 				"two-handed",
 				"other"
 			],
-			"rules_text": "On a Perfect hit, the monster is knocked down. Suffer a severe arm injury. All non-deaf survivors suffer 1 brain damage.",
+			"rules_text": "On a [Perfect hit], the monster is knocked down. Suffer a severe arm injury. All non-deaf survivors suffer 1 brain damage.",
 			"source": [
 				"rg",
 				"bhe"
@@ -5028,7 +5028,7 @@
 						"green-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "(a) Consume: Devour the scum from under a fingernail to gain +* insanity."
+					"effect": "(a) [Consume]: Devour the scum from under a fingernail to gain +* insanity."
 				}
 			]
 		},
@@ -5072,7 +5072,7 @@
 						"red-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "If you have 3+ bleeding tokens, the Honed edge cannot be ruined."
+					"effect": "If you have 3+ bleeding tokens, the [Honed] edge cannot be ruined."
 				}
 			]
 		},
@@ -5200,7 +5200,7 @@
 						"red-puzzle",
 						"blue-square"
 					],
-					"effect": "This gains +2 strength and Deadly while attacking from the monster's facing."
+					"effect": "This gains +2 strength and [Deadly] while attacking from the monster's facing."
 				}
 			]
 		},
@@ -5376,7 +5376,7 @@
 				"instrument",
 				"noisy"
 			],
-			"rules_text": "Ballad of Perfection [7]: Spend (a) and archive 7 cards from the wound stack to perform. All survivors increase their Perfect hit range by 1.",
+			"rules_text": "[Ballad] of Perfection [7]: Spend (a) and archive 7 cards from the wound stack to perform. All survivors increase their [Perfect hit] range by 1.",
 			"source": [
 				"ch"
 			],
@@ -5426,7 +5426,7 @@
 				"instrument",
 				"noisy"
 			],
-			"rules_text": "Ballad of Peace [3]: Spend (a) and archive 3 cards from the wound stack to perform. In the Aftermath, if you did not attack this showdown, gain +1 (e).",
+			"rules_text": "[Ballad] of Peace [3]: Spend (a) and archive 3 cards from the wound stack to perform. In the Aftermath, if you did not attack this showdown, gain +1 (e).",
 			"source": [
 				"ch"
 			],
@@ -5479,7 +5479,7 @@
 				"instrument",
 				"noisy"
 			],
-			"rules_text": "Ballad of Savagery [6]: Spend (a) and archive 6 cards from the wound stack to perform. All survivors' weapons gain savage.",
+			"rules_text": "[Ballad] of Savagery [6]: Spend (a) and archive 6 cards from the wound stack to perform. All survivors' weapons gain savage.",
 			"source": [
 				"ch"
 			],
@@ -5873,7 +5873,7 @@
 				"deathmetal",
 				"heavy"
 			],
-			"rules_text": "On a Perfect hit, make additional attack rolls until you miss and gain Deadly 1 until the end of the attack (Deadly 2 if paired). Limit once per attack.",
+			"rules_text": "On a [Perfect hit], make additional attack rolls until you miss and gain [Deadly 1] until the end of the attack ([Deadly 2] if paired). Limit once per attack.",
 			"source": [
 				"k"
 			],
@@ -5926,7 +5926,7 @@
 						"red-square",
 						"green-square"
 					],
-					"effect": "After you attack with the weapon to the left of this, Deflect 2 for free."
+					"effect": "After you attack with the weapon to the left of this, [Deflect 2] for free."
 				}
 			],
 			"arrows": [
@@ -6052,7 +6052,7 @@
 						"red-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "Barbed 6"
+					"effect": "[Barbed 6]"
 				}
 			]
 		},
@@ -6224,7 +6224,7 @@
 				"finesse",
 				"metal"
 			],
-			"rules_text": "Deflect X, where X is equal to the number of reroll tokens you have.",
+			"rules_text": "[Deflect] X, where X is equal to the number of reroll tokens you have.",
 			"source": [
 				"gg"
 			],
@@ -6391,7 +6391,7 @@
 				"noisy",
 				"other"
 			],
-			"rules_text": "Ballad of Pride [9]: The survivors laugh, feeling omnipotent. They all gain Undeathable.",
+			"rules_text": "[Ballad] of Pride [9]: The survivors laugh, feeling omnipotent. They all gain [Undeathable].",
 			"source": [
 				"rg",
 				"sd"
@@ -6531,7 +6531,7 @@
 				"bone",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Ignore the effects of your permanent injuries until the end of the showdown. Limit once per showdown.",
+			"rules_text": "(a) [Consume]: Ignore the effects of your permanent injuries until the end of the showdown. Limit once per showdown.",
 			"source": [
 				"rg",
 				"se"
@@ -6906,7 +6906,7 @@
 						"red-square",
 						"blue-square"
 					],
-					"effect": "The weapon below this gains the bone keyword, Precision 1, and loses Frail."
+					"effect": "The weapon below this gains the bone keyword, [Precision 1], and loses [Frail]."
 				}
 			],
 			"arrows": [
@@ -7366,7 +7366,7 @@
 						"red-puzzle",
 						"green-square"
 					],
-					"effect": "On a Perfect hit, monster gains -1\ntoughness until end of the attack."
+					"effect": "On a [Perfect hit], monster gains -1\ntoughness until end of the attack."
 				}
 			]
 		},
@@ -7474,7 +7474,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "This gains the fist & tooth keyword. When you attack with fist & tooth, Deflect 1."
+					"effect": "This gains the fist & tooth keyword. When you attack with fist & tooth, [Deflect 1]."
 				}
 			]
 		},
@@ -7509,7 +7509,7 @@
 						"blue-puzzle",
 						"blue-square"
 					],
-					"effect": "Ballad of Inversion [7): Spend (a) and archive 7 cards from the wound stack to perform. Flip all your negative attribute tokens."
+					"effect": "[Ballad] of Inversion [7]: Spend (a) and archive 7 cards from the wound stack to perform. Flip all your negative attribute tokens."
 				}
 			]
 		},
@@ -7546,7 +7546,7 @@
 				"instrument",
 				"noisy"
 			],
-			"rules_text": "Ballad of Blues [8]: Spend (a) and archive 8 cards from the wound stack to perform. The monster and all survivors shed a tear. Archive all moods in play.",
+			"rules_text": "[Ballad] of Blues [8]: Spend (a) and archive 8 cards from the wound stack to perform. The monster and all survivors shed a tear. Archive all moods in play.",
 			"source": [
 				"pt"
 			],
@@ -7571,7 +7571,7 @@
 				"instrument",
 				"noisy"
 			],
-			"rules_text": "Ballad of Swordpolka [5]: Spend (a) and archive 5 cards from the wound stack to perform. All survivors' swords gain finesse and Deflect 1. If they already have Deflect, increase it by 1.",
+			"rules_text": "[Ballad] of Swordpolka [5]: Spend (a) and archive 5 cards from the wound stack to perform. All survivors' swords gain finesse and [Deflect 1]. If they already have [Deflect], increase it by 1.",
 			"source": [
 				"pt"
 			],
@@ -7606,7 +7606,7 @@
 				"instrument",
 				"noisy"
 			],
-			"rules_text": "Ballad of Smash [6]: Spend (a) and archive 6 cards from the wound stack to perform. All <R> Wound become <R> Failure. End this ballad at the end of the round if you fail to hit with this weapon.",
+			"rules_text": "[Ballad] of Smash [6]: Spend (a) and archive 6 cards from the wound stack to perform. All <R> Wound become <R> Failure. End this ballad at the end of the round if you fail to hit with this weapon.",
 			"source": [
 				"pt"
 			],
@@ -7871,7 +7871,7 @@
 						"blue-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "Deadly 3"
+					"effect": "[Deadly 3]"
 				}
 			]
 		},
@@ -7938,7 +7938,7 @@
 						"red-puzzle",
 						"green-puzzle"
 					],
-					"effect": "All your weapons gain Persistence 1: On a Perfect hit, gain +1 survival."
+					"effect": "All your weapons gain [Persistence 1]: On a [Perfect hit], gain +1 survival."
 				}
 			]
 		},
@@ -7972,7 +7972,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "When you Pounce, move your full movement and ignore the first reaction."
+					"effect": "When you [Pounce], move your full movement and ignore the first reaction."
 				}
 			]
 		},
@@ -8072,7 +8072,7 @@
 						"red-puzzle",
 						"blue-square"
 					],
-					"effect": "This weapon gains Razor Sharp against Super-Dense hit locations."
+					"effect": "This weapon gains [Razor Sharp] against Super-Dense hit locations."
 				}
 			]
 		},
@@ -8134,7 +8134,7 @@
 				"item",
 				"other"
 			],
-			"rules_text": "The schematics help you maintain your gear.\nOn Arrival, you may change one instance of Sharp to Razor Sharp or increase Deadly by 1 until the end of the showdown.",
+			"rules_text": "The schematics help you maintain your gear.\nOn Arrival, you may change one instance of [Sharp] to [Razor Sharp] or increase [Deadly] by 1 until the end of the showdown.",
 			"source": [
 				"spt"
 			],
@@ -8180,7 +8180,7 @@
 				"metal",
 				"other"
 			],
-			"rules_text": "Ballad of Silence [12]: Spend (a) and archive 12 cards from the wound stack to perform. All other survivors are hushed and not threats.",
+			"rules_text": "[Ballad] of Silence [12]: Spend (a) and archive 12 cards from the wound stack to perform. All other survivors are hushed and not threats.",
 			"source": [
 				"spt"
 			],
@@ -8233,7 +8233,7 @@
 						"blue-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "Grace of Splendor: Spend 04 to gain +1 luck until the end of the round for every I you have."
+					"effect": "[Grace of Splendor]: Spend 04 to gain +1 luck until the end of the round for every I you have."
 				}
 			]
 		},
@@ -8317,7 +8317,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "(m) (a): A weapon in your gear grid gains Impeccable for this showdown."
+					"effect": "(m) (a): A weapon in your gear grid gains [Impeccable] for this showdown."
 				}
 			]
 		},
@@ -8666,7 +8666,7 @@
 						"red-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "If you are carrying Grimjaw, this gains Razor Sharp and Barbed 6."
+					"effect": "If you are carrying Grimjaw, this gains [Razor Sharp] and [Barbed 6]."
 				}
 			]
 		},
@@ -8744,7 +8744,7 @@
 				"metal",
 				"other"
 			],
-			"rules_text": "+1 evasion\nAdd 2 to all hit locations. You may Pounce. When you do, move 6 spaces instead and double the strength of cumbersome weapons for the attack.",
+			"rules_text": "+1 evasion\nAdd 2 to all hit locations. You may [Pounce]. When you do, move 6 spaces instead and double the strength of cumbersome weapons for the attack.",
 			"source": [
 				"spt"
 			],
@@ -8815,7 +8815,7 @@
 				"meal",
 				"consumable"
 			],
-			"rules_text": "The beast whispers from within. You may Pounce. During that attack, your weapon gains Deadly and the katar keyword.",
+			"rules_text": "The beast whispers from within. You may [Pounce]. During that attack, your weapon gains [Deadly] and the katar keyword.",
 			"source": [
 				"m"
 			],
@@ -8843,7 +8843,7 @@
 				"consumable",
 				"soluble"
 			],
-			"rules_text": "You may Charge. During this Charge, you may rewind time. If you do, reset the showdown to the start of your act and end the round.",
+			"rules_text": "You may [Charge]. During this [Charge], you may rewind time. If you do, reset the showdown to the start of your act and end the round.",
 			"source": [
 				"m"
 			],
@@ -8867,7 +8867,7 @@
 				"consumable",
 				"noisy"
 			],
-			"rules_text": "Sound is converted to energy. You may use Instrument Force.",
+			"rules_text": "Sound is converted to energy. You may use [Instrument Force].",
 			"source": [
 				"m"
 			],
@@ -8890,7 +8890,7 @@
 				"meal",
 				"consumable"
 			],
-			"rules_text": "Stampedes your insides. You may Slam and Skewer. When your Slam moves the monster, it gains a flinch token.",
+			"rules_text": "Stampedes your insides. You may [Slam] and [Skewer]. When your [Slam] moves the monster, it gains a flinch token.",
 			"source": [
 				"m"
 			],
@@ -9349,7 +9349,7 @@
 				"symbol",
 				"other"
 			],
-			"rules_text": "On a Perfect hit, gain 1d10 insanity. -4 to all brain trauma rolls.",
+			"rules_text": "On a [Perfect hit], gain 1d10 insanity. -4 to all brain trauma rolls.",
 			"source": [
 				"rg",
 				"se"
@@ -9751,7 +9751,7 @@
 				"metal",
 				"fur"
 			],
-			"rules_text": "Swords in your gear grid without Deflect gain Deflect 1. Swords in your gear grid that already have Deflect increase the effect by 1.",
+			"rules_text": "Swords in your gear grid without [Deflect] gain [Deflect 1]. Swords in your gear grid that already have [Deflect] increase the effect by 1.",
 			"source": [
 				"pt"
 			],
@@ -9795,7 +9795,7 @@
 						"blue-puzzle",
 						"blue-square"
 					],
-					"effect": "Riposte"
+					"effect": "[Riposte]"
 				}
 			]
 		},
@@ -10010,7 +10010,7 @@
 				"metal",
 				"other"
 			],
-			"rules_text": "(a): One of your or an adjacent survivor's weapons gains Sharp and Deadly 2 until the end of the round. Limit once per round.",
+			"rules_text": "(a): One of your or an adjacent survivor's weapons gains [Sharp] and [Deadly 2] until the end of the round. Limit once per round.",
 			"weapon_stats": {
 				"speed": 1,
 				"accuracy": 9,
@@ -10382,7 +10382,7 @@
 				"katar",
 				"bone"
 			],
-			"rules_text": "If all of your attack rolls hit, gain Savage and Deadly until the end of your attack.",
+			"rules_text": "If all of your attack rolls hit, gain [Savage] and [Deadly] until the end of your attack.",
 			"source": [
 				"da"
 			],
@@ -10468,7 +10468,7 @@
 						"red-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "(a) : Edge ignites! Suffer 3 brain damage. Your next attack with this weapon gains devastating 1. Limit, once per round."
+					"effect": "(a): Edge ignites! Suffer 3 brain damage. Your next attack with this weapon gains devastating 1. Limit, once per round."
 				}
 			]
 		},
@@ -10521,7 +10521,7 @@
 				"item",
 				"jewelry"
 			],
-			"rules_text": "All nuclear gear cards in your gear grid gain Sharp.",
+			"rules_text": "All nuclear gear cards in your gear grid gain [Sharp].",
 			"source": [
 				"da"
 			]
@@ -10534,7 +10534,7 @@
 				"item",
 				"jewelry"
 			],
-			"rules_text": "All nuclear gear cards in your gear grid gain Deadly 2.",
+			"rules_text": "All nuclear gear cards in your gear grid gain [Deadly 2].",
 			"source": [
 				"da"
 			],
@@ -10733,7 +10733,7 @@
 					"affinities": [
 						"red-puzzle"
 					],
-					"effect": "(a) Consume: Gain +3 survival and +1 strength token. Limit, once per showdown."
+					"effect": "(a) [Consume]: Gain +3 survival and +1 strength token. Limit, once per showdown."
 				}
 			]
 		},
@@ -10852,7 +10852,7 @@
 						"green-puzzle",
 						"green-square"
 					],
-					"effect": "Ripple Pattern: When you are attacked, roll 1d10. On a 10+, ignore 1 hit."
+					"effect": "[Ripple Pattern]: When you are attacked, roll 1d10. On a 10+, ignore 1 hit."
 				}
 			]
 		},
@@ -10879,7 +10879,7 @@
 						"green-puzzle",
 						"blue-square"
 					],
-					"effect": "Add +1 to Ripple Pattern roll results."
+					"effect": "Add +1 to [Ripple Pattern] roll results."
 				}
 			]
 		},
@@ -10924,7 +10924,7 @@
 						"red-puzzle",
 						"green-square"
 					],
-					"effect": "Gains Devastating 1: Whenever you wound, inflict 1 additional wound."
+					"effect": "Gains [Devastating 1]: Whenever you wound, inflict 1 additional wound."
 				}
 			]
 		},
@@ -11000,7 +11000,7 @@
 						"green-puzzle",
 						"green-square"
 					],
-					"effect": "Ripple Pattern: When you are attacked, roll 1d10. On a 10+, ignore 1 hit."
+					"effect": "[Ripple Pattern]: When you are attacked, roll 1d10. On a 10+, ignore 1 hit."
 				}
 			]
 		},
@@ -11026,7 +11026,7 @@
 						"green-puzzle",
 						"blue-square"
 					],
-					"effect": "Add +2 to Ripple Pattern roll results."
+					"effect": "Add +2 to [Ripple Pattern] roll results."
 				}
 			]
 		},
@@ -11068,7 +11068,7 @@
 						"red-puzzle",
 						"green-square"
 					],
-					"effect": "Gains Devastating 1: Whenever you wound, inflict 1 additional wound."
+					"effect": "Gains [Devastating 1]: Whenever you wound, inflict 1 additional wound."
 				}
 			]
 		},
@@ -11296,7 +11296,7 @@
 				"two-handed",
 				"other"
 			],
-			"rules_text": "Before each attack, you may choose for Vespertine Bow to have slow, +4 accuracy, and Range: 9 for that attack.",
+			"rules_text": "Before each attack, you may choose for Vespertine Bow to have slow, +4 accuracy, and [Range: 9] for that attack.",
 			"source": [
 				"cr"
 			],
@@ -11414,7 +11414,7 @@
 						"green-puzzle",
 						"green-square"
 					],
-					"effect": "Gains Sharp. +1 Evasion."
+					"effect": "Gains [Sharp]. +1 Evasion."
 				}
 			]
 		},
@@ -11645,7 +11645,7 @@
 				"whip",
 				"finesse"
 			],
-			"rules_text": "When this causes a critical wound, place yourself in an unoccupied space adjacent to the monster.\n(a): This gains Reach 5 until the end of the round.",
+			"rules_text": "When this causes a critical wound, place yourself in an unoccupied space adjacent to the monster.\n(a): This gains [Reach 5] until the end of the round.",
 			"source": [
 				"fr"
 			],
@@ -11710,7 +11710,7 @@
 				"stinky",
 				"soluble"
 			],
-			"rules_text": "On a Perfect hit, discard a mood in play.",
+			"rules_text": "On a [Perfect hit], discard a mood in play.",
 			"source": [
 				"fr"
 			],
@@ -11974,7 +11974,7 @@
 						"blue-square",
 						"red-square"
 					],
-					"effect": "While insane, your heavy weapons gain Surpass 10."
+					"effect": "While insane, your heavy weapons gain [Surpass 10]."
 				}
 			]
 		},
@@ -12084,7 +12084,7 @@
 				"metal",
 				"heavy"
 			],
-			"rules_text": "When you spend (m)(a) simultaneously, this gains Sharp until the end of the round.",
+			"rules_text": "When you spend (m)(a) simultaneously, this gains [Sharp] until the end of the round.",
 			"source": [
 				"ts"
 			],
@@ -12133,7 +12133,7 @@
 						"green-puzzle",
 						"red-square"
 					],
-					"effect": "When you spend (m)(a) simultaneously, perform Deflect 1 for free."
+					"effect": "When you spend (m)(a) simultaneously, perform [Deflect 1] for free."
 				}
 			]
 		},
@@ -12246,7 +12246,7 @@
 						"blue-puzzle",
 						"blue-square"
 					],
-					"effect": "Saw"
+					"effect": "[Saw]"
 				}
 			]
 		},
@@ -12372,7 +12372,7 @@
 						"green-puzzle",
 						"red-square"
 					],
-					"effect": "Guard: At the end of your attack, if you are standing and have a shield in your gear grid, spend 1 survival to move 3 spaces directly away from the monster and Block 1 for free."
+					"effect": "Guard: At the end of your attack, if you are standing and have a shield in your gear grid, spend 1 survival to move 3 spaces directly away from the monster and [Block 1] for free."
 				}
 			]
 		},
@@ -12489,7 +12489,7 @@
 				"shield",
 				"gormskin"
 			],
-			"rules_text": "Once per round, If you wound with this weapon, Block 1 for free.",
+			"rules_text": "Once per round, If you wound with this weapon, [Block 1] for free.",
 			"source": [
 				"g"
 			],
@@ -12558,7 +12558,7 @@
 					"affinities": [
 						"red-square"
 					],
-					"effect": "Gains +1 speed and Savage."
+					"effect": "Gains +1 speed and [Savage]."
 				}
 			]
 		},
@@ -12616,7 +12616,7 @@
 						"green-square",
 						"red-square"
 					],
-					"effect": "On a Perfect hit, the edge sharpens. Gain +4 strength for the rest of the attack."
+					"effect": "On a [Perfect hit], the edge sharpens. Gain +4 strength for the rest of the attack."
 				}
 			]
 		},
@@ -12630,7 +12630,7 @@
 				"dagger",
 				"bone"
 			],
-			"rules_text": "On a Perfect hit, a wound attempt in your attack automatically succeeds.",
+			"rules_text": "On a [Perfect hit], a wound attempt in your attack automatically succeeds.",
 			"source": [
 				"g"
 			],
@@ -12686,7 +12686,7 @@
 				"sword",
 				"heavy"
 			],
-			"rules_text": "On a Perfect hit, gain +1 survival. If you are a Sword Master, you understand this weapon's potential. It gains +20 strength.",
+			"rules_text": "On a [Perfect hit], gain +1 survival. If you are a Sword Master, you understand this weapon's potential. It gains +20 strength.",
 			"source": [
 				"g"
 			],
@@ -12747,7 +12747,7 @@
 				"consumable",
 				"heavy"
 			],
-			"rules_text": "When you ignore a hit with Block, gain +1 strength token. When you are knocked down, lose all your +1 strength tokens.",
+			"rules_text": "When you ignore a hit with [Block], gain +1 strength token. When you are knocked down, lose all your +1 strength tokens.",
 			"source": [
 				"gr"
 			],
@@ -12763,7 +12763,7 @@
 				"item",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Once per showdown, gain +1 strength token for each [g] you have.",
+			"rules_text": "(a) [Consume]: Once per showdown, gain +1 strength token for each [g] you have.",
 			"source": [
 				"gr"
 			],
@@ -12833,7 +12833,7 @@
 			]
 		},
 		{
-			"id": "lk-3",
+			"id": "lk-srlk-3",
 			"name": "Lion Knight's Right Claw",
 			"expansion": "lk",
 			"keywords": [
@@ -12841,7 +12841,7 @@
 				"melee",
 				"katar"
 			],
-			"rules_text": "with Lion Knight's Left Claw",
+			"rules_text": "[Paired] with Lion Knight's Left Claw",
 			"source": [
 				"srlk"
 			],
@@ -12850,11 +12850,6 @@
 				"accuracy": 8,
 				"strength": 8
 			},
-			"special_rules": [
-				{
-					"name": "Paired"
-				}
-			],
 			"affinities": {
 				"right": "red",
 				"left": "blue"
@@ -12870,12 +12865,12 @@
 					"affinities": [
 						"red-puzzle"
 					],
-					"effect": "On a Perfect hit, +1 survival."
+					"effect": "On a [Perfect hit], +1 survival."
 				}
 			]
 		},
 		{
-			"id": "lk-4",
+			"id": "lk-srlk-4",
 			"name": "Lion Knight's Left Claw",
 			"expansion": "lk",
 			"keywords": [
@@ -12883,7 +12878,7 @@
 				"melee",
 				"katar"
 			],
-			"rules_text": "Paired with Lion Knight's Right Claw",
+			"rules_text": "[Paired] with Lion Knight's Right Claw",
 			"source": [
 				"srlk"
 			],
@@ -12892,11 +12887,6 @@
 				"accuracy": 5,
 				"strength": 4
 			},
-			"special_rules": [
-				{
-					"name": "Paired"
-				}
-			],
 			"affinities": {
 				"right": "blue",
 				"left": "red"
@@ -13054,7 +13044,7 @@
 				"two-handed",
 				"soluble"
 			],
-			"rules_text": "On a Perfect hit, place a token on this gear. If it is the third token, you gain 3 bleeding tokens, the monster is knocked down, and archive this.",
+			"rules_text": "On a [Perfect hit], place a token on this gear. If it is the third token, you gain 3 bleeding tokens, the monster is knocked down, and archive this.",
 			"source": [
 				"pt"
 			],
@@ -13275,7 +13265,7 @@
 				"metal",
 				"resin"
 			],
-			"rules_text": "Ghostly ease. After you transpose, your attacks gain +2 speed and ignore Cumbersome until the end of the round.",
+			"rules_text": "Ghostly ease. After you transpose, your attacks gain +2 speed and ignore [Cumbersome] until the end of the round.",
 			"source": [
 				"brc"
 			],
@@ -13388,7 +13378,7 @@
 				"two-handed",
 				"resin"
 			],
-			"rules_text": "Increase the range of this by your permanent strength, up to a maximum of Range: 10.",
+			"rules_text": "Increase the range of this by your permanent strength, up to a maximum of [Range: 10].",
 			"source": [
 				"brc"
 			],
@@ -13676,7 +13666,7 @@
 						"blue-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "When another survivor wounds the monster, this weapon gains Savage and Deadly 3 until the end of the round."
+					"effect": "When another survivor wounds the monster, this weapon gains [Savage] and [Deadly 3] until the end of the round."
 				}
 			]
 		},
@@ -13770,7 +13760,7 @@
 				"gloomy",
 				"fragile"
 			],
-			"rules_text": "(a) Consume: You are knocked down and cannot gain bleeding tokens until the end of the round. Use once per showdown.",
+			"rules_text": "(a) [Consume]: You are knocked down and cannot gain bleeding tokens until the end of the round. Use once per showdown.",
 			"source": [
 				"cr"
 			],
@@ -13917,7 +13907,7 @@
 				"gloomy",
 				"other"
 			],
-			"rules_text": "Your insanity is added to this weapon's strength. When Gloom Sheath is right of this in your gear grid, Gloom Katana gains Savage.",
+			"rules_text": "Your insanity is added to this weapon's strength. When Gloom Sheath is right of this in your gear grid, Gloom Katana gains [Savage].",
 			"source": [
 				"cr"
 			],
@@ -14173,7 +14163,7 @@
 				"ranged",
 				"thrown"
 			],
-			"rules_text": "At the end of your attack, gain +1 accuracy token for each Perfect hit. When knocked down, remove all your +1 accuracy tokens.",
+			"rules_text": "At the end of your attack, gain +1 accuracy token for each [Perfect hit]. When knocked down, remove all your +1 accuracy tokens.",
 			"source": [
 				"sm"
 			],
@@ -14236,7 +14226,7 @@
 						"blue-puzzle",
 						"green-puzzle"
 					],
-					"effect": "On a Perfect hit, you may arc in play instead of drawing a"
+					"effect": "On a [Perfect hit], you may arc in play instead of drawing a"
 				}
 			]
 		},
@@ -14506,7 +14496,7 @@
 				"set",
 				"scale"
 			],
-			"rules_text": "When you Shadow Walk and attack a monster from its blind spot, your weapon gains +1 accuracy and Sharp for that attack.",
+			"rules_text": "When you [Shadow Walk] and attack a monster from its blind spot, your weapon gains +1 accuracy and [Sharp] for that attack.",
 			"source": [
 				"sky"
 			],
@@ -14536,7 +14526,7 @@
 				"set",
 				"scale"
 			],
-			"rules_text": "When you spend 1, you Shadow Walk and may move through spaces survivors occupy without causing collision.",
+			"rules_text": "When you spend 1, you [Shadow Walk] and may move through spaces survivors occupy without causing collision.",
 			"source": [
 				"sky"
 			],
@@ -14871,7 +14861,7 @@
 				"two-handed",
 				"bone"
 			],
-			"rules_text": "On the first Perfect hit each attack, this gains devastating 1 until the end of the attack.",
+			"rules_text": "On the first [Perfect hit] each attack, this gains devastating 1 until the end of the attack.",
 			"source": [
 				"sky"
 			],
@@ -15006,7 +14996,7 @@
 				"silk",
 				"flammable"
 			],
-			"rules_text": "Ignore Cumbersome.",
+			"rules_text": "Ignore [Cumbersome].",
 			"source": [
 				"sky"
 			],
@@ -15071,7 +15061,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "On a Perfect hit, do not draw a hit location. Monster suffers 1 wound."
+					"effect": "On a [Perfect hit], do not draw a hit location. Monster suffers 1 wound."
 				}
 			]
 		},
@@ -15210,7 +15200,7 @@
 				"finesse",
 				"metal"
 			],
-			"rules_text": "Sharp while you have any deflect tokens.",
+			"rules_text": "[Sharp] while you have any deflect tokens.",
 			"source": [
 				"spt"
 			],
@@ -15287,7 +15277,7 @@
 				"finesse",
 				"metal"
 			],
-			"rules_text": "When you use Axe Specialization, your second attempt to wound the selected hit location gains Sharp.",
+			"rules_text": "When you use Axe Specialization, your second attempt to wound the selected hit location gains [Sharp].",
 			"source": [
 				"spt"
 			],
@@ -15389,7 +15379,7 @@
 						"blue-square",
 						"blue-square"
 					],
-					"effect": "Before making an attack, you may spend 2 survival to increase the Perfect hit range of that attack by 1. Limit once per round."
+					"effect": "Before making an attack, you may spend 2 survival to increase the [Perfect hit] range of that attack by 1. Limit once per round."
 				}
 			]
 		},
@@ -15435,7 +15425,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "On a Perfect hit with this, gain (m) at the start of your next act. Limit once per round."
+					"effect": "On a [Perfect hit] with this, gain (m) at the start of your next act. Limit once per round."
 				}
 			]
 		},
@@ -15450,7 +15440,7 @@
 				"heavy",
 				"metal"
 			],
-			"rules_text": "Add 2 to all hit locations.\nOn a Perfect hit with any weapon in your gear grid, Deflect 1 for free. Limit once per round.",
+			"rules_text": "Add 2 to all hit locations.\nOn a [Perfect hit] with any weapon in your gear grid, [Deflect 1] for free. Limit once per round.",
 			"source": [
 				"wi"
 			],
@@ -15500,7 +15490,7 @@
 						"red-square",
 						"blue-square"
 					],
-					"effect": "On a Perfect hit with this, your first wound attempt this attack gains Devastating 2."
+					"effect": "On a [Perfect hit] with this, your first wound attempt this attack gains [Devastating 2]."
 				}
 			]
 		},
@@ -15543,7 +15533,7 @@
 						"red-square",
 						"blue-square"
 					],
-					"effect": "On a Perfect hit with this, the monster gains -2 accuracy tokens until the end of its turn. Limit once per round."
+					"effect": "On a [Perfect hit] with this, the monster gains -2 accuracy tokens until the end of its turn. Limit once per round."
 				}
 			]
 		},
@@ -15558,7 +15548,7 @@
 				"finesse",
 				"metal"
 			],
-			"rules_text": "Paired attacks with this weapon gain Perfection 1.",
+			"rules_text": "[Paired] attacks with this weapon gain [Perfection 1].",
 			"source": [
 				"wi"
 			],
@@ -15643,7 +15633,7 @@
 				"item",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Become doomed until end of round. Gain 2 deflect tokens for each hit location you have with no armor points. Limit once per showdown.",
+			"rules_text": "(a) [Consume]: Become doomed until end of round. Gain 2 deflect tokens for each hit location you have with no armor points. Limit once per showdown.",
 			"source": [
 				"spt"
 			],
@@ -15668,7 +15658,7 @@
 				"lantern",
 				"other"
 			],
-			"rules_text": "When you wound with this, place a doom token on another survivor's gear with Doombound. Limit once per attack.",
+			"rules_text": "When you wound with this, place a doom token on another survivor's gear with [Doombound]. Limit once per attack.",
 			"source": [
 				"spt"
 			],
@@ -15704,7 +15694,7 @@
 				"cloth",
 				"finesse"
 			],
-			"rules_text": "The first time you perform a Ballad each showdown, roll a d10 for each card archived. For each 5+, gain +1 survival. If you gain 5 or more survival this way, the monster is knocked down.",
+			"rules_text": "The first time you perform a [Ballad] each showdown, roll a d10 for each card archived. For each 5+, gain +1 survival. If you gain 5 or more survival this way, the monster is knocked down.",
 			"source": [
 				"pt"
 			],
@@ -15747,7 +15737,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "When you Sideswipe, gain +1 accuracy and +5 strength for your next attack this turn."
+					"effect": "When you [Sideswipe], gain +1 accuracy and +5 strength for your next attack this turn."
 				}
 			]
 		},
@@ -15853,7 +15843,7 @@
 				"item",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Become doomed until end of round. Gain survival equal to your courage. Limit once per showdown.",
+			"rules_text": "(a) [Consume]: Become doomed until end of round. Gain survival equal to your courage. Limit once per showdown.",
 			"source": [
 				"spt"
 			],
@@ -15887,7 +15877,7 @@
 						"green-square",
 						"green-square"
 					],
-					"effect": "(a) Consume: Become doomed until end of round. Add 1 to all hit locations."
+					"effect": "(a) [Consume]: Become doomed until end of round. Add 1 to all hit locations."
 				}
 			]
 		},
@@ -15966,7 +15956,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "If you have no non-red affinities, this loses Cumbersome and gains Sharp."
+					"effect": "If you have no non-red affinities, this loses [Cumbersome] and gains [Sharp]."
 				}
 			]
 		},
@@ -16113,7 +16103,7 @@
 				"metal",
 				"other"
 			],
-			"rules_text": "While you have 8 or more pieces of gear in your gear grid that share the same keyword, this gains Deadly 3.",
+			"rules_text": "While you have 8 or more pieces of gear in your gear grid that share the same keyword, this gains [Deadly 3].",
 			"source": [
 				"rg",
 				"se"
@@ -16156,7 +16146,7 @@
 				"item",
 				"consumable"
 			],
-			"rules_text": "(a) Consume: Suffer frenzy and become doomed until end of round. Convert all your attribute tokens to +1 strength tokens. Limit, once per showdown.",
+			"rules_text": "(a) [Consume]: Suffer frenzy and become doomed until end of round. Convert all your attribute tokens to +1 strength tokens. Limit, once per showdown.",
 			"source": [
 				"spt"
 			],
@@ -16310,7 +16300,7 @@
 				"bone",
 				"metal"
 			],
-			"rules_text": "When you wound, Block 2 with Fetorsaurus for free.",
+			"rules_text": "When you wound, [Block 2] with Fetorsaurus for free.",
 			"source": [
 				"cr"
 			],
@@ -16475,7 +16465,7 @@
 				"melee",
 				"club"
 			],
-			"rules_text": "Gains Sharp when attacking 🎃 monsters.\nIf you are not wearing any head armor, you feel a spirit of rebellion! You may ignore the first <R> during your first attack each round.",
+			"rules_text": "Gains [Sharp] when attacking 🎃 monsters.\nIf you are not wearing any head armor, you feel a spirit of rebellion! You may ignore the first <R> during your first attack each round.",
 			"source": [
 				"spt"
 			],
@@ -16568,7 +16558,7 @@
 				"metal",
 				"other"
 			],
-			"rules_text": "Gains Sharp when attacking 🎃 monsters.",
+			"rules_text": "Gains [Sharp] when attacking 🎃 monsters.",
 			"source": [
 				"spt"
 			],
@@ -16594,7 +16584,7 @@
 						"red-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "Gains Deflect 1."
+					"effect": "Gains [Deflect 1]."
 				}
 			]
 		},
@@ -16729,7 +16719,7 @@
 				"finesse",
 				"metal"
 			],
-			"rules_text": "On a Perfect hit, set the result of the extra strength roll from Sharp to 10 for the first wound attempt of this attack.",
+			"rules_text": "On a [Perfect hit], set the result of the extra strength roll from [Sharp] to 10 for the first wound attempt of this attack.",
 			"weapon_stats": {
 				"speed": 2,
 				"accuracy": 6,
@@ -16767,7 +16757,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "While you have any +1 strength tokens, swords in your gear grid gain Provoke."
+					"effect": "While you have any +1 strength tokens, swords in your gear grid gain [Provoke]."
 				}
 			]
 		},
@@ -16810,7 +16800,7 @@
 				"finesse",
 				"metal"
 			],
-			"rules_text": "On a Perfect hit, your +1 strength tokens are also treated as +1 luck tokens for this attack.",
+			"rules_text": "On a [Perfect hit], your +1 strength tokens are also treated as +1 luck tokens for this attack.",
 			"source": [
 				"pt"
 			],
@@ -16868,7 +16858,7 @@
 				"mask",
 				"movement"
 			],
-			"rules_text": "+2 movement\nIf this gear points to a weapon with 4 or less strength, that weapon gains Range 4 and the thrown keyword.",
+			"rules_text": "+2 movement\nIf this gear points to a weapon with 4 or less strength, that weapon gains [Range 4] and the thrown keyword.",
 			"source": [
 				"pt"
 			],
@@ -16910,7 +16900,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "When you Pounce and attack from the blind spot, add +4 strength for the attack."
+					"effect": "When you [Pounce] and attack from the blind spot, add +4 strength for the attack."
 				}
 			]
 		},
@@ -17080,7 +17070,7 @@
 				"axe",
 				"bone"
 			],
-			"rules_text": "Savage, Paired with Dextral Crabaxe.",
+			"rules_text": "[Savage], [Paired] with Dextral Crabaxe.",
 			"source": [
 				"spt"
 			],
@@ -17117,7 +17107,7 @@
 				"axe",
 				"bone"
 			],
-			"rules_text": "Reach 2, Paired with Sinistral Crabaxe",
+			"rules_text": "[Reach 2], [Paired] with Sinistral Crabaxe",
 			"source": [
 				"spt"
 			],
@@ -17504,7 +17494,7 @@
 				"two-handed",
 				"nuclear"
 			],
-			"rules_text": "If you are Irradiated, this has Devastating 1.",
+			"rules_text": "If you are Irradiated, this has [Devastating 1].",
 			"source": [
 				"schz"
 			],
@@ -17549,7 +17539,7 @@
 				"jewelry",
 				"lantern"
 			],
-			"rules_text": "All nuclear gear cards in your gear grid gain Deflect 2.",
+			"rules_text": "All nuclear gear cards in your gear grid gain [Deflect 2].",
 			"source": [
 				"schz"
 			],
@@ -17780,7 +17770,7 @@
 						"red-square",
 						"red-square"
 					],
-					"effect": "On a Perfect hit, the edge sharpens. Gain +4 strength for this attack."
+					"effect": "On a [Perfect hit], the edge sharpens. Gain +4 strength for this attack."
 				}
 			]
 		},
@@ -18078,7 +18068,7 @@
 				"order",
 				"other"
 			],
-			"rules_text": "When you wound with this, place a prep token on a weapon in your gear grid with Load.",
+			"rules_text": "When you wound with this, place a prep token on a weapon in your gear grid with [Load].",
 			"source": [
 				"w",
 				"rg"
@@ -18142,7 +18132,7 @@
 						"red-square",
 						"blue-square"
 					],
-					"effect": "(a): Suffer 2d10 brain damage. Your next attack with this weapon gains Deadly 7. Limit once per showdown."
+					"effect": "(a): Suffer 2d10 brain damage. Your next attack with this weapon gains [Deadly 7]. Limit once per showdown."
 				}
 			]
 		},
@@ -18229,7 +18219,7 @@
 				"bone",
 				"other"
 			],
-			"rules_text": "At the end of your attack with a melee weapon, if you are standing, make another attack with the same weapon. It gains Slow for this attack. Limit once per round.",
+			"rules_text": "At the end of your attack with a melee weapon, if you are standing, make another attack with the same weapon. It gains [Slow] for this attack. Limit once per round.",
 			"source": [
 				"w",
 				"rg"
@@ -18261,7 +18251,7 @@
 				"metal",
 				"holy"
 			],
-			"rules_text": "While there are 3+ other Devout survivors on the showdown board, this weapon has Deadly 3.",
+			"rules_text": "While there are 3+ other Devout survivors on the showdown board, this weapon has [Deadly 3].",
 			"source": [
 				"w",
 				"rg"
@@ -18381,7 +18371,7 @@
 						"green-square",
 						"red-puzzle"
 					],
-					"effect": "If the monster has a persistent injury in play, this gains Devastating 1."
+					"effect": "If the monster has a persistent injury in play, this gains [Devastating 1]."
 				}
 			]
 		},
@@ -18425,7 +18415,7 @@
 				"melee",
 				"club"
 			],
-			"rules_text": "If your personal survival limit is 1, this weapon gains Devastating 1 and strength equal to the current lantern year.",
+			"rules_text": "If your personal survival limit is 1, this weapon gains [Devastating 1] and strength equal to the current lantern year.",
 			"source": [
 				"pt"
 			],
@@ -18454,7 +18444,7 @@
 				"metal",
 				"heavy"
 			],
-			"rules_text": "Sentient gear that this points to can be activated without being insane. On Arrival, gain +1 accuracy token for each Sentient gear in your gear grid.",
+			"rules_text": "[Sentient] gear that this points to can be activated without being insane. On Arrival, gain +1 accuracy token for each [Sentient] gear in your gear grid.",
 			"source": [
 				"pt"
 			],
@@ -18472,7 +18462,7 @@
 				"shield",
 				"metal"
 			],
-			"rules_text": "When you Deflect with this gear, erase any number of filled courage boxes to increase that deflect by 1 for each box erased.",
+			"rules_text": "When you [Deflect] with this gear, erase any number of filled courage boxes to increase that deflect by 1 for each box erased.",
 			"source": [
 				"pt"
 			],
@@ -18592,7 +18582,7 @@
 				"bone",
 				"metal"
 			],
-			"rules_text": "This has Devastating 1 while you are frenzied.",
+			"rules_text": "This has [Devastating 1] while you are frenzied.",
 			"source": [
 				"spt"
 			],
@@ -18673,7 +18663,7 @@
 						"red-puzzle",
 						"green-square"
 					],
-					"effect": "When you Perfect hit with this, transfer a luck, speed, or accuracy token from the monster to yourself. Limit once per round."
+					"effect": "When you [Perfect hit] with this, transfer a luck, speed, or accuracy token from the monster to yourself. Limit once per round."
 				}
 			]
 		},
@@ -18832,7 +18822,7 @@
 						"red-puzzle",
 						"red-puzzle"
 					],
-					"effect": "(m): Cleave. This weapon gains +4 strength, Slow, and the two-handed keyword until the end of the round. Limit once per round."
+					"effect": "(m): [Cleave]. This weapon gains +4 strength, [Slow], and the two-handed keyword until the end of the round. Limit once per round."
 				}
 			]
 		},
@@ -19259,7 +19249,7 @@
 						"red-puzzle",
 						"blue-square"
 					],
-					"effect": "When you Pounce with this, cancel reactions on one of your choice."
+					"effect": "When you [Pounce] with this, cancel reactions on one of your choice."
 				}
 			]
 		},
@@ -19387,7 +19377,7 @@
 						"red-square",
 						"green-square"
 					],
-					"effect": "Harvest poison. When you kill a Spiderling with this weapon, your next attack with this gains Hamper - Accuracy."
+					"effect": "Harvest poison. When you kill a Spiderling with this weapon, your next attack with this gains [Hamper - Accuracy]."
 				}
 			]
 		},
@@ -19572,7 +19562,7 @@
 						"blue-puzzle",
 						"blue-puzzle"
 					],
-					"effect": "This weapon has Range +2 for each power core gear in your gear grid. If this weapon's Range is 8+, it also has Devastating 1."
+					"effect": "This weapon has [Range] +2 for each power core gear in your gear grid. If this weapon's [Range] is 8+, it also has [Devastating 1]."
 				}
 			]
 		},

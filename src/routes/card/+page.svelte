@@ -4,7 +4,7 @@
 	import { resolve } from '$app/paths';
 	import AffinityBoxes from '$lib/components/AffinityBoxes.svelte';
 	import GearCard from '$lib/components/GearCard.svelte';
-	import RulesText from '$lib/components/RulesText.svelte';
+	import CardText from '$lib/components/CardText.svelte';
 	import { feedbackUrl } from '$lib/feedback';
 	import { findTerm } from '$lib/glossary';
 	import { formatSpecialRule } from '$lib/specialRules';
@@ -82,13 +82,13 @@
 
 			{#if card.rules_text}
 				<h2 class="h5 border-bottom pb-1">Rules text</h2>
-				<p><RulesText text={card.rules_text} /></p>
+				<p><CardText text={card.rules_text} glossary={data.glossary} /></p>
 			{/if}
 
 			{#if card.affinity_boxes}
 				<h2 class="h5 border-bottom pb-1">Affinity boxes</h2>
 				<div class="detail-affinity-boxes mb-3">
-					<AffinityBoxes affinity_boxes={card.affinity_boxes} />
+					<AffinityBoxes affinity_boxes={card.affinity_boxes} glossary={data.glossary} />
 				</div>
 			{/if}
 
@@ -98,7 +98,13 @@
 					{#each card.special_rules as rule (rule.name)}
 						{@const term = findTerm(data.glossary, rule.name)}
 						<dt>{formatSpecialRule(rule)}</dt>
-						<dd>{term?.text ?? 'No definition available.'}</dd>
+						<dd>
+							{#if term}
+								<CardText text={term.text} />
+							{:else}
+								No definition available.
+							{/if}
+						</dd>
 					{/each}
 				</dl>
 				<p class="small text-body-secondary">

@@ -1,6 +1,8 @@
 <script lang="ts">
-	import type { AffinityBox } from '$lib/types';
-	const { affinity_boxes }: { affinity_boxes: AffinityBox[] } = $props();
+	import type { AffinityBox, Glossary } from '$lib/types';
+	import CardText from './CardText.svelte';
+	const { affinity_boxes, glossary }: { affinity_boxes: AffinityBox[]; glossary: Glossary } =
+		$props();
 </script>
 
 {#each affinity_boxes as box (box)}
@@ -11,7 +13,7 @@
 				<span class="symbol {symbol}"></span>
 			{/each}
 		</div>
-		<span class="rounded-end affinity-effect">{box.effect}</span>
+		<span class="rounded-end affinity-effect"><CardText text={box.effect} {glossary} /></span>
 	</div>
 {/each}
 

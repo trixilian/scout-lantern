@@ -16,7 +16,8 @@ const glossary: Glossary = {
 		barbed: term('Barbed X'),
 		'razor sharp': term('Razor Sharp'),
 		'ammo - bow': term('Ammo - Bow'),
-		'perfect hit': term('Perfect Hit')
+		'perfect hit': term('Perfect Hit'),
+		hamper: term('Hamper - ATTRIBUTE')
 	}
 };
 
@@ -29,6 +30,11 @@ describe('findTerm', () => {
 	it('ignores upper and lower case', () => {
 		expect(findTerm(glossary, 'frail')?.title).toBe('Frail');
 		expect(findTerm(glossary, 'Perfect hit')?.title).toBe('Perfect Hit');
+	});
+
+	it('ignores the variant of a variant rule, but keeps " - " names', () => {
+		expect(findTerm(glossary, 'Hamper - Accuracy')?.title).toBe('Hamper - ATTRIBUTE');
+		expect(findTerm(glossary, 'Ammo - Bow')?.title).toBe('Ammo - Bow');
 	});
 
 	it('finds names with several words', () => {

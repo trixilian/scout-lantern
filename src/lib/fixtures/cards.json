@@ -1,5 +1,5 @@
 {
-	"version": 12,
+	"version": 13,
 	"generated": "2026-11-11T00:00:00+00:00",
 	"expansions": {
 		"core": { "name": "Core Game", "category": "core-game" },

@@ -35,7 +35,7 @@ export function createSearch(cards: Card[], sources: Record<string, Source>): Se
 		searchOptions: {
 			boost: { name: 3, keywords: 2 },
 			prefix: true,
-			fuzzy: 0.2,
+			fuzzy: 0.3,
 			combineWith: 'AND'
 		}
 	});

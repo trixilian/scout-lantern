@@ -1,6 +1,6 @@
 /**
  * Shape of static/data/cards.json.
- * Format `version` 12 (see DATA_VERSION below).
+ * Format `version` 13 (see DATA_VERSION below).
  *
  * Fields that don't apply to a card are left out of the JSON (never null), so they are
  * optional (`?`) here and read as `undefined`.
@@ -175,7 +175,7 @@ export interface Glossary {
 }
 
 /** Card data format version this frontend is written against. */
-export const DATA_VERSION = 12;
+export const DATA_VERSION = 13;
 
 export interface CardData {
 	/** Format version. Bumped on breaking shape changes. */

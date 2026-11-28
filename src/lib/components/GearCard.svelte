@@ -4,10 +4,9 @@
 	import AffinityShape from './AffinityShape.svelte';
 	import ArmorValue from './ArmorValue.svelte';
 	import WeaponStats from './WeaponStats.svelte';
-	import RulesText from './RulesText.svelte';
+	import CardText from './CardText.svelte';
+	import Term from './Term.svelte';
 	import { formatSpecialRule } from '$lib/specialRules';
-	import { findTerm } from '$lib/glossary';
-	import { tooltip } from '$lib/tooltip';
 	import type { Source } from '$lib/types';
 	import { formatSeedPatternNumber, patternType } from '$lib/sources';
 
@@ -84,16 +83,7 @@
 	</div>
 	<p class="gear-card-specialrules d-flex flex-wrap justify-content-center mt-auto mx-2">
 		{#each card.special_rules ?? [] as rule (rule.name)}
-			{@const term = findTerm(glossary, rule.name)}
-			<span>
-				{#if term}
-					<button type="button" class="term" {@attach tooltip(term.text)}>
-						{formatSpecialRule(rule)}
-					</button>
-				{:else}
-					{formatSpecialRule(rule)}
-				{/if}
-			</span>
+			<span><Term text={formatSpecialRule(rule)} {glossary} /></span>
 		{/each}
 	</p>
 	<div class="gear-card-rulestext mx-2 text-center">
@@ -102,11 +92,11 @@
 		{/each}
 		<p class="mb-0">
 			{#if card.rules_text}
-				<RulesText text={card.rules_text} />
+				<CardText text={card.rules_text} {glossary} />
 			{/if}
 		</p>
 		{#if card.affinity_boxes}
-			<AffinityBoxes affinity_boxes={card.affinity_boxes}></AffinityBoxes>
+			<AffinityBoxes affinity_boxes={card.affinity_boxes} {glossary} />
 		{/if}
 	</div>
 </div>
@@ -168,21 +158,6 @@
 	}
 	.gear-card-specialrules span:not(:last-child)::after {
 		content: ',';
-	}
-
-	/* A button, so the definition opens on hover, Tab and tap, but it looks like the text around it.
-	   Positioned above the stretched card link (z-index 1), so a click opens the definition. */
-	.term {
-		position: relative;
-		z-index: 2;
-		padding: 0;
-		border: 0;
-		background: none;
-		font: inherit;
-		color: inherit;
-		cursor: help;
-		text-decoration: underline dotted;
-		text-underline-offset: 0.15em;
 	}
 
 	.gear-card-rulestext {

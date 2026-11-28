@@ -35,7 +35,8 @@ describe('search', () => {
 
 	it('matches the source by its name, not its id', () => {
 		expect(names('skinnery')).toEqual(['Rawhide Headband']);
-		expect(names('weapon crafter')).toEqual(['Scrap Dagger']);
+		// with fuzzy 0.3 "crafter" also finds "after" (2 edits), but the exact match comes first
+		expect(names('weapon crafter')[0]).toBe('Scrap Dagger');
 		expect(names('wc')).toEqual([]);
 	});
 
@@ -90,12 +91,16 @@ describe('search', () => {
 
 describe('search typo tolerance', () => {
 	it('also allows a typo in short words', () => {
-		// fuzzy 0.2 allows round(0.2 * length) edits: 1 for a 3-letter word, so "one" finds "bone".
+		// fuzzy 0.3 allows round(0.3 * length) edits: 1 for a 3-letter word, so "one" finds "bone".
 		expect(names('one')).toContain('Bone Axe');
 	});
 
 	it('tolerates a typo in longer words', () => {
 		expect(names('halbard')).toContain('Lantern Halberd');
+	});
+
+	it('finds swapped letters in a 7 letter word (2 edits)', () => {
+		expect(names('rawihde')).toContain('Rawhide Headband');
 	});
 });
 

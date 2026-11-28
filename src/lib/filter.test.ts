@@ -139,7 +139,7 @@ describe('matchesClause', () => {
 			expect(matching(num('spd', '<', 10), [oddWeapon])).toEqual([]);
 		});
 
-		it('never matches a letter stat, but still reads the number stats of the card', () => {
+		it('never matches a letter stat but still reads the number stats of the card', () => {
 			expect(matching(num('spd', '<', 10), [letterWeapon])).toEqual([]);
 			expect(matching(not(num('str', '=', 2)), [letterWeapon])).toEqual([]);
 			expect(matching(num('acc', '=', 4), [letterWeapon])).toEqual(['letter']);
