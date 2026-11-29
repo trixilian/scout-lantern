@@ -55,6 +55,12 @@ describe('buildQuery', () => {
 		expect(buildQuery(form({ sources: ['bm', 'rg'] }))).toBe('src:bm,rg');
 	});
 
+	it('leaves out src: when every source the form offers is checked', () => {
+		const all = ['bm', 'rg'];
+		expect(buildQuery(form({ sources: ['rg', 'bm'] }), [], all)).toBe('');
+		expect(buildQuery(form({ sources: ['bm'] }), [], all)).toBe('src:bm');
+	});
+
 	it('lists the arrow edges in one arrow: filter', () => {
 		expect(buildQuery(form({ arrows: ['left', 'down'] }))).toBe('arrow:left,down');
 		expect(parseQuery('arrow:left,down').warnings).toEqual([]);

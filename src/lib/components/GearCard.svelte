@@ -265,14 +265,21 @@
 		color: #8a8a8a;
 	}
 	.data-pattern[data-pattern='seed-pattern'] {
-		color: #b8902f;
+		color: #8a6514;
 	}
 	.data-pattern {
 		font-size: calc(0.6rem * var(--gear-card-scale));
 		line-height: 1;
 	}
+	/* No outline or badge: at this size an outline runs the digits together and a badge
+	   stands out too much. The darker gold of the seed pattern hammer is readable enough. */
 	.pattern-number {
-		font-size: calc(0.4rem * var(--gear-card-scale));
+		margin-top: 0.15em;
+		font-family: var(--font-number);
+		font-stretch: 112%;
+		letter-spacing: 0.04em;
+		font-size: calc(0.5rem * var(--gear-card-scale));
 		font-weight: 600;
+		line-height: 1.1;
 	}
 </style>

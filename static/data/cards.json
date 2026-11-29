@@ -1,6 +1,6 @@
 {
 	"version": 13,
-	"generated": "2026-11-28T14:22:56+00:00",
+	"generated": "2026-11-29T14:22:08+00:00",
 	"expansions": {
 		"core": {
 			"name": "Core Game",
@@ -8,10 +8,6 @@
 		},
 		"gce": {
 			"name": "Gambler's Chest Expansion",
-			"category": "large-expansion"
-		},
-		"lg": {
-			"name": "Lion God Expansion",
 			"category": "large-expansion"
 		},
 		"bk": {
@@ -36,6 +32,10 @@
 		},
 		"gorm": {
 			"name": "Gorm Expansion",
+			"category": "monster-expansion"
+		},
+		"lg": {
+			"name": "Lion God Expansion",
 			"category": "monster-expansion"
 		},
 		"lk": {
@@ -146,8 +146,16 @@
 			"name": "Halloween Special Pinup Twilight Knight",
 			"category": "gameplay-expansion"
 		},
+		"hwfk": {
+			"name": "Halloween Survivor - Flower Knight Costume",
+			"category": "gameplay-expansion"
+		},
 		"hwkc": {
 			"name": "Halloween Survivors - King's Costume",
+			"category": "gameplay-expansion"
+		},
+		"hws2": {
+			"name": "Halloween Survivors - Series II",
 			"category": "gameplay-expansion"
 		},
 		"hwws": {
@@ -160,6 +168,10 @@
 		},
 		"laya": {
 			"name": "Lunar Aya",
+			"category": "gameplay-expansion"
+		},
+		"ltk": {
+			"name": "Lunar Twilight Knight",
 			"category": "gameplay-expansion"
 		},
 		"oaya": {
@@ -198,6 +210,10 @@
 			"name": "Survivors of Death III",
 			"category": "gameplay-expansion"
 		},
+		"swas": {
+			"name": "Swashbuckler",
+			"category": "gameplay-expansion"
+		},
 		"vptk": {
 			"name": "Valentine's Day Pinup Twilight Knight",
 			"category": "gameplay-expansion"
@@ -230,6 +246,10 @@
 			"name": "Vignette of Death: White Gigalion",
 			"category": "vignette-expansion"
 		},
+		"waae": {
+			"name": "Wanderer - Aeneas",
+			"category": "wanderer-expansion"
+		},
 		"wacc": {
 			"name": "Wanderer - Candy & Cola",
 			"category": "wanderer-expansion"
@@ -257,6 +277,14 @@
 		"pifp": {
 			"name": "Pillar - Forge Priest",
 			"category": "pillar-expansion"
+		},
+		"pifa": {
+			"name": "Pillar Survivor - Fade",
+			"category": "pillar-expansion"
+		},
+		"spsa": {
+			"name": "Seed Pattern Survivor - Astri the Promised",
+			"category": "seed-pattern-survivor"
 		},
 		"spsi": {
 			"name": "Seed Pattern Survivor - Ingama",
@@ -344,6 +372,10 @@
 		},
 		"itnr": {
 			"name": "Indomitable Survivor - Tachyon Nodachi Rubi",
+			"category": "indomitable-survivor"
+		},
+		"ittl": {
+			"name": "Indomitable Survivor - Thumping Timpani Ledla",
 			"category": "indomitable-survivor"
 		},
 		"itb": {
@@ -9139,295 +9171,6 @@
 			}
 		},
 		{
-			"id": "lg-1",
-			"name": "Necromancer's Eye",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"set",
-				"jewelry",
-				"other"
-			],
-			"rules_text": "Ignore the effects of blind.",
-			"source": [
-				"rg",
-				"srlg"
-			],
-			"armor_value": 2,
-			"hit_location": [
-				"head"
-			],
-			"special_rules": [
-				{
-					"name": "Accessory"
-				},
-				{
-					"name": "Unique"
-				}
-			],
-			"affinities": {
-				"down": "blue"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"blue-puzzle"
-					],
-					"effect": "(a): Reveal the next 4 monster hit locations. Put them back in any order."
-				}
-			]
-		},
-		{
-			"id": "lg-2",
-			"name": "Golden Plate",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"metal",
-				"heavy"
-			],
-			"rules_text": "-1 evasion.",
-			"source": [
-				"rg",
-				"srlg"
-			],
-			"special_rules": [
-				{
-					"name": "Unique"
-				}
-			],
-			"affinities": {
-				"up": "red",
-				"right": "red",
-				"down": "red",
-				"left": "red"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"red-square",
-						"red-square",
-						"red-square",
-						"red-square"
-					],
-					"effect": "When you depart, gain + 2 to all locations wearing fur armor."
-				}
-			]
-		},
-		{
-			"id": "lg-3",
-			"name": "Lion God Statue",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"stone",
-				"heavy"
-			],
-			"rules_text": "-1 evasion.",
-			"source": [
-				"rg",
-				"srlg"
-			],
-			"special_rules": [
-				{
-					"name": "Unique"
-				}
-			],
-			"affinities": {
-				"up": "blue",
-				"left": "red"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"red-puzzle"
-					],
-					"effect": "Gain +1 strength for each you have."
-				}
-			]
-		},
-		{
-			"id": "lg-4",
-			"name": "Ancient Lion Claws",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"fur",
-				"heavy"
-			],
-			"rules_text": "-1 evasion. +2 strength while attacking with daggers or katars. You may move up to 2 additional spaces when you pounce.",
-			"source": [
-				"rg",
-				"se"
-			],
-			"armor_value": 2,
-			"hit_location": [
-				"arms"
-			],
-			"special_rules": [
-				{
-					"name": "Accessory"
-				},
-				{
-					"name": "Unique"
-				}
-			],
-			"affinities": {
-				"up": "red",
-				"right": "red"
-			}
-		},
-		{
-			"id": "lg-5",
-			"name": "Lantern Mehndi",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"soluble",
-				"symbol",
-				"other"
-			],
-			"source": [
-				"rg",
-				"se"
-			],
-			"affinities": {
-				"down": "blue"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"red-square",
-						"red-square",
-						"blue-puzzle"
-					],
-					"effect": "You may start the showdown in any unoccupied board space."
-				}
-			],
-			"center_affinity": [
-				"red"
-			]
-		},
-		{
-			"id": "lg-6",
-			"name": "Glyph of Solitude",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"soluble",
-				"symbol"
-			],
-			"source": [
-				"rg",
-				"se"
-			],
-			"affinities": {
-				"right": "green",
-				"down": "green"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"red-square",
-						"red-square",
-						"green-puzzle"
-					],
-					"effect": "+2 accuracy. You are deaf. You cannot encourage."
-				}
-			],
-			"center_affinity": [
-				"red"
-			]
-		},
-		{
-			"id": "lg-7",
-			"name": "Butcher's Blood",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"soluble",
-				"symbol",
-				"other"
-			],
-			"source": [
-				"rg",
-				"se"
-			],
-			"affinities": {
-				"up": "red",
-				"left": "red"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"blue-square",
-						"blue-square",
-						"red-puzzle"
-					],
-					"effect": "For every 10 insanity you have, gain +1 speed and +1 strength."
-				}
-			],
-			"center_affinity": [
-				"blue"
-			]
-		},
-		{
-			"id": "lg-8",
-			"name": "Death Mehndi",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"soluble",
-				"symbol",
-				"other"
-			],
-			"rules_text": "On a [Perfect hit], gain 1d10 insanity. -4 to all brain trauma rolls.",
-			"source": [
-				"rg",
-				"se"
-			],
-			"special_rules": [
-				{
-					"name": "Cursed"
-				}
-			],
-			"center_affinity": [
-				"blue",
-				"green",
-				"red"
-			]
-		},
-		{
-			"id": "lg-9",
-			"name": "Bone Witch Mehndi",
-			"expansion": "lg",
-			"keywords": [
-				"item",
-				"soluble",
-				"symbol",
-				"other"
-			],
-			"source": [
-				"rg",
-				"se"
-			],
-			"affinities": {
-				"up": "blue",
-				"right": "red",
-				"left": "green"
-			},
-			"affinity_boxes": [
-				{
-					"affinities": [
-						"red-puzzle",
-						"blue-puzzle",
-						"green-puzzle"
-					],
-					"effect": "At the start of your act, you may spend 3 insanity to gain 1 survival or 1 survival to gain 3 insanity."
-				}
-			]
-		},
-		{
 			"id": "bk-spt-1",
 			"name": "Clasping Shield",
 			"expansion": "bk",
@@ -12316,6 +12059,72 @@
 			}
 		},
 		{
+			"id": "frog-32",
+			"name": "Fetid Frog Feta",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"meal",
+				"consumable",
+				"stinky"
+			],
+			"rules_text": "Foul flavors trigger violent flatulence. At the start of your act, gain +2 insanity and suffer knockback 5 in any direction.",
+			"special_rules": [
+				{
+					"name": "Meal",
+					"value": "Frogdog"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "blue"
+			}
+		},
+		{
+			"id": "frog-33",
+			"name": "Frogdog Tablet",
+			"expansion": "frog",
+			"keywords": [
+				"item",
+				"scout",
+				"heavy",
+				"stone",
+				"tablet"
+			],
+			"rules_text": "The Frogdog's hind legs betray its hopping pattern. All survivors can use the Leaping Lure survival action.\nLeaping Lure: When the Frogdog Leaps, spend 1 survival to attract it so it lands on the Mammoth Leaf closest to you."
+		},
+		{
+			"id": "frog-spt-34",
+			"name": "Spite Balm",
+			"expansion": "frog",
+			"keywords": [
+				"seed",
+				"item",
+				"soluble",
+				"balm"
+			],
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": 36,
+			"affinities": {
+				"right": "green",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"green-square"
+					],
+					"effect": "If you would gain a token, you may instead suffer ⭐️  damage to the head hit location."
+				}
+			]
+		},
+		{
 			"id": "gorm-g-1",
 			"name": "Gorment Mask",
 			"expansion": "gorm",
@@ -12815,6 +12624,295 @@
 			"rules_text": "Each showdown, the first time you would die from a severe injury, ignore that injury.",
 			"source": [
 				"gr"
+			]
+		},
+		{
+			"id": "lg-1",
+			"name": "Necromancer's Eye",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"set",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "Ignore the effects of blind.",
+			"source": [
+				"rg",
+				"srlg"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"head"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-puzzle"
+					],
+					"effect": "(a): Reveal the next 4 monster hit locations. Put them back in any order."
+				}
+			]
+		},
+		{
+			"id": "lg-2",
+			"name": "Golden Plate",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"metal",
+				"heavy"
+			],
+			"rules_text": "-1 evasion.",
+			"source": [
+				"rg",
+				"srlg"
+			],
+			"special_rules": [
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red",
+				"down": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square",
+						"red-square",
+						"red-square"
+					],
+					"effect": "When you depart, gain + 2 to all locations wearing fur armor."
+				}
+			]
+		},
+		{
+			"id": "lg-3",
+			"name": "Lion God Statue",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"stone",
+				"heavy"
+			],
+			"rules_text": "-1 evasion.",
+			"source": [
+				"rg",
+				"srlg"
+			],
+			"special_rules": [
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "blue",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle"
+					],
+					"effect": "Gain +1 strength for each you have."
+				}
+			]
+		},
+		{
+			"id": "lg-4",
+			"name": "Ancient Lion Claws",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"fur",
+				"heavy"
+			],
+			"rules_text": "-1 evasion. +2 strength while attacking with daggers or katars. You may move up to 2 additional spaces when you pounce.",
+			"source": [
+				"rg",
+				"se"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"arms"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "red"
+			}
+		},
+		{
+			"id": "lg-5",
+			"name": "Lantern Mehndi",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"soluble",
+				"symbol",
+				"other"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"affinities": {
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square",
+						"blue-puzzle"
+					],
+					"effect": "You may start the showdown in any unoccupied board space."
+				}
+			],
+			"center_affinity": [
+				"red"
+			]
+		},
+		{
+			"id": "lg-6",
+			"name": "Glyph of Solitude",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"soluble",
+				"symbol"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"affinities": {
+				"right": "green",
+				"down": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-square",
+						"red-square",
+						"green-puzzle"
+					],
+					"effect": "+2 accuracy. You are deaf. You cannot encourage."
+				}
+			],
+			"center_affinity": [
+				"red"
+			]
+		},
+		{
+			"id": "lg-7",
+			"name": "Butcher's Blood",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"soluble",
+				"symbol",
+				"other"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"affinities": {
+				"up": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"blue-square",
+						"blue-square",
+						"red-puzzle"
+					],
+					"effect": "For every 10 insanity you have, gain +1 speed and +1 strength."
+				}
+			],
+			"center_affinity": [
+				"blue"
+			]
+		},
+		{
+			"id": "lg-8",
+			"name": "Death Mehndi",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"soluble",
+				"symbol",
+				"other"
+			],
+			"rules_text": "On a [Perfect hit], gain 1d10 insanity. -4 to all brain trauma rolls.",
+			"source": [
+				"rg",
+				"se"
+			],
+			"special_rules": [
+				{
+					"name": "Cursed"
+				}
+			],
+			"center_affinity": [
+				"blue",
+				"green",
+				"red"
+			]
+		},
+		{
+			"id": "lg-9",
+			"name": "Bone Witch Mehndi",
+			"expansion": "lg",
+			"keywords": [
+				"item",
+				"soluble",
+				"symbol",
+				"other"
+			],
+			"source": [
+				"rg",
+				"se"
+			],
+			"affinities": {
+				"up": "blue",
+				"right": "red",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle",
+						"green-puzzle"
+					],
+					"effect": "At the start of your act, you may spend 3 insanity to gain 1 survival or 1 survival to gain 3 insanity."
+				}
 			]
 		},
 		{
@@ -16040,7 +16138,7 @@
 		},
 		{
 			"id": "an10-spt-6",
-			"name": "Telric Eye Tac",
+			"name": "Telcric Eye Tac",
 			"expansion": "an10",
 			"keywords": [
 				"seed",
@@ -17231,6 +17329,33 @@
 			]
 		},
 		{
+			"id": "hwfk-spt-1",
+			"name": "Flower Costume",
+			"expansion": "hwfk",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "Add 1 to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -23,
+			"affinities": {
+				"up": "blue",
+				"right": "green",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, survivors gain a -1 luck token. 6+, survivors gain a +1 luck token."
+				}
+			]
+		},
+		{
 			"id": "hwkc-spt-1",
 			"name": "Regal Costume",
 			"expansion": "hwkc",
@@ -17255,6 +17380,110 @@
 						"green-square"
 					],
 					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, the survivors skip their first turn. 6+, the monster skips its first turn."
+				}
+			]
+		},
+		{
+			"id": "hws2-spt-1",
+			"name": "Gold Cat Costume",
+			"expansion": "hws2",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "Add 1 to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -15,
+			"affinities": {
+				"down": "blue",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, survivors gain a -1 strength token. 6+, survivors gain a +1 strength token."
+				}
+			]
+		},
+		{
+			"id": "hws2-spt-2",
+			"name": "Screaming Costume",
+			"expansion": "hws2",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "Add 1 to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -16,
+			"affinities": {
+				"right": "blue",
+				"left": "green"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"green-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, survivors gain a -1 movement token. 6+, survivors gain a +1 movement token."
+				}
+			]
+		},
+		{
+			"id": "hws2-spt-3",
+			"name": "Retching Costume",
+			"expansion": "hws2",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "Add to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -17,
+			"affinities": {
+				"right": "red",
+				"down": "blue"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, survivors lose 1 to all locations.  6+, survivors gain 1 to all locations."
+				}
+			]
+		},
+		{
+			"id": "hws2-spt-4",
+			"name": "Big Bite Costume",
+			"expansion": "hws2",
+			"keywords": [
+				"item"
+			],
+			"rules_text": "Add 1 to all hit locations.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -18,
+			"affinities": {
+				"up": "green",
+				"down": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"green-puzzle"
+					],
+					"effect": "On Arrival, trick or treat! Roll 1d10: 1-5, survivors gain a bleeding token. 6+, survivors gain +6 insanity."
 				}
 			]
 		},
@@ -17347,6 +17576,19 @@
 				"spt"
 			],
 			"seed_pattern_number": -26
+		},
+		{
+			"id": "ltk-1",
+			"name": "Fish of Abundance",
+			"expansion": "ltk",
+			"keywords": [
+				"item",
+				"consumable"
+			],
+			"rules_text": "On Arrival, gain +1 luck token. Whenever you are knocked down, flip all your luck tokens.",
+			"affinities": {
+				"left": "blue"
+			}
 		},
 		{
 			"id": "oaya-spt-1",
@@ -17692,6 +17934,31 @@
 			}
 		},
 		{
+			"id": "sgo-spt-3",
+			"name": "Blackstar Bikini",
+			"expansion": "sgo",
+			"keywords": [
+				"armor",
+				"seed",
+				"void fabric",
+				"other"
+			],
+			"rules_text": "+1 Evasion.\nWhen you are hit roll 1d10. On a 7+, you narrowly avoid it. Ignore the hit.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -21,
+			"armor_value": 2,
+			"hit_location": [
+				"waist",
+				"chest"
+			],
+			"affinities": {
+				"right": "green",
+				"left": "green"
+			}
+		},
+		{
 			"id": "sod1-spt-1",
 			"name": "Sundering Crossbow",
 			"expansion": "sod1",
@@ -17918,6 +18185,47 @@
 						"green-puzzle"
 					],
 					"effect": "If you have 4+ tempo tokens at the start of your act, gain (m) and (a)."
+				}
+			]
+		},
+		{
+			"id": "swas-1",
+			"name": "Corsair Coat",
+			"expansion": "swas",
+			"keywords": [
+				"item",
+				"leather",
+				"metal",
+				"other"
+			],
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				},
+				{
+					"name": "Ethereal"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"right": "red",
+				"down": "blue",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle",
+						"red-puzzle",
+						"blue-puzzle"
+					],
+					"effect": "[Unwieldy], [Range 5]\nAfter moving from a dash, the coat fires its guns! It attacks with this profile, ignoring your attribute modifiers. (4 | 9+ | 8)"
 				}
 			]
 		},
@@ -18528,6 +18836,28 @@
 			"source": [
 				"bhe"
 			]
+		},
+		{
+			"id": "waae-1",
+			"name": "Moonwolf Charm",
+			"expansion": "waae",
+			"keywords": [
+				"item",
+				"jewelry",
+				"other"
+			],
+			"rules_text": "During the aftermath, before Rewards, reveal the top 3 cards of the monster resource deck. Gain 1 and shuffle the rest back into the deck. If the monster has no [MR] deck, gain +1 insanity.",
+			"special_rules": [
+				{
+					"name": "Selfish"
+				},
+				{
+					"name": "Irreplaceable"
+				}
+			],
+			"affinities": {
+				"left": "red"
+			}
 		},
 		{
 			"id": "wacc-2",
@@ -19306,6 +19636,115 @@
 				},
 				{
 					"name": "Irreplaceable"
+				}
+			]
+		},
+		{
+			"id": "pifa-1",
+			"name": "Sword of Silence",
+			"expansion": "pifa",
+			"keywords": [
+				"weapon",
+				"melee",
+				"sword",
+				"other"
+			],
+			"rules_text": "Gains [Sharp] if you have 6+ understanding. While the settlement has this, ignore 📖 White Secret and 📖 White Speaker.",
+			"weapon_stats": {
+				"speed": 2,
+				"accuracy": 5,
+				"strength": 6
+			},
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				},
+				{
+					"name": "Sentient"
+				},
+				{
+					"name": "Unique"
+				}
+			],
+			"affinities": {
+				"up": "red",
+				"right": "green",
+				"left": "blue"
+			}
+		},
+		{
+			"id": "pifa-2",
+			"name": "Newborn",
+			"expansion": "pifa",
+			"keywords": [
+				"item",
+				"heavy",
+				"fragile"
+			],
+			"rules_text": "While you have this, all your weapons gain [Slow]. When you return to the settlement. archive this and gain +1 population.",
+			"special_rules": [
+				{
+					"name": "Irreplaceable"
+				}
+			]
+		},
+		{
+			"id": "spsa-spt-1",
+			"name": "Cleaner Bird Cloak",
+			"expansion": "spsa",
+			"keywords": [
+				"seed",
+				"item",
+				"feather",
+				"flammable",
+				"stinky"
+			],
+			"rules_text": "+1 evasion\nCleaner Dive: If you have not spent (m) this round, you may spend (m) (a) to full move in a straight line, then activate a sword to attack. This attack gains +1 luck for each space you moved.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -57,
+			"armor_value": 2,
+			"hit_location": [
+				"chest"
+			],
+			"special_rules": [
+				{
+					"name": "Accessory"
+				}
+			],
+			"affinities": {
+				"up": "green",
+				"right": "blue",
+				"down": "blue"
+			}
+		},
+		{
+			"id": "spsa-spt-2",
+			"name": "Seeker Lantern",
+			"expansion": "spsa",
+			"keywords": [
+				"seed",
+				"item",
+				"metal",
+				"lantern",
+				"other"
+			],
+			"rules_text": "At the end of your act, gain 2 bleeding tokens if you are not adjacent to the monster.",
+			"source": [
+				"spt"
+			],
+			"seed_pattern_number": -56,
+			"affinities": {
+				"right": "red",
+				"left": "red"
+			},
+			"affinity_boxes": [
+				{
+					"affinities": [
+						"red-puzzle"
+					],
+					"effect": "You have +3 movement during your act."
 				}
 			]
 		},
@@ -20510,6 +20949,27 @@
 					"value": 2
 				}
 			]
+		},
+		{
+			"id": "ittl-pt-1",
+			"name": "Thumping Timpani",
+			"expansion": "ittl",
+			"keywords": [
+				"item",
+				"flesh",
+				"instrument",
+				"noisy"
+			],
+			"rules_text": "On Arrival, gain +5 survival.\nWhen you encourage a survivor, they gain 1 guilt token. If they have 3+ guilt tokens, they gain 1 attribute token of your choice instead.",
+			"source": [
+				"pt",
+				"ir",
+				"srsg"
+			],
+			"affinities": {
+				"up": "red",
+				"down": "red"
+			}
 		},
 		{
 			"id": "itb-pt-1",

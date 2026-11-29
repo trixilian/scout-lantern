@@ -1,6 +1,7 @@
 import type { NumberKey } from './filter';
 import { AFFINITY_KEYS, type AffinityKey, type ClauseOp } from './query';
 import type { AffinityColor, Direction, HitLocation } from './types';
+import { groupState } from './checkGroups';
 
 export type AdvancedSearchForm = {
 	text: string;
@@ -17,17 +18,22 @@ export type AdvancedSearchForm = {
 };
 
 /**
- * The query string for the form. `expansionIds` are all the expansions the form offers:
- * when every one of them is checked, the e: filter would not narrow anything, so it is
- * left out.
+ * The query string for the form. `expansionIds` and `sourceIds` are all the expansions and
+ * sources the form offers: when every one of them is checked, the e: or src: filter would
+ * not narrow anything, so it is left out.
  */
-export const buildQuery = (form: AdvancedSearchForm, expansionIds: string[] = []): string => {
+export const buildQuery = (
+	form: AdvancedSearchForm,
+	expansionIds: string[] = [],
+	sourceIds: string[] = []
+): string => {
 	const parts: string[] = [];
 	const allExpansions = form.expansions.length === expansionIds.length;
+	const allSources = sourceIds.length > 0 && groupState(form.sources, sourceIds) === 'all';
 
 	if (form.text.trim()) parts.push(form.text.trim());
 	if (form.expansions.length && !allExpansions) parts.push(`e:${form.expansions.join(',')}`);
-	if (form.sources.length) parts.push(`src:${form.sources.join(',')}`);
+	if (form.sources.length && !allSources) parts.push(`src:${form.sources.join(',')}`);
 	for (const [key, { op, value }] of Object.entries(form.stats)) {
 		if (value !== null) parts.push(`${key}${op}${value}`);
 	}

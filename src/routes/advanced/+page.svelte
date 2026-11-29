@@ -7,7 +7,8 @@
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { buildQuery, type AdvancedSearchForm } from '$lib/buildQuery';
-	import { sourcesByExpansion } from '$lib/sources';
+	import { expansionsByCategory, groupState, setGroup, sourcesByType } from '$lib/checkGroups';
+	import type { Category, SourceType } from '$lib/types';
 	import HitLocationIcon from '$lib/components/icons/HitLocationIcon.svelte';
 	import AffinityPicker from '$lib/components/AffinityPicker.svelte';
 
@@ -16,14 +17,63 @@
 
 	let { data }: { data: PageData } = $props();
 	const expansionIds = $derived(Object.keys(data.expansions));
-	const expansionSources = $derived(sourcesByExpansion(data.cards, data.sources));
+	const sourceIds = $derived(Object.keys(data.sources));
 
-	// Every expansion is checked at the start: the form begins with no expansion filter.
+	const CATEGORY_LABELS: Record<Category, string> = {
+		'core-game': 'Core game',
+		'large-expansion': 'Large expansions',
+		'monster-expansion': 'Monster expansions',
+		'gameplay-expansion': 'Gameplay expansions',
+		'vignette-expansion': 'Vignettes',
+		'wanderer-expansion': 'Wanderers',
+		'philosophy-expansion': 'Philosophies',
+		'pillar-expansion': 'Pillars',
+		'seed-pattern-survivor': 'Seed pattern survivors',
+		'legendary-survivor': 'Legendary survivors',
+		'indomitable-survivor': 'Indomitable survivors',
+		'character-expansion': 'Characters',
+		promotion: 'Promotions'
+	};
+	const SOURCE_TYPE_LABELS: Record<SourceType, string> = {
+		starting: 'Starting gear',
+		location: 'Settlement locations',
+		craftable: 'Craftable',
+		meal: 'Meals',
+		pattern: 'Patterns',
+		'seed-pattern': 'Seed patterns',
+		'hunt-event': 'Hunt events',
+		terrain: 'Showdown terrain',
+		showdown: 'Showdown rewards',
+		other: 'Other',
+		rare: 'Rare gear'
+	};
+	// Too few expansions in these for a group checkbox. A group with a single entry gets none either.
+	const NO_GROUP_CHECKBOX: Category[] = ['core-game', 'large-expansion'];
+
+	type CheckGroup = { id: string; label: string; ids: string[]; groupCheckbox: boolean };
+	const expansionGroups = $derived<CheckGroup[]>(
+		expansionsByCategory(data.expansions).map((group) => ({
+			id: group.category,
+			label: CATEGORY_LABELS[group.category],
+			ids: group.ids,
+			groupCheckbox: group.ids.length > 1 && !NO_GROUP_CHECKBOX.includes(group.category)
+		}))
+	);
+	const sourceGroups = $derived<CheckGroup[]>(
+		sourcesByType(data.sources).map((group) => ({
+			id: group.type,
+			label: SOURCE_TYPE_LABELS[group.type],
+			ids: group.ids,
+			groupCheckbox: group.ids.length > 1
+		}))
+	);
+
+	// Every expansion and source is checked at the start: the form begins without e: or src:.
 	// The starting value is read once on purpose; untrack() tells Svelte so (no warning).
 	let form = $state<AdvancedSearchForm>({
 		text: '',
 		expansions: untrack(() => Object.keys(data.expansions)),
-		sources: [],
+		sources: untrack(() => Object.keys(data.sources)),
 		hitLocations: [],
 		affinities: { up: null, right: null, down: null, left: null, center: null },
 		arrows: [],
@@ -39,6 +89,73 @@
 <svelte:head>
 	<title>Advanced search - Scout Lantern</title>
 </svelte:head>
+
+<!-- A collapsible list of checkboxes in groups: "Check all" / "Uncheck all", and per group
+     a checkbox that ticks the whole group (dash when only some are ticked).
+     No bind:group here: both lists share this snippet, and bind:group would make all their
+     checkboxes one group, so unticking an expansion would write the sources into it too. -->
+{#snippet checkTree(
+	key: 'expansions' | 'sources',
+	groups: CheckGroup[],
+	allIds: string[],
+	names: Record<string, { name: string }>
+)}
+	{@const ticked = form[key].length}
+	<details>
+		<summary>
+			{ticked === allIds.length ? `All ${key}` : `${ticked} of ${allIds.length} ${key}`}
+		</summary>
+		<div class="d-flex gap-2 my-2">
+			<!-- type="button": inside a form a button submits by default -->
+			<button
+				type="button"
+				class="btn btn-sm btn-outline-secondary"
+				onclick={() => (form[key] = [...allIds])}>Check all</button
+			>
+			<button
+				type="button"
+				class="btn btn-sm btn-outline-secondary"
+				onclick={() => (form[key] = [])}>Uncheck all</button
+			>
+		</div>
+		{#each groups as group (group.id)}
+			{@const state = groupState(form[key], group.ids)}
+			<fieldset class="mb-2">
+				<legend class="small fw-semibold mb-1">
+					{#if group.groupCheckbox}
+						<div class="form-check">
+							<input
+								class="form-check-input"
+								type="checkbox"
+								id="{key}-group-{group.id}"
+								checked={state === 'all'}
+								indeterminate={state === 'some'}
+								onchange={(event) =>
+									(form[key] = setGroup(form[key], group.ids, event.currentTarget.checked))}
+							/>
+							<label class="form-check-label" for="{key}-group-{group.id}">{group.label}</label>
+						</div>
+					{:else}
+						{group.label}
+					{/if}
+				</legend>
+				{#each group.ids as id (id)}
+					<div class="form-check form-check-inline">
+						<input
+							class="form-check-input"
+							type="checkbox"
+							id="{key}-{id}"
+							checked={form[key].includes(id)}
+							onchange={(event) =>
+								(form[key] = setGroup(form[key], [id], event.currentTarget.checked))}
+						/>
+						<label class="form-check-label" for="{key}-{id}">{names[id].name}</label>
+					</div>
+				{/each}
+			</fieldset>
+		{/each}
+	</details>
+{/snippet}
 
 <!-- One row per stat: the name on the left, operator and number on the right. -->
 {#snippet statRow(key: NumberKey)}
@@ -82,7 +199,7 @@
 		class="advanced-search-form"
 		onsubmit={(e) => {
 			e.preventDefault();
-			const params = new URLSearchParams({ q: buildQuery(form, expansionIds) });
+			const params = new URLSearchParams({ q: buildQuery(form, expansionIds, sourceIds) });
 			goto(resolve(`/?${params}`));
 		}}
 	>
@@ -96,48 +213,13 @@
 		<fieldset class="row mb-3">
 			<legend class="col-sm-3 col-form-label pt-0">Expansions</legend>
 			<div class="col-sm-9">
-				{#each expansionIds as expansion (expansion)}
-					<div class="form-check form-check-inline">
-						<input
-							class="form-check-input"
-							type="checkbox"
-							id="e-{expansion}"
-							value={expansion}
-							bind:group={form.expansions}
-						/>
-						<label class="form-check-label" for="e-{expansion}">
-							{data.expansions[expansion].name}
-						</label>
-					</div>
-				{/each}
+				{@render checkTree('expansions', expansionGroups, expansionIds, data.expansions)}
 			</div>
 		</fieldset>
 		<fieldset class="row mb-3">
 			<legend class="col-sm-3 col-form-label pt-0">Sources</legend>
 			<div class="col-sm-9">
-				<!-- One group per expansion. A source of several expansions (Rare Gear) is in each
-				     group; its boxes share the value, so checking one checks them all. -->
-				{#each expansionIds as expansion (expansion)}
-					{#if expansionSources[expansion]}
-						<fieldset class="mb-2">
-							<legend class="small fw-semibold mb-1">{data.expansions[expansion].name}</legend>
-							{#each expansionSources[expansion] as id (id)}
-								<div class="form-check form-check-inline">
-									<input
-										class="form-check-input"
-										type="checkbox"
-										id="src-{expansion}-{id}"
-										value={id}
-										bind:group={form.sources}
-									/>
-									<label class="form-check-label" for="src-{expansion}-{id}">
-										{data.sources[id].name}
-									</label>
-								</div>
-							{/each}
-						</fieldset>
-					{/if}
-				{/each}
+				{@render checkTree('sources', sourceGroups, sourceIds, data.sources)}
 			</div>
 		</fieldset>
 
